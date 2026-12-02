@@ -1,0 +1,9 @@
+session_id,candidate_id,candidate_type,ai_overall_score,manual_overall_score,overall_delta,absolute_error,scoring_inconsistency
+DAY40-S01,SIM-401,confident,86.5,84.5,2.0,2.0,False
+DAY40-S02,SIM-402,confident,82.0,80.95,1.05,1.05,False
+DAY40-S03,SIM-403,hesitant,73.6,73.2,0.4,0.4,False
+DAY40-S04,SIM-404,hesitant,68.55,70.0,-1.45,1.45,False
+DAY40-S05,SIM-405,inexperienced,65.85,68.75,-2.9,2.9,False
+DAY40-S06,SIM-406,inexperienced,67.0,66.2,0.8,0.8,False
+DAY40-S07,SIM-407,overqualified,84.7,82.9,1.8,1.8,False
+DAY40-S08,SIM-408,overqualified,80.7,79.8,0.9,0.9,False

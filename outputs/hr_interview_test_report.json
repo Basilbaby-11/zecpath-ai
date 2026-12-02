@@ -1,0 +1,331 @@
+{
+  "report_title": "Day 40 \u2014 HR Interview Simulation Test Report",
+  "scope": "Synthetic prototype simulation; not a live production system test.",
+  "summary_metrics": {
+    "sessions_evaluated": 8,
+    "mean_absolute_error": 1.41,
+    "mean_signed_error": 0.33,
+    "exact_match_rate_pct": 0.0,
+    "within_5_points_rate_pct": 100.0,
+    "inconsistency_count": 0,
+    "inconsistency_threshold_points": 5.0,
+    "interpretation": "Descriptive agreement against synthetic manual reference scores; not validated model accuracy."
+  },
+  "candidate_type_comparison": {
+    "confident": {
+      "sessions": 2,
+      "mean_absolute_error": 1.52
+    },
+    "hesitant": {
+      "sessions": 2,
+      "mean_absolute_error": 0.93
+    },
+    "inexperienced": {
+      "sessions": 2,
+      "mean_absolute_error": 1.85
+    },
+    "overqualified": {
+      "sessions": 2,
+      "mean_absolute_error": 1.35
+    }
+  },
+  "session_results": [
+    {
+      "session_id": "DAY40-S01",
+      "candidate_id": "SIM-401",
+      "candidate_type": "confident",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 90,
+        "behavioral": 82,
+        "hr_interview": 88,
+        "logical_reasoning": 84,
+        "situational_judgement": 86
+      },
+      "manual_reference_scores": {
+        "communication": 88,
+        "behavioral": 80,
+        "hr_interview": 86,
+        "logical_reasoning": 82,
+        "situational_judgement": 84
+      },
+      "ai_overall_score": 86.5,
+      "manual_overall_score": 84.5,
+      "overall_delta": 2.0,
+      "component_deltas": {
+        "communication": 2,
+        "behavioral": 2,
+        "hr_interview": 2,
+        "logical_reasoning": 2,
+        "situational_judgement": 2
+      },
+      "absolute_error": 2.0,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Confident response delivery",
+        "Gave clear examples"
+      ]
+    },
+    {
+      "session_id": "DAY40-S02",
+      "candidate_id": "SIM-402",
+      "candidate_type": "confident",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 86,
+        "behavioral": 78,
+        "hr_interview": 82,
+        "logical_reasoning": 80,
+        "situational_judgement": 83
+      },
+      "manual_reference_scores": {
+        "communication": 84,
+        "behavioral": 78,
+        "hr_interview": 81,
+        "logical_reasoning": 79,
+        "situational_judgement": 82
+      },
+      "ai_overall_score": 82.0,
+      "manual_overall_score": 80.95,
+      "overall_delta": 1.05,
+      "component_deltas": {
+        "communication": 2,
+        "behavioral": 0,
+        "hr_interview": 1,
+        "logical_reasoning": 1,
+        "situational_judgement": 1
+      },
+      "absolute_error": 1.05,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Strong structure",
+        "One answer lacked detail"
+      ]
+    },
+    {
+      "session_id": "DAY40-S03",
+      "candidate_id": "SIM-403",
+      "candidate_type": "hesitant",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 62,
+        "behavioral": 68,
+        "hr_interview": 74,
+        "logical_reasoning": 80,
+        "situational_judgement": 78
+      },
+      "manual_reference_scores": {
+        "communication": 68,
+        "behavioral": 70,
+        "hr_interview": 72,
+        "logical_reasoning": 78,
+        "situational_judgement": 76
+      },
+      "ai_overall_score": 73.6,
+      "manual_overall_score": 73.2,
+      "overall_delta": 0.4,
+      "component_deltas": {
+        "communication": -6,
+        "behavioral": -2,
+        "hr_interview": 2,
+        "logical_reasoning": 2,
+        "situational_judgement": 2
+      },
+      "absolute_error": 0.4,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Long pauses in two answers",
+        "Reasoning evidence remained relevant"
+      ]
+    },
+    {
+      "session_id": "DAY40-S04",
+      "candidate_id": "SIM-404",
+      "candidate_type": "hesitant",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 58,
+        "behavioral": 65,
+        "hr_interview": 69,
+        "logical_reasoning": 72,
+        "situational_judgement": 74
+      },
+      "manual_reference_scores": {
+        "communication": 66,
+        "behavioral": 68,
+        "hr_interview": 70,
+        "logical_reasoning": 72,
+        "situational_judgement": 72
+      },
+      "ai_overall_score": 68.55,
+      "manual_overall_score": 70.0,
+      "overall_delta": -1.45,
+      "component_deltas": {
+        "communication": -8,
+        "behavioral": -3,
+        "hr_interview": -1,
+        "logical_reasoning": 0,
+        "situational_judgement": 2
+      },
+      "absolute_error": 1.45,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Brief answers",
+        "Manual review judged technical reasoning stronger than delivery"
+      ]
+    },
+    {
+      "session_id": "DAY40-S05",
+      "candidate_id": "SIM-405",
+      "candidate_type": "inexperienced",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 76,
+        "behavioral": 80,
+        "hr_interview": 55,
+        "logical_reasoning": 64,
+        "situational_judgement": 72
+      },
+      "manual_reference_scores": {
+        "communication": 75,
+        "behavioral": 78,
+        "hr_interview": 62,
+        "logical_reasoning": 68,
+        "situational_judgement": 72
+      },
+      "ai_overall_score": 65.85,
+      "manual_overall_score": 68.75,
+      "overall_delta": -2.9,
+      "component_deltas": {
+        "communication": 1,
+        "behavioral": 2,
+        "hr_interview": -7,
+        "logical_reasoning": -4,
+        "situational_judgement": 0
+      },
+      "absolute_error": 2.9,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Limited industry examples",
+        "Good learning approach and scenario response"
+      ]
+    },
+    {
+      "session_id": "DAY40-S06",
+      "candidate_id": "SIM-406",
+      "candidate_type": "inexperienced",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 72,
+        "behavioral": 76,
+        "hr_interview": 60,
+        "logical_reasoning": 70,
+        "situational_judgement": 68
+      },
+      "manual_reference_scores": {
+        "communication": 72,
+        "behavioral": 75,
+        "hr_interview": 58,
+        "logical_reasoning": 68,
+        "situational_judgement": 70
+      },
+      "ai_overall_score": 67.0,
+      "manual_overall_score": 66.2,
+      "overall_delta": 0.8,
+      "component_deltas": {
+        "communication": 0,
+        "behavioral": 1,
+        "hr_interview": 2,
+        "logical_reasoning": 2,
+        "situational_judgement": -2
+      },
+      "absolute_error": 0.8,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Academic project examples",
+        "Some fundamentals need probing"
+      ]
+    },
+    {
+      "session_id": "DAY40-S07",
+      "candidate_id": "SIM-407",
+      "candidate_type": "overqualified",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 84,
+        "behavioral": 78,
+        "hr_interview": 82,
+        "logical_reasoning": 92,
+        "situational_judgement": 86
+      },
+      "manual_reference_scores": {
+        "communication": 82,
+        "behavioral": 78,
+        "hr_interview": 80,
+        "logical_reasoning": 90,
+        "situational_judgement": 84
+      },
+      "ai_overall_score": 84.7,
+      "manual_overall_score": 82.9,
+      "overall_delta": 1.8,
+      "component_deltas": {
+        "communication": 2,
+        "behavioral": 0,
+        "hr_interview": 2,
+        "logical_reasoning": 2,
+        "situational_judgement": 2
+      },
+      "absolute_error": 1.8,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Advanced technical depth",
+        "Recruiter should clarify role expectations and motivation"
+      ]
+    },
+    {
+      "session_id": "DAY40-S08",
+      "candidate_id": "SIM-408",
+      "candidate_type": "overqualified",
+      "role": "Junior AI Engineer",
+      "ai_component_scores": {
+        "communication": 80,
+        "behavioral": 74,
+        "hr_interview": 78,
+        "logical_reasoning": 88,
+        "situational_judgement": 82
+      },
+      "manual_reference_scores": {
+        "communication": 80,
+        "behavioral": 76,
+        "hr_interview": 76,
+        "logical_reasoning": 86,
+        "situational_judgement": 82
+      },
+      "ai_overall_score": 80.7,
+      "manual_overall_score": 79.8,
+      "overall_delta": 0.9,
+      "component_deltas": {
+        "communication": 0,
+        "behavioral": -2,
+        "hr_interview": 2,
+        "logical_reasoning": 2,
+        "situational_judgement": 0
+      },
+      "absolute_error": 0.9,
+      "scoring_inconsistency": false,
+      "session_notes": [
+        "Strong reasoning",
+        "Check role scope alignment without assuming retention risk"
+      ]
+    }
+  ],
+  "scoring_inconsistencies": [],
+  "improvement_recommendations": [
+    "Review every session where AI and manual overall scores differ by more than 5 points.",
+    "Calibrate rubric anchors with at least two independent human reviewers and measure inter-rater agreement.",
+    "Investigate component-level error patterns before changing overall score weights.",
+    "Validate question difficulty and scoring consistency across candidate response styles; do not penalise hesitation or communication style unless directly job-related.",
+    "Run the same test set through the actual integrated Days 33\u201339 services before describing this simulation as an end-to-end production test."
+  ],
+  "conclusion": "The simulation demonstrates the test and comparison workflow. Its agreement metrics describe only the supplied synthetic cases and must not be presented as real-world model accuracy."
+}

@@ -1,0 +1,119 @@
+{
+  "candidate_id": "CAND-001",
+  "interview_id": "INT-001",
+  "overall_score": 85.58,
+  "rating_label": "STRONG_EVIDENCE",
+  "question_count": 3,
+  "answered_question_count": 3,
+  "coverage_percent": 100.0,
+  "component_averages": {
+    "answer_relevance": 85.0,
+    "communication": 83.33,
+    "confidence_evidence": 83.33,
+    "consistency": 90.0
+  },
+  "question_scores": [
+    {
+      "question_id": "HR-001",
+      "score": 91.25,
+      "component_scores": {
+        "answer_relevance": 90.0,
+        "communication": 84.0,
+        "confidence_evidence": 100.0,
+        "consistency": 95.0
+      },
+      "weighted_contributions": {
+        "answer_relevance": 31.5,
+        "communication": 21.0,
+        "confidence_evidence": 15.0,
+        "consistency": 23.75
+      },
+      "evidence": {
+        "answer_relevance_note": "Directly addressed the teamwork question.",
+        "communication_source": "Day 35 communication scoring model",
+        "consistency_note": null,
+        "confidence_evidence": {
+          "relevant": true,
+          "specific_example": true,
+          "action_described": true,
+          "outcome_described": true
+        },
+        "available_weight_percent": 100.0
+      },
+      "missing_components": []
+    },
+    {
+      "question_id": "HR-002",
+      "score": 80.0,
+      "component_scores": {
+        "answer_relevance": 80.0,
+        "communication": 78.0,
+        "confidence_evidence": 75.0,
+        "consistency": 85.0
+      },
+      "weighted_contributions": {
+        "answer_relevance": 28.0,
+        "communication": 19.5,
+        "confidence_evidence": 11.25,
+        "consistency": 21.25
+      },
+      "evidence": {
+        "answer_relevance_note": "Relevant example; outcome could be clearer.",
+        "communication_source": "Day 35 communication scoring model",
+        "consistency_note": null,
+        "confidence_evidence": {
+          "relevant": true,
+          "specific_example": true,
+          "action_described": true,
+          "outcome_described": false
+        },
+        "available_weight_percent": 100.0
+      },
+      "missing_components": []
+    },
+    {
+      "question_id": "HR-003",
+      "score": 85.5,
+      "component_scores": {
+        "answer_relevance": 85.0,
+        "communication": 88.0,
+        "confidence_evidence": 75.0,
+        "consistency": 90.0
+      },
+      "weighted_contributions": {
+        "answer_relevance": 29.75,
+        "communication": 22.0,
+        "confidence_evidence": 11.25,
+        "consistency": 22.5
+      },
+      "evidence": {
+        "answer_relevance_note": "Good alignment with the question.",
+        "communication_source": "Day 35 communication scoring model",
+        "consistency_note": null,
+        "confidence_evidence": {
+          "relevant": true,
+          "specific_example": true,
+          "action_described": false,
+          "outcome_described": true
+        },
+        "available_weight_percent": 100.0
+      },
+      "missing_components": []
+    }
+  ],
+  "scoring_weights": {
+    "answer_relevance": 0.35,
+    "communication": 0.25,
+    "confidence_evidence": 0.15,
+    "consistency": 0.25
+  },
+  "normalization_method": "Equal mean of per-question weighted scores; available components renormalized per question.",
+  "interpretation_notes": [
+    "Each answered question contributes equally to the interview average; transcript length does not add points.",
+    "Missing components are excluded and the remaining configured weights are proportionally renormalized for that question.",
+    "Coverage reports the percentage of questions with at least one valid scoring component; low coverage requires caution.",
+    "Confidence is an answer-evidence rubric (relevance, example, action, outcome), not psychological confidence or stress.",
+    "Consistency is an evidence-alignment input supplied by the upstream review process; possible contradictions require human clarification.",
+    "This score is decision support only. Recruiters must review the evidence and make final decisions."
+  ]
+}

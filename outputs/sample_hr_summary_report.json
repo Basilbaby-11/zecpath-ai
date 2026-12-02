@@ -1,0 +1,69 @@
+{
+  "report_version": "1.0",
+  "candidate": {
+    "candidate_id": "SIM-039-001",
+    "candidate_name": "Alex Morgan",
+    "role": "Junior AI Engineer",
+    "interview_date": "2026-11-30"
+  },
+  "overall_hr_performance": {
+    "score": 81.25,
+    "score_coverage": 1.0,
+    "component_scores": {
+      "hr_interview_score": 81.5,
+      "logical_reasoning_score": 76.0,
+      "situational_judgement_score": 86.0
+    },
+    "interpretation": "GOOD_EVIDENCE"
+  },
+  "candidate_strengths": [
+    "Explains technical decisions with relevant examples",
+    "Identifies practical next steps in problem-solving"
+  ],
+  "development_areas": [
+    "Could make some explanations more concise",
+    "Could provide clearer outcome metrics in project examples"
+  ],
+  "job_related_work_style_indicators": [
+    "Described asking clarifying questions when requirements were ambiguous",
+    "Provided an example of documenting a technical handover"
+  ],
+  "risk_flags": [
+    "One project claim requires verification against the candidate's submitted portfolio",
+    "Review inconsistency: Project timeline differs between two answers"
+  ],
+  "inconsistencies": [
+    {
+      "status": "possible_inconsistency",
+      "description": "Project timeline differs between two answers",
+      "evidence": "Answer 1 states six months; answer 3 states four months"
+    }
+  ],
+  "communication_summary": {
+    "overall_score": 82.5,
+    "interpretation": "GOOD_EVIDENCE",
+    "summary": "Clear and generally structured answers; occasional gaps in concise explanation."
+  },
+  "behavioral_signal_summary": {
+    "summary": "Some repeated filler phrases observed in the transcript.",
+    "notable_observations": [
+      "Two repeated filler phrases were identified."
+    ],
+    "coverage": 0.8
+  },
+  "hr_interview_summary": {
+    "overall_score": 81.5,
+    "interpretation": "GOOD_EVIDENCE",
+    "summary": "Responses generally relevant, with practical examples."
+  },
+  "aptitude_summary": {
+    "summary": "Good evidence in the sample reasoning and workplace scenario responses."
+  },
+  "evidence_and_limitations": [
+    "Synthetic demonstration data",
+    "Scores are supplied upstream values and have not been independently validated",
+    "No demographic or protected-characteristic data is used"
+  ],
+  "human_review_required": true,
+  "natural_language_summary": "Interview summary for Alex Morgan (SIM-039-001) for the Junior AI Engineer role. The combined evidence score is 81.25/100 (GOOD_EVIDENCE). Observed strengths: Explains technical decisions with relevant examples; Identifies practical next steps in problem-solving. Development areas: Could make some explanations more concise; Could provide clearer outcome metrics in project examples. Job-related work indicators: Described asking clarifying questions when requirements were ambiguous; Provided an example of documenting a technical handover. 1 consistency item(s) require human review. Items for reviewer attention: One project claim requires verification against the candidate's submitted portfolio; Review inconsistency: Project timeline differs between two answers. This report organises supplied assessment evidence and is not an automated hiring recommendation. A recruiter must review the source evidence and context."
+}

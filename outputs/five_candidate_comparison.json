@@ -1,0 +1,72 @@
+[
+  {
+    "candidate_id": "SIM-501",
+    "candidate_name": "Ava Morgan",
+    "profile_type": "confident",
+    "questions_processed": 5,
+    "day37_hr_score": 86.39,
+    "day38_logical_score": 89.0,
+    "day38_situational_score": 87.0,
+    "day38_aptitude_overall": 88.0,
+    "day39_summary_score": 87.19,
+    "followups_suggested": 5,
+    "contradiction_flags": 0,
+    "human_review_required": true
+  },
+  {
+    "candidate_id": "SIM-502",
+    "candidate_name": "Noah Patel",
+    "profile_type": "hesitant",
+    "questions_processed": 5,
+    "day37_hr_score": 69.18,
+    "day38_logical_score": 60.0,
+    "day38_situational_score": 60.0,
+    "day38_aptitude_overall": 60.0,
+    "day39_summary_score": 64.59,
+    "followups_suggested": 5,
+    "contradiction_flags": 0,
+    "human_review_required": true
+  },
+  {
+    "candidate_id": "SIM-503",
+    "candidate_name": "Mia Chen",
+    "profile_type": "inexperienced",
+    "questions_processed": 5,
+    "day37_hr_score": 78.51,
+    "day38_logical_score": 80.0,
+    "day38_situational_score": 80.0,
+    "day38_aptitude_overall": 80.0,
+    "day39_summary_score": 79.25,
+    "followups_suggested": 5,
+    "contradiction_flags": 0,
+    "human_review_required": true
+  },
+  {
+    "candidate_id": "SIM-504",
+    "candidate_name": "Liam Brooks",
+    "profile_type": "overqualified",
+    "questions_processed": 5,
+    "day37_hr_score": 85.06,
+    "day38_logical_score": 100.0,
+    "day38_situational_score": 94.0,
+    "day38_aptitude_overall": 97.0,
+    "day39_summary_score": 91.03,
+    "followups_suggested": 5,
+    "contradiction_flags": 0,
+    "human_review_required": true
+  },
+  {
+    "candidate_id": "SIM-505",
+    "candidate_name": "Ethan Williams",
+    "profile_type": "mixed_evidence",
+    "questions_processed": 5,
+    "day37_hr_score": 75.25,
+    "day38_logical_score": 66.0,
+    "day38_situational_score": 67.0,
+    "day38_aptitude_overall": 66.5,
+    "day39_summary_score": 70.88,
+    "followups_suggested": 5,
+    "contradiction_flags": 1,
+    "human_review_required": true
+  }
+]

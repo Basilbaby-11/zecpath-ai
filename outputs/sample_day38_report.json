@@ -1,0 +1,37 @@
+{
+  "candidate_id": "SIM-DAY38-001",
+  "assessment_type": "illustrative_simulation",
+  "logical_reasoning": {
+    "question_id": "LOG-001",
+    "score": 76.0,
+    "dimension_scores": {
+      "logical_correctness": 4,
+      "reasoning_process": 4,
+      "problem_solving_approach": 3,
+      "explanation_clarity": 4
+    },
+    "weights_used": {
+      "logical_correctness": 0.35,
+      "reasoning_process": 0.3,
+      "problem_solving_approach": 0.2,
+      "explanation_clarity": 0.15
+    },
+    "coverage": 1.0,
+    "interpretation": "GOOD_REASONING_EVIDENCE"
+  },
+  "situational_judgement": {
+    "scenario_id": "SJT-001",
+    "score": 86.0,
+    "dimension_scores": {
+      "issue_identification": 4,
+      "prioritisation": 4,
+      "action_quality": 5,
+      "communication_and_escalation": 4,
+      "risk_awareness": 4
+    },
+    "coverage": 1.0,
+    "interpretation": "STRONG_SITUATIONAL_EVIDENCE"
+  },
+  "overall_aptitude_score": 81.0,
+  "note": "Synthetic example; scores are illustrative reviewer inputs."
+}

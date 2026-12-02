@@ -1,0 +1,180 @@
+{
+  "sample_01_structured": {
+    "question": "Describe a project you worked on and explain your contribution.",
+    "transcript": "First, I reviewed the project requirements. I designed and developed a small data processing pipeline. I tested the output, fixed two errors, and improved processing time. As a result, the team completed the task before the deadline.",
+    "score": {
+      "overall_score": 87.22,
+      "fluency_score": 85.0,
+      "grammar_score": 77.0,
+      "vocabulary_score": 80.45,
+      "clarity_score": 91.0,
+      "answer_structure_score": 100,
+      "filler_word_count": 0,
+      "filler_words_per_100": 0.0,
+      "word_count": 37,
+      "sentence_count": 4,
+      "normalization_applied": false,
+      "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+      "evidence": {
+        "component_weights": {
+          "fluency": 0.2,
+          "grammar": 0.2,
+          "vocabulary": 0.15,
+          "clarity": 0.25,
+          "answer_structure": 0.2
+        },
+        "component_scores": {
+          "fluency": 85.0,
+          "grammar": 77.0,
+          "vocabulary": 80.45,
+          "clarity": 91.0,
+          "answer_structure": 100
+        },
+        "filler_counts": {
+          "um": 0,
+          "uh": 0,
+          "erm": 0,
+          "like": 0,
+          "you know": 0,
+          "basically": 0,
+          "actually": 0,
+          "sort of": 0,
+          "kind of": 0
+        },
+        "average_words_per_sentence": 9.25,
+        "unique_word_ratio": 0.757,
+        "transition_signals": [
+          "first",
+          "as a result"
+        ],
+        "action_signals": [
+          "designed",
+          "developed",
+          "improved",
+          "tested"
+        ],
+        "outcome_signals": [
+          "completed",
+          "improved",
+          "result"
+        ]
+      },
+      "limitations": [
+        "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+        "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+        "Use equivalent prompts and capture conditions; recruiter review is required."
+      ]
+    }
+  },
+  "sample_02_filler_heavy": {
+    "question": "Tell me about a time you worked with a team.",
+    "transcript": "Um, I basically worked with the team and, like, we did the project. You know, I was helping and uh it was good. Actually, we finished it.",
+    "score": {
+      "overall_score": 70.89,
+      "fluency_score": 85.0,
+      "grammar_score": 77.0,
+      "vocabulary_score": 73.25,
+      "clarity_score": 82.0,
+      "answer_structure_score": 35,
+      "filler_word_count": 0,
+      "filler_words_per_100": 0.0,
+      "word_count": 27,
+      "sentence_count": 3,
+      "normalization_applied": false,
+      "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+      "evidence": {
+        "component_weights": {
+          "fluency": 0.2,
+          "grammar": 0.2,
+          "vocabulary": 0.15,
+          "clarity": 0.25,
+          "answer_structure": 0.2
+        },
+        "component_scores": {
+          "fluency": 85.0,
+          "grammar": 77.0,
+          "vocabulary": 73.25,
+          "clarity": 82.0,
+          "answer_structure": 35
+        },
+        "filler_counts": {
+          "um": 0,
+          "uh": 0,
+          "erm": 0,
+          "like": 0,
+          "you know": 0,
+          "basically": 0,
+          "actually": 0,
+          "sort of": 0,
+          "kind of": 0
+        },
+        "average_words_per_sentence": 9.0,
+        "unique_word_ratio": 0.778,
+        "transition_signals": [],
+        "action_signals": [],
+        "outcome_signals": []
+      },
+      "limitations": [
+        "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+        "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+        "Use equivalent prompts and capture conditions; recruiter review is required."
+      ]
+    }
+  },
+  "sample_03_short": {
+    "question": "What are your communication strengths?",
+    "transcript": "I like communication and teamwork.",
+    "score": {
+      "overall_score": 67.25,
+      "fluency_score": 73.0,
+      "grammar_score": 77.0,
+      "vocabulary_score": 85.0,
+      "clarity_score": 70,
+      "answer_structure_score": 35,
+      "filler_word_count": 0,
+      "filler_words_per_100": 0.0,
+      "word_count": 5,
+      "sentence_count": 1,
+      "normalization_applied": true,
+      "normalization_note": "Short-answer caution: 5 words.",
+      "evidence": {
+        "component_weights": {
+          "fluency": 0.2,
+          "grammar": 0.2,
+          "vocabulary": 0.15,
+          "clarity": 0.25,
+          "answer_structure": 0.2
+        },
+        "component_scores": {
+          "fluency": 73.0,
+          "grammar": 77.0,
+          "vocabulary": 85.0,
+          "clarity": 70,
+          "answer_structure": 35
+        },
+        "filler_counts": {
+          "um": 0,
+          "uh": 0,
+          "erm": 0,
+          "like": 0,
+          "you know": 0,
+          "basically": 0,
+          "actually": 0,
+          "sort of": 0,
+          "kind of": 0
+        },
+        "average_words_per_sentence": 5.0,
+        "unique_word_ratio": 1.0,
+        "transition_signals": [],
+        "action_signals": [],
+        "outcome_signals": []
+      },
+      "limitations": [
+        "Short transcript; interpret scores cautiously and gather more evidence.",
+        "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+        "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+        "Use equivalent prompts and capture conditions; recruiter review is required."
+      ]
+    }
+  }
+}

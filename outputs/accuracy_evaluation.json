@@ -1,0 +1,10 @@
+{
+  "sessions_evaluated": 8,
+  "mean_absolute_error": 1.41,
+  "mean_signed_error": 0.33,
+  "exact_match_rate_pct": 0.0,
+  "within_5_points_rate_pct": 100.0,
+  "inconsistency_count": 0,
+  "inconsistency_threshold_points": 5.0,
+  "interpretation": "Descriptive agreement against synthetic manual reference scores; not validated model accuracy."
+}

@@ -1,0 +1,51 @@
+{
+  "hesitation_markers": {
+    "repeated_adjacent_words": [],
+    "repeated_word_count": 0,
+    "uncertainty_phrases": [
+      {
+        "phrase": "i think",
+        "count": 2
+      }
+    ],
+    "uncertainty_phrase_count": 2,
+    "long_pauses": [
+      {
+        "after_word": "think",
+        "before_word": "I",
+        "gap_seconds": 2.4
+      }
+    ],
+    "long_pause_count": 1,
+    "pause_threshold_seconds": 2.0,
+    "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+  },
+  "sentiment": {
+    "label": "POSITIVE",
+    "positive_count": 2,
+    "negative_count": 1,
+    "neutral_count": 14,
+    "polarity_score": 33.33,
+    "evidence_terms": {
+      "positive": [
+        "improved",
+        "successfully"
+      ],
+      "negative": [
+        "difficult"
+      ]
+    },
+    "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+  },
+  "contradiction_flags": [],
+  "response_evidence_score": 75.0,
+  "response_evidence_label": "STRONG_EVIDENCE",
+  "recruiter_review_required": true,
+  "limitations": [
+    "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+    "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+    "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+    "Contradiction flags are clarification prompts, not dishonesty findings.",
+    "Do not use as an automated hiring decision or candidate ranking."
+  ]
+}

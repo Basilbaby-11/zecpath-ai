@@ -1,0 +1,1211 @@
+{
+  "pipeline_version": "days33-39-integrated-prototype-1.0",
+  "candidate": {
+    "candidate_id": "SIM-INTEGRATED-001",
+    "candidate_name": "Jordan Lee",
+    "role": "Junior AI Engineer",
+    "interview_date": "2026-12-01"
+  },
+  "selected_questions": [
+    {
+      "question_id": "HR-SI-FR-001",
+      "question_text": "Could you briefly introduce yourself and highlight the skills or experiences most relevant to this role?"
+    },
+    {
+      "question_id": "HR-CJ-FR-001",
+      "question_text": "What experiences during your education or training influenced your career direction?"
+    },
+    {
+      "question_id": "HR-SW-ALL-001",
+      "question_text": "What is one work-related strength you rely on, and one area you are actively trying to improve?"
+    },
+    {
+      "question_id": "HR-TW-ALL-001",
+      "question_text": "Tell me about a time you worked with others to complete a shared task or resolve a disagreement."
+    },
+    {
+      "question_id": "HR-CG-ALL-001",
+      "question_text": "What skills or responsibilities would you like to develop over the next two to three years?"
+    }
+  ],
+  "processed_question_count": 5,
+  "question_results": [
+    {
+      "question_id": "HR-SI-FR-001",
+      "question_text": "Could you briefly introduce yourself and highlight the skills or experiences most relevant to this role?",
+      "transcript": "My final year project was a document classification system. I designed the data pipeline, developed the preprocessing steps, trained a baseline model, and tested the output on a held-out set. As a result, I improved the validation score after fixing inconsistent labels.",
+      "communication": {
+        "overall_score": 83.22,
+        "fluency_score": 85.0,
+        "grammar_score": 77.0,
+        "vocabulary_score": 83.77,
+        "clarity_score": 85.0,
+        "answer_structure_score": 85,
+        "filler_word_count": 0,
+        "filler_words_per_100": 0.0,
+        "word_count": 43,
+        "sentence_count": 3,
+        "normalization_applied": false,
+        "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+        "evidence": {
+          "component_weights": {
+            "fluency": 0.2,
+            "grammar": 0.2,
+            "vocabulary": 0.15,
+            "clarity": 0.25,
+            "answer_structure": 0.2
+          },
+          "component_scores": {
+            "fluency": 85.0,
+            "grammar": 77.0,
+            "vocabulary": 83.77,
+            "clarity": 85.0,
+            "answer_structure": 85
+          },
+          "filler_counts": {
+            "um": 0,
+            "uh": 0,
+            "erm": 0,
+            "like": 0,
+            "you know": 0,
+            "basically": 0,
+            "actually": 0,
+            "sort of": 0,
+            "kind of": 0
+          },
+          "average_words_per_sentence": 14.33,
+          "unique_word_ratio": 0.837,
+          "transition_signals": [
+            "as a result"
+          ],
+          "action_signals": [
+            "designed",
+            "developed",
+            "improved",
+            "tested"
+          ],
+          "outcome_signals": [
+            "improved",
+            "result"
+          ]
+        },
+        "limitations": [
+          "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+          "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+          "Use equivalent prompts and capture conditions; recruiter review is required."
+        ]
+      },
+      "behavioral_signals": {
+        "hesitation_markers": {
+          "repeated_adjacent_words": [],
+          "repeated_word_count": 0,
+          "uncertainty_phrases": [],
+          "uncertainty_phrase_count": 0,
+          "long_pauses": [],
+          "long_pause_count": 0,
+          "pause_threshold_seconds": 2.0,
+          "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+        },
+        "sentiment": {
+          "label": "POSITIVE",
+          "positive_count": 1,
+          "negative_count": 0,
+          "neutral_count": 42,
+          "polarity_score": 100.0,
+          "evidence_terms": {
+            "positive": [
+              "improved"
+            ],
+            "negative": []
+          },
+          "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+        },
+        "contradiction_flags": [],
+        "response_evidence_score": 100.0,
+        "response_evidence_label": "STRONG_EVIDENCE",
+        "recruiter_review_required": true,
+        "limitations": [
+          "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+          "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+          "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+          "Contradiction flags are clarification prompts, not dishonesty findings.",
+          "Do not use as an automated hiring decision or candidate ranking."
+        ]
+      },
+      "follow_up": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 43,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      }
+    },
+    {
+      "question_id": "HR-CJ-FR-001",
+      "question_text": "What experiences during your education or training influenced your career direction?",
+      "transcript": "During a group project, we had a disagreement about the database design. I compared the options against the requirements, created a small test, discussed the results with my teammates, and we selected the simpler design. We completed the integration before the deadline.",
+      "communication": {
+        "overall_score": 80.07,
+        "fluency_score": 85.0,
+        "grammar_score": 77.0,
+        "vocabulary_score": 80.65,
+        "clarity_score": 74.29,
+        "answer_structure_score": 85,
+        "filler_word_count": 0,
+        "filler_words_per_100": 0.0,
+        "word_count": 42,
+        "sentence_count": 3,
+        "normalization_applied": false,
+        "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+        "evidence": {
+          "component_weights": {
+            "fluency": 0.2,
+            "grammar": 0.2,
+            "vocabulary": 0.15,
+            "clarity": 0.25,
+            "answer_structure": 0.2
+          },
+          "component_scores": {
+            "fluency": 85.0,
+            "grammar": 77.0,
+            "vocabulary": 80.65,
+            "clarity": 74.29,
+            "answer_structure": 85
+          },
+          "filler_counts": {
+            "um": 0,
+            "uh": 0,
+            "erm": 0,
+            "like": 0,
+            "you know": 0,
+            "basically": 0,
+            "actually": 0,
+            "sort of": 0,
+            "kind of": 0
+          },
+          "average_words_per_sentence": 14.0,
+          "unique_word_ratio": 0.738,
+          "transition_signals": [],
+          "action_signals": [
+            "created"
+          ],
+          "outcome_signals": [
+            "completed"
+          ]
+        },
+        "limitations": [
+          "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+          "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+          "Use equivalent prompts and capture conditions; recruiter review is required."
+        ]
+      },
+      "behavioral_signals": {
+        "hesitation_markers": {
+          "repeated_adjacent_words": [
+            "design"
+          ],
+          "repeated_word_count": 1,
+          "uncertainty_phrases": [],
+          "uncertainty_phrase_count": 0,
+          "long_pauses": [],
+          "long_pause_count": 0,
+          "pause_threshold_seconds": 2.0,
+          "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+        },
+        "sentiment": {
+          "label": "POSITIVE",
+          "positive_count": 1,
+          "negative_count": 0,
+          "neutral_count": 41,
+          "polarity_score": 100.0,
+          "evidence_terms": {
+            "positive": [
+              "completed"
+            ],
+            "negative": []
+          },
+          "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+        },
+        "contradiction_flags": [],
+        "response_evidence_score": 100.0,
+        "response_evidence_label": "STRONG_EVIDENCE",
+        "recruiter_review_required": true,
+        "limitations": [
+          "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+          "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+          "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+          "Contradiction flags are clarification prompts, not dishonesty findings.",
+          "Do not use as an automated hiring decision or candidate ranking."
+        ]
+      },
+      "follow_up": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 42,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      }
+    },
+    {
+      "question_id": "HR-SW-ALL-001",
+      "question_text": "What is one work-related strength you rely on, and one area you are actively trying to improve?",
+      "transcript": "I am interested in AI engineering because I enjoy building practical systems. I completed two machine learning projects, learned Python and model evaluation, and I want to improve my deployment skills. I plan to practise API development and testing.",
+      "communication": {
+        "overall_score": 84.0,
+        "fluency_score": 85.0,
+        "grammar_score": 77.0,
+        "vocabulary_score": 83.45,
+        "clarity_score": 88.33,
+        "answer_structure_score": 85,
+        "filler_word_count": 0,
+        "filler_words_per_100": 0.0,
+        "word_count": 39,
+        "sentence_count": 3,
+        "normalization_applied": false,
+        "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+        "evidence": {
+          "component_weights": {
+            "fluency": 0.2,
+            "grammar": 0.2,
+            "vocabulary": 0.15,
+            "clarity": 0.25,
+            "answer_structure": 0.2
+          },
+          "component_scores": {
+            "fluency": 85.0,
+            "grammar": 77.0,
+            "vocabulary": 83.45,
+            "clarity": 88.33,
+            "answer_structure": 85
+          },
+          "filler_counts": {
+            "um": 0,
+            "uh": 0,
+            "erm": 0,
+            "like": 0,
+            "you know": 0,
+            "basically": 0,
+            "actually": 0,
+            "sort of": 0,
+            "kind of": 0
+          },
+          "average_words_per_sentence": 13.0,
+          "unique_word_ratio": 0.821,
+          "transition_signals": [
+            "because"
+          ],
+          "action_signals": [
+            "learned"
+          ],
+          "outcome_signals": [
+            "completed"
+          ]
+        },
+        "limitations": [
+          "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+          "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+          "Use equivalent prompts and capture conditions; recruiter review is required."
+        ]
+      },
+      "behavioral_signals": {
+        "hesitation_markers": {
+          "repeated_adjacent_words": [],
+          "repeated_word_count": 0,
+          "uncertainty_phrases": [],
+          "uncertainty_phrase_count": 0,
+          "long_pauses": [],
+          "long_pause_count": 0,
+          "pause_threshold_seconds": 2.0,
+          "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+        },
+        "sentiment": {
+          "label": "POSITIVE",
+          "positive_count": 1,
+          "negative_count": 0,
+          "neutral_count": 38,
+          "polarity_score": 100.0,
+          "evidence_terms": {
+            "positive": [
+              "completed"
+            ],
+            "negative": []
+          },
+          "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+        },
+        "contradiction_flags": [],
+        "response_evidence_score": 50.0,
+        "response_evidence_label": "PARTIAL_EVIDENCE",
+        "recruiter_review_required": true,
+        "limitations": [
+          "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+          "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+          "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+          "Contradiction flags are clarification prompts, not dishonesty findings.",
+          "Do not use as an automated hiring decision or candidate ranking."
+        ]
+      },
+      "follow_up": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 39,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      }
+    },
+    {
+      "question_id": "HR-TW-ALL-001",
+      "question_text": "Tell me about a time you worked with others to complete a shared task or resolve a disagreement.",
+      "transcript": "One strength is structured problem solving. For example, when a model produced inconsistent output, I checked the input data, reproduced the issue, fixed the preprocessing logic, and reran the tests. The result was a more stable pipeline.",
+      "communication": {
+        "overall_score": 83.55,
+        "fluency_score": 85.0,
+        "grammar_score": 77.0,
+        "vocabulary_score": 86.0,
+        "clarity_score": 85.0,
+        "answer_structure_score": 85,
+        "filler_word_count": 0,
+        "filler_words_per_100": 0.0,
+        "word_count": 37,
+        "sentence_count": 3,
+        "normalization_applied": false,
+        "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+        "evidence": {
+          "component_weights": {
+            "fluency": 0.2,
+            "grammar": 0.2,
+            "vocabulary": 0.15,
+            "clarity": 0.25,
+            "answer_structure": 0.2
+          },
+          "component_scores": {
+            "fluency": 85.0,
+            "grammar": 77.0,
+            "vocabulary": 86.0,
+            "clarity": 85.0,
+            "answer_structure": 85
+          },
+          "filler_counts": {
+            "um": 0,
+            "uh": 0,
+            "erm": 0,
+            "like": 0,
+            "you know": 0,
+            "basically": 0,
+            "actually": 0,
+            "sort of": 0,
+            "kind of": 0
+          },
+          "average_words_per_sentence": 12.33,
+          "unique_word_ratio": 0.865,
+          "transition_signals": [
+            "for example"
+          ],
+          "action_signals": [],
+          "outcome_signals": [
+            "result"
+          ]
+        },
+        "limitations": [
+          "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+          "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+          "Use equivalent prompts and capture conditions; recruiter review is required."
+        ]
+      },
+      "behavioral_signals": {
+        "hesitation_markers": {
+          "repeated_adjacent_words": [],
+          "repeated_word_count": 0,
+          "uncertainty_phrases": [],
+          "uncertainty_phrase_count": 0,
+          "long_pauses": [],
+          "long_pause_count": 0,
+          "pause_threshold_seconds": 2.0,
+          "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+        },
+        "sentiment": {
+          "label": "NEGATIVE",
+          "positive_count": 0,
+          "negative_count": 2,
+          "neutral_count": 35,
+          "polarity_score": -100.0,
+          "evidence_terms": {
+            "positive": [],
+            "negative": [
+              "issue",
+              "problem"
+            ]
+          },
+          "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+        },
+        "contradiction_flags": [],
+        "response_evidence_score": 100.0,
+        "response_evidence_label": "STRONG_EVIDENCE",
+        "recruiter_review_required": true,
+        "limitations": [
+          "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+          "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+          "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+          "Contradiction flags are clarification prompts, not dishonesty findings.",
+          "Do not use as an automated hiring decision or candidate ranking."
+        ]
+      },
+      "follow_up": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 37,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      }
+    },
+    {
+      "question_id": "HR-CG-ALL-001",
+      "question_text": "What skills or responsibilities would you like to develop over the next two to three years?",
+      "transcript": "I can start within a reasonable notice period. I am comfortable working with a team, documenting tasks, and asking for clarification when requirements are unclear.",
+      "communication": {
+        "overall_score": 69.79,
+        "fluency_score": 85.0,
+        "grammar_score": 77.0,
+        "vocabulary_score": 85.93,
+        "clarity_score": 70.0,
+        "answer_structure_score": 35,
+        "filler_word_count": 0,
+        "filler_words_per_100": 0.0,
+        "word_count": 25,
+        "sentence_count": 2,
+        "normalization_applied": false,
+        "normalization_note": "Ratios/rates used; no bonus for longer answers.",
+        "evidence": {
+          "component_weights": {
+            "fluency": 0.2,
+            "grammar": 0.2,
+            "vocabulary": 0.15,
+            "clarity": 0.25,
+            "answer_structure": 0.2
+          },
+          "component_scores": {
+            "fluency": 85.0,
+            "grammar": 77.0,
+            "vocabulary": 85.93,
+            "clarity": 70.0,
+            "answer_structure": 35
+          },
+          "filler_counts": {
+            "um": 0,
+            "uh": 0,
+            "erm": 0,
+            "like": 0,
+            "you know": 0,
+            "basically": 0,
+            "actually": 0,
+            "sort of": 0,
+            "kind of": 0
+          },
+          "average_words_per_sentence": 12.5,
+          "unique_word_ratio": 0.92,
+          "transition_signals": [],
+          "action_signals": [],
+          "outcome_signals": []
+        },
+        "limitations": [
+          "Transcript-only: does not assess accent, dialect, pronunciation, vocal delivery, or actual speaking rate.",
+          "Grammar, clarity, and structure are heuristic proxies; validate against human-rated examples.",
+          "Use equivalent prompts and capture conditions; recruiter review is required."
+        ]
+      },
+      "behavioral_signals": {
+        "hesitation_markers": {
+          "repeated_adjacent_words": [],
+          "repeated_word_count": 0,
+          "uncertainty_phrases": [],
+          "uncertainty_phrase_count": 0,
+          "long_pauses": [],
+          "long_pause_count": 0,
+          "pause_threshold_seconds": 2.0,
+          "note": "Observable transcript/timing patterns only; not proof of stress, low confidence, dishonesty, or poor ability."
+        },
+        "sentiment": {
+          "label": "NEGATIVE",
+          "positive_count": 0,
+          "negative_count": 1,
+          "neutral_count": 24,
+          "polarity_score": -100.0,
+          "evidence_terms": {
+            "positive": [],
+            "negative": [
+              "unclear"
+            ]
+          },
+          "note": "Lexicon language polarity only; not a measure of emotion, stress, or personality."
+        },
+        "contradiction_flags": [],
+        "response_evidence_score": 75.0,
+        "response_evidence_label": "STRONG_EVIDENCE",
+        "recruiter_review_required": true,
+        "limitations": [
+          "No psychological confidence, stress, anxiety, honesty, or personality inference is made.",
+          "Pauses and repetition may reflect thinking time, language processing, accessibility needs, or recording issues.",
+          "Sentiment is a simple lexicon and may miss context, sarcasm, negation, and language variation.",
+          "Contradiction flags are clarification prompts, not dishonesty findings.",
+          "Do not use as an automated hiring decision or candidate ranking."
+        ]
+      },
+      "follow_up": {
+        "eligible": true,
+        "trigger": "EXAMPLE_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "SHORT_ANSWER_NEEDS_EXAMPLE",
+        "suggested_prompt": "Could you share one specific example or project that demonstrates your answer?",
+        "analysis": {
+          "word_count": 25,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": false,
+          "has_outcome": false,
+          "missing_detail": true,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE",
+            "NO_ACTION_DETAIL",
+            "NO_OUTCOME_DETAIL"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      }
+    }
+  ],
+  "day34_follow_up_decisions": [
+    {
+      "question_id": "HR-SI-FR-001",
+      "decision": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 43,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      },
+      "state": {
+        "session_id": "INT-SIM-001",
+        "question_id": "HR-SI-FR-001",
+        "primary_question": "Could you briefly introduce yourself and highlight the skills or experiences most relevant to this role?",
+        "follow_up_count": 0,
+        "max_follow_ups": 2,
+        "asked_prompts": [],
+        "asked_trigger_types": [],
+        "response_history": [
+          "My final year project was a document classification system. I designed the data pipeline, developed the preprocessing steps, trained a baseline model, and tested the output on a held-out set. As a result, I improved the validation score after fixing inconsistent labels."
+        ],
+        "status": "FOLLOW_UP_PENDING",
+        "version": 1,
+        "last_decision": {
+          "eligible": true,
+          "trigger": "SCENARIO_BASED",
+          "next_action": "ASK_FOLLOW_UP",
+          "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+          "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+          "analysis": {
+            "word_count": 43,
+            "depth": "DETAILED",
+            "vague": false,
+            "has_example": false,
+            "has_action": true,
+            "has_outcome": true,
+            "missing_detail": false,
+            "reasons": [
+              "NO_CONCRETE_EXAMPLE"
+            ]
+          },
+          "follow_up_number": 1,
+          "state_version": 1
+        }
+      }
+    },
+    {
+      "question_id": "HR-CJ-FR-001",
+      "decision": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 42,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      },
+      "state": {
+        "session_id": "INT-SIM-001",
+        "question_id": "HR-CJ-FR-001",
+        "primary_question": "What experiences during your education or training influenced your career direction?",
+        "follow_up_count": 0,
+        "max_follow_ups": 2,
+        "asked_prompts": [],
+        "asked_trigger_types": [],
+        "response_history": [
+          "During a group project, we had a disagreement about the database design. I compared the options against the requirements, created a small test, discussed the results with my teammates, and we selected the simpler design. We completed the integration before the deadline."
+        ],
+        "status": "FOLLOW_UP_PENDING",
+        "version": 1,
+        "last_decision": {
+          "eligible": true,
+          "trigger": "SCENARIO_BASED",
+          "next_action": "ASK_FOLLOW_UP",
+          "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+          "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+          "analysis": {
+            "word_count": 42,
+            "depth": "DETAILED",
+            "vague": false,
+            "has_example": false,
+            "has_action": true,
+            "has_outcome": true,
+            "missing_detail": false,
+            "reasons": [
+              "NO_CONCRETE_EXAMPLE"
+            ]
+          },
+          "follow_up_number": 1,
+          "state_version": 1
+        }
+      }
+    },
+    {
+      "question_id": "HR-SW-ALL-001",
+      "decision": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 39,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      },
+      "state": {
+        "session_id": "INT-SIM-001",
+        "question_id": "HR-SW-ALL-001",
+        "primary_question": "What is one work-related strength you rely on, and one area you are actively trying to improve?",
+        "follow_up_count": 0,
+        "max_follow_ups": 2,
+        "asked_prompts": [],
+        "asked_trigger_types": [],
+        "response_history": [
+          "I am interested in AI engineering because I enjoy building practical systems. I completed two machine learning projects, learned Python and model evaluation, and I want to improve my deployment skills. I plan to practise API development and testing."
+        ],
+        "status": "FOLLOW_UP_PENDING",
+        "version": 1,
+        "last_decision": {
+          "eligible": true,
+          "trigger": "SCENARIO_BASED",
+          "next_action": "ASK_FOLLOW_UP",
+          "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+          "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+          "analysis": {
+            "word_count": 39,
+            "depth": "DETAILED",
+            "vague": false,
+            "has_example": false,
+            "has_action": true,
+            "has_outcome": true,
+            "missing_detail": false,
+            "reasons": [
+              "NO_CONCRETE_EXAMPLE"
+            ]
+          },
+          "follow_up_number": 1,
+          "state_version": 1
+        }
+      }
+    },
+    {
+      "question_id": "HR-TW-ALL-001",
+      "decision": {
+        "eligible": true,
+        "trigger": "SCENARIO_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+        "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+        "analysis": {
+          "word_count": 37,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": true,
+          "has_outcome": true,
+          "missing_detail": false,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      },
+      "state": {
+        "session_id": "INT-SIM-001",
+        "question_id": "HR-TW-ALL-001",
+        "primary_question": "Tell me about a time you worked with others to complete a shared task or resolve a disagreement.",
+        "follow_up_count": 0,
+        "max_follow_ups": 2,
+        "asked_prompts": [],
+        "asked_trigger_types": [],
+        "response_history": [
+          "One strength is structured problem solving. For example, when a model produced inconsistent output, I checked the input data, reproduced the issue, fixed the preprocessing logic, and reran the tests. The result was a more stable pipeline."
+        ],
+        "status": "FOLLOW_UP_PENDING",
+        "version": 1,
+        "last_decision": {
+          "eligible": true,
+          "trigger": "SCENARIO_BASED",
+          "next_action": "ASK_FOLLOW_UP",
+          "reason": "DETAILED_ANSWER_ELIGIBLE_FOR_SCENARIO_PROBE",
+          "suggested_prompt": "Imagine a similar situation with a tighter deadline or an unexpected obstacle. How would you approach it, and why?",
+          "analysis": {
+            "word_count": 37,
+            "depth": "DETAILED",
+            "vague": false,
+            "has_example": false,
+            "has_action": true,
+            "has_outcome": true,
+            "missing_detail": false,
+            "reasons": [
+              "NO_CONCRETE_EXAMPLE"
+            ]
+          },
+          "follow_up_number": 1,
+          "state_version": 1
+        }
+      }
+    },
+    {
+      "question_id": "HR-CG-ALL-001",
+      "decision": {
+        "eligible": true,
+        "trigger": "EXAMPLE_BASED",
+        "next_action": "ASK_FOLLOW_UP",
+        "reason": "SHORT_ANSWER_NEEDS_EXAMPLE",
+        "suggested_prompt": "Could you share one specific example or project that demonstrates your answer?",
+        "analysis": {
+          "word_count": 25,
+          "depth": "DETAILED",
+          "vague": false,
+          "has_example": false,
+          "has_action": false,
+          "has_outcome": false,
+          "missing_detail": true,
+          "reasons": [
+            "NO_CONCRETE_EXAMPLE",
+            "NO_ACTION_DETAIL",
+            "NO_OUTCOME_DETAIL"
+          ]
+        },
+        "follow_up_number": 1,
+        "state_version": 1
+      },
+      "state": {
+        "session_id": "INT-SIM-001",
+        "question_id": "HR-CG-ALL-001",
+        "primary_question": "What skills or responsibilities would you like to develop over the next two to three years?",
+        "follow_up_count": 0,
+        "max_follow_ups": 2,
+        "asked_prompts": [],
+        "asked_trigger_types": [],
+        "response_history": [
+          "I can start within a reasonable notice period. I am comfortable working with a team, documenting tasks, and asking for clarification when requirements are unclear."
+        ],
+        "status": "FOLLOW_UP_PENDING",
+        "version": 1,
+        "last_decision": {
+          "eligible": true,
+          "trigger": "EXAMPLE_BASED",
+          "next_action": "ASK_FOLLOW_UP",
+          "reason": "SHORT_ANSWER_NEEDS_EXAMPLE",
+          "suggested_prompt": "Could you share one specific example or project that demonstrates your answer?",
+          "analysis": {
+            "word_count": 25,
+            "depth": "DETAILED",
+            "vague": false,
+            "has_example": false,
+            "has_action": false,
+            "has_outcome": false,
+            "missing_detail": true,
+            "reasons": [
+              "NO_CONCRETE_EXAMPLE",
+              "NO_ACTION_DETAIL",
+              "NO_OUTCOME_DETAIL"
+            ]
+          },
+          "follow_up_number": 1,
+          "state_version": 1
+        }
+      }
+    }
+  ],
+  "day37_hr_interview_report": {
+    "candidate_id": "SIM-INTEGRATED-001",
+    "interview_id": "INT-SIM-001",
+    "overall_score": 83.93,
+    "rating_label": "GOOD_EVIDENCE",
+    "question_count": 5,
+    "answered_question_count": 5,
+    "coverage_percent": 100.0,
+    "component_averages": {
+      "answer_relevance": 84.0,
+      "communication": 80.13,
+      "confidence_evidence": 85.0,
+      "consistency": 87.0
+    },
+    "question_scores": [
+      {
+        "question_id": "HR-SI-FR-001",
+        "score": 89.1,
+        "component_scores": {
+          "answer_relevance": 88.0,
+          "communication": 83.22,
+          "confidence_evidence": 100.0,
+          "consistency": 90.0
+        },
+        "weighted_contributions": {
+          "answer_relevance": 30.8,
+          "communication": 20.8,
+          "confidence_evidence": 15.0,
+          "consistency": 22.5
+        },
+        "evidence": {
+          "answer_relevance_note": "Illustrative reviewer rubric score; verify against the full answer.",
+          "communication_source": "Day 35 CommunicationScoringModel",
+          "consistency_note": "Illustrative reviewer assessment.",
+          "confidence_evidence": {
+            "relevant": true,
+            "specific_example": true,
+            "action_described": true,
+            "outcome_described": true
+          },
+          "available_weight_percent": 100.0
+        },
+        "missing_components": []
+      },
+      {
+        "question_id": "HR-CJ-FR-001",
+        "score": 85.67,
+        "component_scores": {
+          "answer_relevance": 84.0,
+          "communication": 80.07,
+          "confidence_evidence": 100.0,
+          "consistency": 85.0
+        },
+        "weighted_contributions": {
+          "answer_relevance": 29.4,
+          "communication": 20.02,
+          "confidence_evidence": 15.0,
+          "consistency": 21.25
+        },
+        "evidence": {
+          "answer_relevance_note": "Illustrative reviewer rubric score; verify against the full answer.",
+          "communication_source": "Day 35 CommunicationScoringModel",
+          "consistency_note": "Illustrative reviewer assessment.",
+          "confidence_evidence": {
+            "relevant": true,
+            "specific_example": true,
+            "action_described": true,
+            "outcome_described": true
+          },
+          "available_weight_percent": 100.0
+        },
+        "missing_components": []
+      },
+      {
+        "question_id": "HR-SW-ALL-001",
+        "score": 77.7,
+        "component_scores": {
+          "answer_relevance": 82.0,
+          "communication": 84.0,
+          "confidence_evidence": 50.0,
+          "consistency": 82.0
+        },
+        "weighted_contributions": {
+          "answer_relevance": 28.7,
+          "communication": 21.0,
+          "confidence_evidence": 7.5,
+          "consistency": 20.5
+        },
+        "evidence": {
+          "answer_relevance_note": "Illustrative reviewer rubric score; verify against the full answer.",
+          "communication_source": "Day 35 CommunicationScoringModel",
+          "consistency_note": "Illustrative reviewer assessment.",
+          "confidence_evidence": {
+            "relevant": true,
+            "specific_example": false,
+            "action_described": true,
+            "outcome_described": false
+          },
+          "available_weight_percent": 100.0
+        },
+        "missing_components": []
+      },
+      {
+        "question_id": "HR-TW-ALL-001",
+        "score": 87.99,
+        "component_scores": {
+          "answer_relevance": 86.0,
+          "communication": 83.55,
+          "confidence_evidence": 100.0,
+          "consistency": 88.0
+        },
+        "weighted_contributions": {
+          "answer_relevance": 30.1,
+          "communication": 20.89,
+          "confidence_evidence": 15.0,
+          "consistency": 22.0
+        },
+        "evidence": {
+          "answer_relevance_note": "Illustrative reviewer rubric score; verify against the full answer.",
+          "communication_source": "Day 35 CommunicationScoringModel",
+          "consistency_note": "Illustrative reviewer assessment.",
+          "confidence_evidence": {
+            "relevant": true,
+            "specific_example": true,
+            "action_described": true,
+            "outcome_described": true
+          },
+          "available_weight_percent": 100.0
+        },
+        "missing_components": []
+      },
+      {
+        "question_id": "HR-CG-ALL-001",
+        "score": 79.2,
+        "component_scores": {
+          "answer_relevance": 80.0,
+          "communication": 69.79,
+          "confidence_evidence": 75.0,
+          "consistency": 90.0
+        },
+        "weighted_contributions": {
+          "answer_relevance": 28.0,
+          "communication": 17.45,
+          "confidence_evidence": 11.25,
+          "consistency": 22.5
+        },
+        "evidence": {
+          "answer_relevance_note": "Illustrative reviewer rubric score; verify against the full answer.",
+          "communication_source": "Day 35 CommunicationScoringModel",
+          "consistency_note": "Illustrative reviewer assessment.",
+          "confidence_evidence": {
+            "relevant": true,
+            "specific_example": true,
+            "action_described": true,
+            "outcome_described": false
+          },
+          "available_weight_percent": 100.0
+        },
+        "missing_components": []
+      }
+    ],
+    "scoring_weights": {
+      "answer_relevance": 0.35,
+      "communication": 0.25,
+      "confidence_evidence": 0.15,
+      "consistency": 0.25
+    },
+    "normalization_method": "Equal mean of per-question weighted scores; available components renormalized per question.",
+    "interpretation_notes": [
+      "Each answered question contributes equally to the interview average; transcript length does not add points.",
+      "Missing components are excluded and the remaining configured weights are proportionally renormalized for that question.",
+      "Coverage reports the percentage of questions with at least one valid scoring component; low coverage requires caution.",
+      "Confidence is an answer-evidence rubric (relevance, example, action, outcome), not psychological confidence or stress.",
+      "Consistency is an evidence-alignment input supplied by the upstream review process; possible contradictions require human clarification.",
+      "This score is decision support only. Recruiters must review the evidence and make final decisions."
+    ]
+  },
+  "day38_aptitude": {
+    "logical_reasoning": {
+      "question_id": "LOG-001",
+      "score": 80.0,
+      "dimension_scores": {
+        "logical_correctness": 4,
+        "reasoning_process": 4,
+        "problem_solving_approach": 4,
+        "explanation_clarity": 4
+      },
+      "weights_used": {
+        "logical_correctness": 0.35,
+        "reasoning_process": 0.3,
+        "problem_solving_approach": 0.2,
+        "explanation_clarity": 0.15
+      },
+      "coverage": 1.0,
+      "interpretation": "GOOD_REASONING_EVIDENCE"
+    },
+    "situational_judgement": {
+      "scenario_id": "SJT-001",
+      "score": 80.0,
+      "dimension_scores": {
+        "issue_identification": 4,
+        "prioritisation": 4,
+        "action_quality": 4,
+        "communication_and_escalation": 4,
+        "risk_awareness": 4
+      },
+      "coverage": 1.0,
+      "interpretation": "GOOD_SITUATIONAL_EVIDENCE"
+    },
+    "overall_aptitude_score": 80.0
+  },
+  "day39_recruiter_summary": {
+    "report_version": "1.0",
+    "candidate": {
+      "candidate_id": "SIM-INTEGRATED-001",
+      "candidate_name": "Jordan Lee",
+      "role": "Junior AI Engineer",
+      "interview_date": "2026-12-01"
+    },
+    "overall_hr_performance": {
+      "score": 81.97,
+      "score_coverage": 1.0,
+      "component_scores": {
+        "hr_interview_score": 83.93,
+        "logical_reasoning_score": 80.0,
+        "situational_judgement_score": 80.0
+      },
+      "interpretation": "GOOD_EVIDENCE"
+    },
+    "candidate_strengths": [
+      "Explains technical decisions with relevant examples",
+      "Describes personal actions and testing steps"
+    ],
+    "development_areas": [
+      "Could quantify project outcomes more consistently",
+      "One or more answers were routed for a dynamic follow-up to gather additional evidence"
+    ],
+    "job_related_work_style_indicators": [
+      "Described collaborative decision-making",
+      "Provided examples of documenting and testing work"
+    ],
+    "risk_flags": [],
+    "inconsistencies": [],
+    "communication_summary": {
+      "overall_score": 80.13,
+      "summary": "Average transcript-based Day 35 communication score across answered questions."
+    },
+    "behavioral_signal_summary": {
+      "summary": "Analyzed 5 responses; observations are descriptive only.",
+      "notable_observations": [
+        "Question HR-SI-FR-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.",
+        "Question HR-CJ-FR-001: 1 repeated-word types, 0 uncertainty phrases, 0 long pauses.",
+        "Question HR-SW-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.",
+        "Question HR-TW-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.",
+        "Question HR-CG-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses."
+      ]
+    },
+    "hr_interview_summary": {
+      "overall_score": 83.93,
+      "interpretation": "GOOD_EVIDENCE",
+      "summary": "Day 37 weighted score across answered HR questions."
+    },
+    "aptitude_summary": {
+      "summary": "Day 38 rubric scores; missing rubric inputs remain unavailable."
+    },
+    "evidence_and_limitations": [
+      "Day 35 communication scores are transcript-only heuristic proxies.",
+      "Day 36 signals are observable text/timestamp patterns, not psychological or honesty assessments.",
+      "Day 37 answer relevance and consistency scores are supplied rubric inputs.",
+      "Day 38 aptitude scores require explicit rubric ratings.",
+      "A human recruiter must review source evidence and make the final decision."
+    ],
+    "human_review_required": true,
+    "natural_language_summary": "Interview summary for Jordan Lee (SIM-INTEGRATED-001) for the Junior AI Engineer role. The combined evidence score is 81.97/100 (GOOD_EVIDENCE). Observed strengths: Explains technical decisions with relevant examples; Describes personal actions and testing steps. Development areas: Could quantify project outcomes more consistently; One or more answers were routed for a dynamic follow-up to gather additional evidence. Job-related work indicators: Described collaborative decision-making; Provided examples of documenting and testing work. This report organises supplied assessment evidence and is not an automated hiring recommendation. A recruiter must review the source evidence and context."
+  },
+  "day39_recruiter_markdown": "# Interview Summary — Jordan Lee\\n- Candidate ID: SIM-INTEGRATED-001\\n- Role: Junior AI Engineer\\n- Interview date: 2026-12-01\\n\\n## Overall HR performance\\n- Combined evidence score: 81.97\\n- Interpretation: GOOD_EVIDENCE\\n- Score coverage: 1.0\\n\\n## Candidate strengths\\n- Explains technical decisions with relevant examples\\n- Describes personal actions and testing steps\\n\\n## Development areas\\n- Could quantify project outcomes more consistently\\n- One or more answers were routed for a dynamic follow-up to gather additional evidence\\n\\n## Job-related work-style indicators\\n- Described collaborative decision-making\\n- Provided examples of documenting and testing work\\n\\n## Risk flags\\n- None supplied\\n\\n## Inconsistencies\\n- None flagged\\n\\n## Communication\\n```json\\n{\n  \"overall_score\": 80.13,\n  \"summary\": \"Average transcript-based Day 35 communication score across answered questions.\"\n}\\n```\\n\\n## Behavioral signals\\n```json\\n{\n  \"summary\": \"Analyzed 5 responses; observations are descriptive only.\",\n  \"notable_observations\": [\n    \"Question HR-SI-FR-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.\",\n    \"Question HR-CJ-FR-001: 1 repeated-word types, 0 uncertainty phrases, 0 long pauses.\",\n    \"Question HR-SW-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.\",\n    \"Question HR-TW-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.\",\n    \"Question HR-CG-ALL-001: 0 repeated-word types, 0 uncertainty phrases, 0 long pauses.\"\n  ]\n}\\n```\\n\\n## HR interview\\n```json\\n{\n  \"overall_score\": 83.93,\n  \"interpretation\": \"GOOD_EVIDENCE\",\n  \"summary\": \"Day 37 weighted score across answered HR questions.\"\n}\\n```\\n\\n## Aptitude\\n```json\\n{\n  \"summary\": \"Day 38 rubric scores; missing rubric inputs remain unavailable.\"\n}\\n```\\n\\n## Natural-language summary\\nInterview summary for Jordan Lee (SIM-INTEGRATED-001) for the Junior AI Engineer role. The combined evidence score is 81.97/100 (GOOD_EVIDENCE). Observed strengths: Explains technical decisions with relevant examples; Describes personal actions and testing steps. Development areas: Could quantify project outcomes more consistently; One or more answers were routed for a dynamic follow-up to gather additional evidence. Job-related work indicators: Described collaborative decision-making; Provided examples of documenting and testing work. This report organises supplied assessment evidence and is not an automated hiring recommendation. A recruiter must review the source evidence and context.\\n\\n> Human review required. This report is decision support, not a hiring decision.\\n",
+  "human_review_required": true
+}
