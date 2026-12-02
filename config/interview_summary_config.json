@@ -1,0 +1,30 @@
+{
+  "overall_weights": {
+    "hr_interview_score": 0.5,
+    "logical_reasoning_score": 0.25,
+    "situational_judgement_score": 0.25
+  },
+  "score_bands": [
+    {
+      "min": 85,
+      "label": "STRONG_EVIDENCE"
+    },
+    {
+      "min": 70,
+      "label": "GOOD_EVIDENCE"
+    },
+    {
+      "min": 50,
+      "label": "DEVELOPING_EVIDENCE"
+    },
+    {
+      "min": 0,
+      "label": "LIMITED_EVIDENCE"
+    }
+  ],
+  "policy": {
+    "human_review_required": true,
+    "cultural_fit_scoring": false,
+    "use_job_related_work_indicators": true
+  }
+}

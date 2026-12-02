@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "filler_terms": [
+    "um",
+    "uh",
+    "erm",
+    "er",
+    "you know",
+    "basically",
+    "like",
+    "so yeah"
+  ],
+  "uncertainty_phrases": [
+    "i am not sure",
+    "i'm not sure",
+    "not sure",
+    "i think",
+    "maybe",
+    "perhaps",
+    "possibly",
+    "i guess",
+    "i don't know",
+    "i am unsure",
+    "i'm unsure",
+    "uncertain"
+  ],
+  "positive_terms": [
+    "enjoy",
+    "interested",
+    "successfully",
+    "improved",
+    "achieved",
+    "completed",
+    "effective",
+    "confident",
+    "good",
+    "strong",
+    "learned",
+    "solved"
+  ],
+  "negative_terms": [
+    "failed",
+    "difficult",
+    "problem",
+    "issue",
+    "struggled",
+    "unable",
+    "poor",
+    "bad",
+    "confusing",
+    "mistake",
+    "weak"
+  ],
+  "pause_threshold_seconds": 1.5,
+  "long_pause_threshold_seconds": 3.0,
+  "pace_bands_wpm": {
+    "slow_max": 100,
+    "fast_min": 180
+  },
+  "minimum_confidence_score": 0,
+  "notes": "Lexicon and timing heuristics are language-dependent baseline indicators, not psychological or personality assessments."
+}

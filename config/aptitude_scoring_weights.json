@@ -1,0 +1,10 @@
+{
+  "scale_max": 5,
+  "weights": {
+    "logical_correctness": 0.35,
+    "reasoning_process": 0.3,
+    "problem_solving_approach": 0.2,
+    "explanation_clarity": 0.15
+  },
+  "note": "Configurable prototype defaults; not validated hiring predictors."
+}

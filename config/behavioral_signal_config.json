@@ -1,0 +1,25 @@
+{
+  "name": "Zecpath Observable Behavioral Signal Analyzer",
+  "version": "1.0",
+  "long_pause_threshold_seconds": 2.0,
+  "signals": [
+    "long_pauses",
+    "repeated_words",
+    "uncertainty_phrases",
+    "sentiment_polarity",
+    "possible_contradictions"
+  ],
+  "response_evidence_fields": [
+    "relevant",
+    "specific_example",
+    "action_described",
+    "outcome_described"
+  ],
+  "policy": {
+    "psychological_confidence_or_stress_inference": false,
+    "honesty_inference": false,
+    "automated_hiring_decision": false,
+    "recruiter_review_required": true,
+    "do_not_score_accent_or_dialect": true
+  }
+}

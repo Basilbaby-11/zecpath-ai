@@ -1,0 +1,26 @@
+{
+  "engine_name": "Zecpath Dynamic Follow-Up Engine",
+  "version": "1.0.0",
+  "max_follow_ups_per_question": 2,
+  "similarity_threshold": 0.72,
+  "response_depth_word_bands": {
+    "simple_max_exclusive": 8,
+    "moderate_max_exclusive": 25,
+    "detailed_min": 25
+  },
+  "triggers": {
+    "CLARIFICATION": "Empty, vague, or generic answer",
+    "EXAMPLE_BASED": "Short answer without a concrete example",
+    "DEEPENING": "Answer lacks action or outcome detail",
+    "SCENARIO_BASED": "Detailed answer with observable action evidence"
+  },
+  "repetition_guard": {
+    "enabled": true,
+    "similarity_metric": "Jaccard"
+  },
+  "policy": {
+    "do_not_infer_psychological_confidence": true,
+    "do_not_repeat_prompt": true,
+    "recruiter_final_decision": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "engine_name": "Zecpath HR Interview Scoring Engine",
+  "version": "1.0.0",
+  "score_range": {
+    "minimum": 0,
+    "maximum": 100
+  },
+  "weights": {
+    "answer_relevance": 0.35,
+    "communication": 0.25,
+    "confidence_evidence": 0.15,
+    "consistency": 0.25
+  },
+  "confidence_evidence_rubric": {
+    "relevant": 25,
+    "specific_example": 25,
+    "action_described": 25,
+    "outcome_described": 25
+  },
+  "rating_bands": {
+    "STRONG_EVIDENCE": "85-100",
+    "GOOD_EVIDENCE": "70-84.99",
+    "DEVELOPING_EVIDENCE": "55-69.99",
+    "LIMITED_EVIDENCE": "0-54.99",
+    "NOT_ASSESSABLE": "No score"
+  },
+  "normalization": {
+    "question_aggregation": "equal mean of per-question scores",
+    "missing_components": "renormalize available weights per question",
+    "transcript_length": "no direct length bonus",
+    "coverage": "answered scored questions / total questions"
+  },
+  "governance": {
+    "psychological_confidence_inference": false,
+    "automated_hiring_decision": false,
+    "human_review_required": true
+  }
+}

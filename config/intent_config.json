@@ -1,0 +1,6 @@
+{
+  "engine_version": "rule_based_baseline_v1",
+  "supported_intents": ["skills", "experience", "availability", "salary_expectation"],
+  "confidence_policy": "null until calibrated against labeled validation data",
+  "notes": "Patterns are defined in intent_classifier.py and entity_extractor.py; add domain-specific synonyms after evaluation."
+}

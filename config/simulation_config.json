@@ -1,0 +1,15 @@
+{
+  "overall_weights": {
+    "communication": 0.15,
+    "behavioral": 0.1,
+    "hr_interview": 0.35,
+    "logical_reasoning": 0.2,
+    "situational_judgement": 0.2
+  },
+  "inconsistency_threshold": 5.0,
+  "score_range": [
+    0,
+    100
+  ],
+  "manual_reference_definition": "Illustrative reference scores assigned for this synthetic test set; not actual reviewer annotations."
+}

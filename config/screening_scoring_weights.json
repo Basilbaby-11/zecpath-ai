@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "parameter_weights": {
+    "clarity": 0.2,
+    "relevance": 0.35,
+    "completeness": 0.25,
+    "consistency": 0.2
+  },
+  "minimum_answer_characters": 12,
+  "filler_terms": [
+    "um",
+    "uh",
+    "erm",
+    "you know",
+    "basically",
+    "like"
+  ],
+  "low_confidence_threshold": 0.7,
+  "review_threshold": 70,
+  "notes": "Weights are proposed baseline settings and must be validated on a representative, job-related dataset. Consistency is not scored from a single isolated answer; unavailable dimensions are excluded and remaining weights are renormalized."
+}

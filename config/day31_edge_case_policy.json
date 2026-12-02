@@ -1,0 +1,14 @@
+{
+  "max_retries_per_question": 2,
+  "minimum_audio_duration_seconds": 0.8,
+  "minimum_stt_confidence_advisory": 0.45,
+  "minimum_snr_db": 8.0,
+  "maximum_clipping_ratio": 0.02,
+  "minimum_answer_words": 2,
+  "mixed_script_action": "human_review",
+  "language_metadata_conflict_action": "human_review",
+  "stt_service_failure_action": "mark_for_follow_up",
+  "automatic_rejection_enabled": false,
+  "unusable_transcripts_are_scoreable": false,
+  "preserve_previously_accepted_answers": true
+}

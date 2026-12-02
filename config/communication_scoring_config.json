@@ -1,0 +1,33 @@
+{
+  "model": "Zecpath Communication Skill Scoring Model",
+  "version": "1.0",
+  "score_range": [
+    0,
+    100
+  ],
+  "weights": {
+    "fluency": 0.2,
+    "grammar": 0.2,
+    "vocabulary": 0.15,
+    "clarity": 0.25,
+    "answer_structure": 0.2
+  },
+  "filler_words": [
+    "um",
+    "uh",
+    "erm",
+    "like",
+    "you know",
+    "basically",
+    "actually",
+    "sort of",
+    "kind of"
+  ],
+  "normalization": [
+    "Use rates and ratios instead of raw counts where possible",
+    "Do not reward answer length alone",
+    "Flag answers under 20 words for cautious interpretation",
+    "Do not score accent, dialect, pronunciation, pitch, age, gender, or demographic proxies"
+  ],
+  "human_review_required": true
+}

@@ -1,0 +1,40 @@
+{
+  "role_families": [
+    "TECHNICAL",
+    "NON_TECHNICAL"
+  ],
+  "experience_bands": [
+    "FRESHER",
+    "EXPERIENCED"
+  ],
+  "required_hr_categories": [
+    "SELF_INTRODUCTION",
+    "CAREER_JOURNEY",
+    "STRENGTHS_WEAKNESSES",
+    "TEAMWORK_CULTURE_FIT",
+    "CAREER_GOALS",
+    "AVAILABILITY_COMMITMENT"
+  ],
+  "conversation_phases": [
+    "INTRODUCTION",
+    "CORE_HR_QUESTIONS",
+    "ROLE_BASED_EVALUATION",
+    "CLOSING"
+  ],
+  "max_follow_ups_per_question": 2,
+  "rubric": {
+    "min_score": 1,
+    "max_score": 5,
+    "allow_not_assessed": true
+  },
+  "selection_rules": {
+    "approved_only": true,
+    "allow_all_fallback": true,
+    "avoid_duplicate_question_ids": true,
+    "one_primary_question_at_a_time": true
+  },
+  "decision_policy": {
+    "automated_final_hiring_decision": false,
+    "recruiter_review_required": true
+  }
+}

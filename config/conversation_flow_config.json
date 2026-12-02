@@ -1,0 +1,14 @@
+{
+  "max_retries_per_question": 2,
+  "silence_timeout_seconds": 7,
+  "repeated_answer_similarity_threshold": 0.92,
+  "confusion_intents": [
+    "confused",
+    "clarification_requested",
+    "unknown"
+  ],
+  "end_call_after_consecutive_technical_failures": 1,
+  "save_transcript_after_each_accepted_answer": true,
+  "human_handoff_enabled": true,
+  "notes": "Timeout and similarity values are integration settings. The pure Python controller receives detected events from telephony/STT/NLU adapters."
+}
