@@ -6,7 +6,7 @@ PATTERNS = {
     'skills': [r'\b(?:python|java|javascript|typescript|sql|pytorch|tensorflow|fastapi|react|docker|aws|machine learning|ml|nlp|ai|programming|coding|skills?|technolog(?:y|ies)|frameworks?)\b'],
     'experience': [r'\b(?:experience|internship|intern|worked|working|developed|built|projects?|years?|months?|fresher|previous role)\b'],
     'availability': [r'\b(?:join|joining|available|availability|notice period|immediately|immediate|next week|next month|start date|after \d+ (?:days?|weeks?|months?))\b'],
-    'salary_expectation': [r'\b(?:salary|compensation|ctc|lpa|lakhs?|expected pay|expect|per month|per year|monthly|annually|inr|₹|rs\.?|usd|\$|aud)\b'],
+    'salary_expectation': [r'\b(?:salary|compensation|ctc|lpa|lakhs?|expected pay|per month|per year|monthly|annually|inr|₹|rs\.?|usd|\$|aud)\b'],
 }
 
 QUESTION_HINTS = {
