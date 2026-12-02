@@ -1,0 +1,626 @@
+{
+  "report_title": "Day 30 – Screening System Testing & Optimization Report",
+  "report_version": "1.0",
+  "evaluation_scope": "Curated human-labelled synthetic benchmark plus a smoke-test analysis of the supplied Day 25–27 sample session.",
+  "benchmark": {
+    "name": "Day 30 curated screening benchmark",
+    "labeling_note": "Expected intents and routes are manually assigned illustrative labels for software testing. This small synthetic benchmark is not representative hiring validation. Route labels mark answers needing a missing detail (for example internship duration, exact joining date or salary range) as FOLLOW_UP rather than treating incomplete extraction as a rejection.",
+    "intent_detection": {
+      "scenario_count": 20,
+      "target_intent_inclusion_accuracy": 1.0,
+      "primary_intent_accuracy": 0.9,
+      "macro_f1": 0.8992,
+      "confusion_matrix": {
+        "availability": {
+          "availability": 4,
+          "experience": 0,
+          "salary_expectation": 0,
+          "skills": 0,
+          "unknown": 0
+        },
+        "experience": {
+          "availability": 0,
+          "experience": 3,
+          "salary_expectation": 0,
+          "skills": 1,
+          "unknown": 0
+        },
+        "salary_expectation": {
+          "availability": 0,
+          "experience": 1,
+          "salary_expectation": 3,
+          "skills": 0,
+          "unknown": 0
+        },
+        "skills": {
+          "availability": 0,
+          "experience": 0,
+          "salary_expectation": 0,
+          "skills": 4,
+          "unknown": 0
+        },
+        "unknown": {
+          "availability": 0,
+          "experience": 0,
+          "salary_expectation": 0,
+          "skills": 0,
+          "unknown": 4
+        }
+      },
+      "per_intent_metrics": {
+        "availability": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "experience": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1": 0.75
+        },
+        "salary_expectation": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571
+        },
+        "skills": {
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8889
+        },
+        "unknown": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "scenario_results": [
+        {
+          "scenario_id": "S01",
+          "human_intent": "skills",
+          "ai_intents": [
+            "skills"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S02",
+          "human_intent": "skills",
+          "ai_intents": [
+            "skills"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S03",
+          "human_intent": "skills",
+          "ai_intents": [
+            "skills",
+            "experience"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S04",
+          "human_intent": "experience",
+          "ai_intents": [
+            "experience"
+          ],
+          "intent_match": true,
+          "human_route": "FOLLOW_UP",
+          "understanding_complete": false,
+          "missing_fields": [
+            "experience"
+          ],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S05",
+          "human_intent": "experience",
+          "ai_intents": [
+            "experience"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S06",
+          "human_intent": "experience",
+          "ai_intents": [
+            "skills",
+            "experience"
+          ],
+          "intent_match": true,
+          "human_route": "FOLLOW_UP",
+          "understanding_complete": false,
+          "missing_fields": [
+            "experience"
+          ],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S07",
+          "human_intent": "availability",
+          "ai_intents": [
+            "availability"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S08",
+          "human_intent": "availability",
+          "ai_intents": [
+            "availability"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S09",
+          "human_intent": "availability",
+          "ai_intents": [
+            "availability"
+          ],
+          "intent_match": true,
+          "human_route": "FOLLOW_UP",
+          "understanding_complete": false,
+          "missing_fields": [
+            "availability"
+          ],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S10",
+          "human_intent": "salary_expectation",
+          "ai_intents": [
+            "salary_expectation"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S11",
+          "human_intent": "salary_expectation",
+          "ai_intents": [
+            "experience",
+            "salary_expectation"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S12",
+          "human_intent": "salary_expectation",
+          "ai_intents": [
+            "salary_expectation"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S13",
+          "human_intent": "unknown",
+          "ai_intents": [
+            "unknown"
+          ],
+          "intent_match": true,
+          "human_route": "HUMAN_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S14",
+          "human_intent": "unknown",
+          "ai_intents": [
+            "unknown"
+          ],
+          "intent_match": true,
+          "human_route": "HUMAN_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S15",
+          "human_intent": "unknown",
+          "ai_intents": [
+            "unknown"
+          ],
+          "intent_match": true,
+          "human_route": "HUMAN_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S16",
+          "human_intent": "unknown",
+          "ai_intents": [
+            "unknown"
+          ],
+          "intent_match": true,
+          "human_route": "HUMAN_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S17",
+          "human_intent": "skills",
+          "ai_intents": [
+            "skills"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S18",
+          "human_intent": "experience",
+          "ai_intents": [
+            "experience"
+          ],
+          "intent_match": true,
+          "human_route": "RECRUITER_REVIEW",
+          "understanding_complete": true,
+          "missing_fields": [],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S19",
+          "human_intent": "availability",
+          "ai_intents": [
+            "availability"
+          ],
+          "intent_match": true,
+          "human_route": "FOLLOW_UP",
+          "understanding_complete": false,
+          "missing_fields": [
+            "availability"
+          ],
+          "is_off_topic": false
+        },
+        {
+          "scenario_id": "S20",
+          "human_intent": "salary_expectation",
+          "ai_intents": [
+            "salary_expectation"
+          ],
+          "intent_match": true,
+          "human_route": "FOLLOW_UP",
+          "understanding_complete": false,
+          "missing_fields": [
+            "salary_expectation"
+          ],
+          "is_off_topic": false
+        }
+      ]
+    },
+    "human_vs_ai_route_comparison": {
+      "route_agreement": 1.0,
+      "route_confusion_matrix": {
+        "RECRUITER_REVIEW": {
+          "RECRUITER_REVIEW": 11,
+          "FOLLOW_UP": 0,
+          "HUMAN_REVIEW": 0
+        },
+        "FOLLOW_UP": {
+          "RECRUITER_REVIEW": 0,
+          "FOLLOW_UP": 5,
+          "HUMAN_REVIEW": 0
+        },
+        "HUMAN_REVIEW": {
+          "RECRUITER_REVIEW": 0,
+          "FOLLOW_UP": 0,
+          "HUMAN_REVIEW": 4
+        }
+      }
+    },
+    "route_comparison_rows": [
+      {
+        "scenario_id": "S01",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S02",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S03",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S04",
+        "human_route": "FOLLOW_UP",
+        "ai_route": "FOLLOW_UP",
+        "route_match": true,
+        "score": 80.94,
+        "reason": "Required information is missing or answer completeness is not confirmed."
+      },
+      {
+        "scenario_id": "S05",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S06",
+        "human_route": "FOLLOW_UP",
+        "ai_route": "FOLLOW_UP",
+        "route_match": true,
+        "score": 80.94,
+        "reason": "Required information is missing or answer completeness is not confirmed."
+      },
+      {
+        "scenario_id": "S07",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S08",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S09",
+        "human_route": "FOLLOW_UP",
+        "ai_route": "FOLLOW_UP",
+        "route_match": true,
+        "score": 80.94,
+        "reason": "Required information is missing or answer completeness is not confirmed."
+      },
+      {
+        "scenario_id": "S10",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S11",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S12",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S13",
+        "human_route": "HUMAN_REVIEW",
+        "ai_route": "HUMAN_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Intent is unknown or response may be off-topic; human context review required."
+      },
+      {
+        "scenario_id": "S14",
+        "human_route": "HUMAN_REVIEW",
+        "ai_route": "HUMAN_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Intent is unknown or response may be off-topic; human context review required."
+      },
+      {
+        "scenario_id": "S15",
+        "human_route": "HUMAN_REVIEW",
+        "ai_route": "HUMAN_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Intent is unknown or response may be off-topic; human context review required."
+      },
+      {
+        "scenario_id": "S16",
+        "human_route": "HUMAN_REVIEW",
+        "ai_route": "HUMAN_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Intent is unknown or response may be off-topic; human context review required."
+      },
+      {
+        "scenario_id": "S17",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 93.44,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S18",
+        "human_route": "RECRUITER_REVIEW",
+        "ai_route": "RECRUITER_REVIEW",
+        "route_match": true,
+        "score": 82.5,
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "scenario_id": "S19",
+        "human_route": "FOLLOW_UP",
+        "ai_route": "FOLLOW_UP",
+        "route_match": true,
+        "score": 80.94,
+        "reason": "Required information is missing or answer completeness is not confirmed."
+      },
+      {
+        "scenario_id": "S20",
+        "human_route": "FOLLOW_UP",
+        "ai_route": "FOLLOW_UP",
+        "route_match": true,
+        "score": 79.69,
+        "reason": "Required information is missing or answer completeness is not confirmed."
+      }
+    ]
+  },
+  "optimization": {
+    "intent_classifier": "Expanded technology, employment, availability and salary vocabulary; removed generic bare 'expect' salary trigger to reduce unrelated salary false positives.",
+    "scoring_threshold": 65.0,
+    "threshold_sweep": [
+      {
+        "review_threshold": 55.0,
+        "route_counts": {
+          "RECRUITER_REVIEW": 11,
+          "FOLLOW_UP": 5,
+          "HUMAN_REVIEW": 4
+        },
+        "automatic_rejections": 0
+      },
+      {
+        "review_threshold": 65.0,
+        "route_counts": {
+          "RECRUITER_REVIEW": 11,
+          "FOLLOW_UP": 5,
+          "HUMAN_REVIEW": 4
+        },
+        "automatic_rejections": 0
+      },
+      {
+        "review_threshold": 75.0,
+        "route_counts": {
+          "RECRUITER_REVIEW": 11,
+          "FOLLOW_UP": 5,
+          "HUMAN_REVIEW": 4
+        },
+        "automatic_rejections": 0
+      },
+      {
+        "review_threshold": 85.0,
+        "route_counts": {
+          "RECRUITER_REVIEW": 9,
+          "FOLLOW_UP": 5,
+          "HUMAN_REVIEW": 6
+        },
+        "automatic_rejections": 0
+      }
+    ],
+    "automatic_rejections": 0,
+    "false_rejection_rate": "Not applicable: the system does not issue automatic rejection decisions.",
+    "false_rejection_safeguard": "Automatic rejection is disabled. Low scores, unknown intents and missing information route to human review or follow-up.",
+    "conversation_logic": "Retains bounded retries, polite rephrasing, duplicate-answer handling, candidate-requested human handoff and safe technical-error termination."
+  },
+  "simulated_calls": {
+    "calls_simulated": 2,
+    "calls_completed": 2,
+    "accepted_answers": 5,
+    "recovery_events": 3
+  },
+  "real_sample_smoke_test": {
+    "day25_answers": 5,
+    "day26_overall_score": 86.38,
+    "day26_status": "REVIEW_REQUIRED",
+    "scored_question_count": 5,
+    "mean_question_score": 86.38,
+    "day27_average_speaking_rate_wpm": 126.38,
+    "day27_sentiment_summary": {
+      "positive": 3,
+      "neutral": 2,
+      "negative": 0
+    },
+    "optimized_question_routes": [
+      {
+        "question_id": "candidate_01_strong",
+        "score": 82.5,
+        "route": "RECRUITER_REVIEW",
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "question_id": "candidate_02_fresher",
+        "score": 82.5,
+        "route": "RECRUITER_REVIEW",
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "question_id": "candidate_03_average",
+        "score": 82.5,
+        "route": "RECRUITER_REVIEW",
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "question_id": "candidate_04_weak",
+        "score": 92.19,
+        "route": "RECRUITER_REVIEW",
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      },
+      {
+        "question_id": "candidate_05_experienced_hesitant",
+        "score": 92.19,
+        "route": "RECRUITER_REVIEW",
+        "reason": "Score meets the 65 threshold; recruiter review is still required."
+      }
+    ]
+  },
+  "limitations": [
+    "The human labels are curated illustrative test labels, not independent expert annotations.",
+    "The benchmark contains only 20 scenarios and cannot establish production accuracy or fairness.",
+    "The supplied real sample contains only three answers and is a smoke test, not a representative validation cohort.",
+    "No automatic candidate rejection is performed; a recruiter must make the hiring decision.",
+    "Sentiment, pauses, filler words and speaking pace are descriptive only and must not determine hiring outcomes."
+  ],
+  "recommendations": [
+    "Collect a larger consented, representative dataset with two independent human annotators.",
+    "Report per-intent precision, recall and F1 by role and language before production.",
+    "Calibrate score thresholds on job-related criteria and monitor false-rejection rates.",
+    "Keep unknown, incomplete and low-confidence responses in human review rather than rejection."
+  ]
+}

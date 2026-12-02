@@ -1,0 +1,267 @@
+{
+  "candidate_id": "candidate_04_weak",
+  "state": "COMPLETED",
+  "question_count": 10,
+  "accepted_answer_count": 10,
+  "event_history": [
+    {
+      "from": "IDLE",
+      "event": "START_CALL",
+      "to": "GREETING",
+      "details": {}
+    },
+    {
+      "from": "GREETING",
+      "event": "GREETING_COMPLETED",
+      "to": "ASKING",
+      "details": {}
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 0
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "INTRO_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "INTRO_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 1
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "EDU_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "EDU_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 2
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "EXP_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "EXP_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 3
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 4
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_002"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_002"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 5
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_003"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "AI_ENGINEER_SKILL_003"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 6
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "LOC_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "LOC_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 7
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "LOC_002"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "LOC_002"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 8
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "SAL_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "SAL_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "QUESTION_ASKED",
+      "to": "WAITING_FOR_RESPONSE",
+      "details": {
+        "question_index": 9
+      }
+    },
+    {
+      "from": "WAITING_FOR_RESPONSE",
+      "event": "RESPONSE_RECEIVED",
+      "to": "PROCESSING_RESPONSE",
+      "details": {
+        "question_id": "NOTICE_001"
+      }
+    },
+    {
+      "from": "PROCESSING_RESPONSE",
+      "event": "ANSWER_ACCEPTED",
+      "to": "ASKING",
+      "details": {
+        "question_id": "NOTICE_001"
+      }
+    },
+    {
+      "from": "ASKING",
+      "event": "SCREENING_COMPLETED",
+      "to": "COMPLETED",
+      "details": {}
+    }
+  ],
+  "note": "Offline replay of the recorded monologue; not a live voice call or real-time conversation."
+}

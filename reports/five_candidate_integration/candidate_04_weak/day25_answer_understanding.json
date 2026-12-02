@@ -1,0 +1,514 @@
+[
+  {
+    "question_id": "INTRO_001",
+    "question": "Could you briefly introduce yourself and tell me what interests you about this role?",
+    "category": "INTRODUCTION",
+    "answer": "I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field",
+    "status": "success",
+    "stt_result": {
+      "text": "I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience",
+        "skills"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "INTRO_001",
+          "text": "I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field",
+          "speaker": "candidate",
+          "sequence_no": 1,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.35347801416672414,
+          "experience": 0.4281057092499999,
+          "availability": 0.2156309880694889,
+          "salary_expectation": 0.23047725428176882
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "EDU_001",
+    "question": "What is your highest completed educational qualification, and what was your field of study?",
+    "category": "EDUCATION",
+    "answer": "My highest qualification is Bachelor of Computer Applications",
+    "status": "success",
+    "stt_result": {
+      "text": "My highest qualification is Bachelor of Computer Applications",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "EDU_001",
+          "text": "My highest qualification is Bachelor of Computer Applications",
+          "speaker": "candidate",
+          "sequence_no": 2,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.40354976598302605,
+          "experience": 0.45001417056556464,
+          "availability": 0.21336805725950736,
+          "salary_expectation": 0.3302689585751467
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "EXP_001",
+    "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+    "category": "EXPERIENCE",
+    "answer": "I am a fresher",
+    "status": "success",
+    "stt_result": {
+      "text": "I am a fresher",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": {
+          "duration_months": 0,
+          "type": "fresher"
+        },
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [
+          "experience"
+        ],
+        "transcript_metadata": {
+          "question_id": "EXP_001",
+          "text": "I am a fresher",
+          "speaker": "candidate",
+          "sequence_no": 3,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.22773095892522213,
+          "experience": 0.5545658977038533,
+          "availability": 0.22237756413409684,
+          "salary_expectation": 0.1190489411100185
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_001",
+    "question": "Can you describe an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it?",
+    "category": "SKILLS",
+    "answer": "I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly",
+    "status": "success",
+    "stt_result": {
+      "text": "I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "skills",
+      "intents": [
+        "skills",
+        "experience"
+      ],
+      "entities": {
+        "skills": [
+          "Python"
+        ],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_001",
+          "text": "I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly",
+          "speaker": "candidate",
+          "sequence_no": 4,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.32938995654073866,
+          "experience": 0.2516478355673524,
+          "availability": 0.03964366827654585,
+          "salary_expectation": 0.09591419668650543
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_002",
+    "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+    "category": "SKILLS",
+    "answer": "I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works",
+    "status": "success",
+    "stt_result": {
+      "text": "I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience",
+        "skills"
+      ],
+      "entities": {
+        "skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_002",
+          "text": "I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works",
+          "speaker": "candidate",
+          "sequence_no": 5,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.45365003386533287,
+          "experience": 0.22555108940378857,
+          "availability": 0.01950411158801434,
+          "salary_expectation": 0.03799460992798792
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_003",
+    "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+    "category": "SKILLS",
+    "answer": "For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet",
+    "status": "success",
+    "stt_result": {
+      "text": "For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_003",
+          "text": "For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet",
+          "speaker": "candidate",
+          "sequence_no": 6,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.2774227770280602,
+          "experience": 0.11061133937519936,
+          "availability": 0.08803379303646561,
+          "salary_expectation": -0.010484057688628479
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "LOC_001",
+    "question": "Which city are you currently based in, and are you able to work from the job's stated location and work arrangement?",
+    "category": "LOCATION",
+    "answer": "I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult",
+    "status": "success",
+    "stt_result": {
+      "text": "I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "unknown",
+      "intents": [
+        "unknown"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "LOC_001",
+          "text": "I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult",
+          "speaker": "candidate",
+          "sequence_no": 7,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.20938009514599595,
+          "experience": 0.22674403531994733,
+          "availability": 0.18965032778174548,
+          "salary_expectation": 0.250528530408321
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "LOC_002",
+    "question": "Are you legally authorised to work in the country where this role is based, or would you require employer-sponsored work authorisation?",
+    "category": "LOCATION",
+    "answer": "I am authorized to work in India",
+    "status": "success",
+    "stt_result": {
+      "text": "I am authorized to work in India",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "unknown",
+      "intents": [
+        "unknown"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "LOC_002",
+          "text": "I am authorized to work in India",
+          "speaker": "candidate",
+          "sequence_no": 8,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.2801429939111271,
+          "experience": 0.324741302073153,
+          "availability": 0.3643001717251738,
+          "salary_expectation": 0.37208730846882176
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "SAL_001",
+    "question": "What is your expected salary or compensation range for this position?",
+    "category": "SALARY",
+    "answer": "My salary expectation is around 3 lakh rupees per year, but I can discuss it",
+    "status": "success",
+    "stt_result": {
+      "text": "My salary expectation is around 3 lakh rupees per year, but I can discuss it",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience",
+        "salary_expectation"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "salary_expectation"
+      ],
+      "follow_up_question": "What salary amount, currency, and pay period do you expect?",
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [
+          "salary_expectation"
+        ],
+        "transcript_metadata": {
+          "question_id": "SAL_001",
+          "text": "My salary expectation is around 3 lakh rupees per year, but I can discuss it",
+          "speaker": "candidate",
+          "sequence_no": 9,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.22228129540478486,
+          "experience": 0.2727577398610552,
+          "availability": 0.17304014105061918,
+          "salary_expectation": 0.7003488594239227
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "NOTICE_001",
+    "question": "What is your current notice period, and what is the earliest date you could join if selected?",
+    "category": "NOTICE_PERIOD",
+    "answer": "I would need around two weeks to join",
+    "status": "success",
+    "stt_result": {
+      "text": "I would need around two weeks to join",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "availability",
+      "intents": [
+        "availability"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "availability"
+      ],
+      "follow_up_question": "When exactly would you be able to join?",
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [
+          "availability"
+        ],
+        "transcript_metadata": {
+          "question_id": "NOTICE_001",
+          "text": "I would need around two weeks to join",
+          "speaker": "candidate",
+          "sequence_no": 10,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.15438958697837352,
+          "experience": 0.2983483491643918,
+          "availability": 0.7209048797027281,
+          "salary_expectation": 0.14852988187681282
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  }
+]

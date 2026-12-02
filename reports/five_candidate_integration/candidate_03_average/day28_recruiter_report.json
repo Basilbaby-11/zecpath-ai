@@ -1,0 +1,289 @@
+{
+  "report_type": "AI Candidate Screening Report",
+  "report_version": "1.0",
+  "generated_at": "2026-11-22T13:34:31.482167+00:00",
+  "candidate": {
+    "candidate_id": "candidate_03_average",
+    "candidate_name": "Not provided",
+    "application_id": "NOT_PROVIDED",
+    "role_title": "AI Engineer"
+  },
+  "screening_overview": {
+    "overall_screening_score": 82.19,
+    "score_scale": "0-100",
+    "screening_status": "REVIEW_REQUIRED",
+    "human_review_required": true,
+    "questions_received": 7,
+    "questions_scored": 5
+  },
+  "key_answers": [
+    {
+      "question_id": "INTRO_001",
+      "question": "Could you briefly introduce yourself and tell me what interests you about this role?",
+      "answer": "My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work",
+      "answer_summary": "My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work",
+      "detected_intents": [
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Python",
+        "Machine Learning"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "EDU_001",
+      "question": "What is your highest completed educational qualification, and what was your field of study?",
+      "answer": "My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects",
+      "answer_summary": "My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "EXP_001",
+      "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+      "answer": "I have no full-time professional experience. I worked on two college projects",
+      "answer_summary": "I have no full-time professional experience. I worked on two college projects",
+      "detected_intents": [
+        "experience"
+      ],
+      "confirmed_skills": [],
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "experience"
+      ],
+      "off_topic": false,
+      "screening_score": 80.94,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 85.0,
+        "completeness": 60.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "Day 25 did not mark answer complete",
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_001",
+      "question": "Can you describe an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it?",
+      "answer": "One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now",
+      "answer_summary": "One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now",
+      "detected_intents": [
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Python"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_002",
+      "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+      "answer": "I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models",
+      "answer_summary": "I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_003",
+      "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+      "answer": "After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary",
+      "answer_summary": "After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in…",
+      "detected_intents": [
+        "unknown"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "LOC_002",
+      "question": "Are you legally authorised to work in the country where this role is based, or would you require employer-sponsored work authorisation?",
+      "answer": "I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days",
+      "answer_summary": "I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days",
+      "detected_intents": [
+        "availability",
+        "experience",
+        "salary_expectation"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Skills identified in screening",
+      "evidence": "Python, Machine Learning",
+      "source": "Day 25 entity extraction"
+    },
+    {
+      "title": "Detailed response provided",
+      "evidence": "INTRO_001: My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I…",
+      "source": "Candidate transcript"
+    },
+    {
+      "title": "At least one response marked complete",
+      "evidence": "Day 25 answer validation marked one or more responses complete.",
+      "source": "Day 25 validation"
+    }
+  ],
+  "risks_and_review_items": [
+    {
+      "level": "review",
+      "title": "Screening score requires recruiter review",
+      "evidence": "Day 26 status: REVIEW_REQUIRED; score: 82.19.",
+      "source": "Day 26 screening result"
+    },
+    {
+      "level": "review",
+      "title": "Missing answer information",
+      "evidence": "Some answers have missing fields: EXP_001: experience",
+      "source": "Day 25 answer validation"
+    },
+    {
+      "level": "context",
+      "title": "Uncertainty language observed",
+      "evidence": "One or more configured uncertainty phrases were detected; recruiter should interpret in context.",
+      "source": "Day 27 transcript analysis"
+    }
+  ],
+  "missing_data": [
+    {
+      "field": "experience",
+      "label": "Total professional experience",
+      "status": "not_provided_or_not_extracted"
+    },
+    {
+      "field": "salary_expectation",
+      "label": "Salary expectation",
+      "status": "not_provided_or_not_extracted"
+    },
+    {
+      "field": "availability",
+      "label": "Joining availability / notice period",
+      "status": "not_provided_or_not_extracted"
+    },
+    {
+      "field": "question_required_details",
+      "label": "Question-specific required details",
+      "status": "missing",
+      "details": [
+        {
+          "question_id": "EXP_001",
+          "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+          "missing_fields": [
+            "experience"
+          ]
+        }
+      ]
+    }
+  ],
+  "recruiter_highlights": {
+    "salary_expectation": "Not provided / not extracted",
+    "availability": "Not provided / not extracted",
+    "skill_confirmations": [
+      "Python",
+      "Machine Learning"
+    ],
+    "experience": "Not provided / not extracted"
+  },
+  "communication_summary": {
+    "average_speaking_rate_wpm": 132.59,
+    "total_filler_count": 0,
+    "total_pause_count": 0,
+    "sentiment_summary": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "potential_contradiction_count": 0,
+    "interpretation": "Descriptive transcript indicators only. Do not use sentiment, pauses, filler words or speaking pace as standalone hiring criteria."
+  },
+  "source_versions": {
+    "day25": "Answer Understanding Engine",
+    "day26": "1.0",
+    "day27": "1.0"
+  },
+  "disclaimer": "This report summarizes automated signals and extracted information. It is not an automated hiring decision. Recruiters must verify evidence, consider context and make decisions through a fair human review."
+}

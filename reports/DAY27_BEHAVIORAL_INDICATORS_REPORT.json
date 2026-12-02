@@ -1,0 +1,198 @@
+{
+    "candidate_id": "CANDIDATE_TEST_001",
+    "screening_session_id": "SCREENING_TEST_001",
+    "analysis_version": "1.0",
+    "communication_metrics": {
+        "total_words": 1448,
+        "total_speech_duration_seconds": 687.46,
+        "average_speaking_rate_wpm": 126.38,
+        "total_filler_count": 2,
+        "total_pause_count": 0
+    },
+    "sentiment_summary": {
+        "positive": 3,
+        "neutral": 2,
+        "negative": 0
+    },
+    "question_analysis": [
+        {
+            "question_id": "candidate_01_strong",
+            "status": "analyzed",
+            "word_count": 336,
+            "duration_seconds": 149.0,
+            "speaking_rate_wpm": 135.3,
+            "pace_band": "typical",
+            "hesitation": {
+                "filler_count": 0,
+                "fillers": {},
+                "pause_count": 0,
+                "long_pause_count": 0,
+                "pauses": []
+            },
+            "uncertainty": {
+                "count": 0,
+                "phrases": {}
+            },
+            "sentiment": {
+                "label": "positive",
+                "positive_term_count": 5,
+                "negative_term_count": 1,
+                "positive_terms": {
+                    "enjoy": 1,
+                    "interested": 1,
+                    "completed": 3
+                },
+                "negative_terms": {
+                    "problem": 1
+                }
+            },
+            "signals_limited": false,
+            "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+        },
+        {
+            "question_id": "candidate_02_fresher",
+            "status": "analyzed",
+            "word_count": 309,
+            "duration_seconds": 136.0,
+            "speaking_rate_wpm": 136.32,
+            "pace_band": "typical",
+            "hesitation": {
+                "filler_count": 0,
+                "fillers": {},
+                "pause_count": 0,
+                "long_pause_count": 0,
+                "pauses": []
+            },
+            "uncertainty": {
+                "count": 0,
+                "phrases": {}
+            },
+            "sentiment": {
+                "label": "positive",
+                "positive_term_count": 2,
+                "negative_term_count": 0,
+                "positive_terms": {
+                    "completed": 2
+                },
+                "negative_terms": {}
+            },
+            "signals_limited": false,
+            "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+        },
+        {
+            "question_id": "candidate_03_average",
+            "status": "analyzed",
+            "word_count": 252,
+            "duration_seconds": 114.04,
+            "speaking_rate_wpm": 132.59,
+            "pace_band": "typical",
+            "hesitation": {
+                "filler_count": 0,
+                "fillers": {},
+                "pause_count": 0,
+                "long_pause_count": 0,
+                "pauses": []
+            },
+            "uncertainty": {
+                "count": 1,
+                "phrases": {
+                    "i think": 1
+                }
+            },
+            "sentiment": {
+                "label": "neutral",
+                "positive_term_count": 1,
+                "negative_term_count": 1,
+                "positive_terms": {
+                    "interested": 1
+                },
+                "negative_terms": {
+                    "poor": 1
+                }
+            },
+            "signals_limited": false,
+            "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+        },
+        {
+            "question_id": "candidate_04_weak",
+            "status": "analyzed",
+            "word_count": 220,
+            "duration_seconds": 109.32,
+            "speaking_rate_wpm": 120.75,
+            "pace_band": "typical",
+            "hesitation": {
+                "filler_count": 1,
+                "fillers": {
+                    "like": 1
+                },
+                "pause_count": 0,
+                "long_pause_count": 0,
+                "pauses": []
+            },
+            "uncertainty": {
+                "count": 0,
+                "phrases": {}
+            },
+            "sentiment": {
+                "label": "neutral",
+                "positive_term_count": 1,
+                "negative_term_count": 1,
+                "positive_terms": {
+                    "completed": 1
+                },
+                "negative_terms": {
+                    "difficult": 1
+                }
+            },
+            "signals_limited": false,
+            "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+        },
+        {
+            "question_id": "candidate_05_experienced_hesitant",
+            "status": "analyzed",
+            "word_count": 331,
+            "duration_seconds": 179.1,
+            "speaking_rate_wpm": 110.89,
+            "pace_band": "typical",
+            "hesitation": {
+                "filler_count": 1,
+                "fillers": {
+                    "like": 1
+                },
+                "pause_count": 0,
+                "long_pause_count": 0,
+                "pauses": []
+            },
+            "uncertainty": {
+                "count": 0,
+                "phrases": {}
+            },
+            "sentiment": {
+                "label": "positive",
+                "positive_term_count": 3,
+                "negative_term_count": 0,
+                "positive_terms": {
+                    "interested": 1,
+                    "completed": 2
+                },
+                "negative_terms": {}
+            },
+            "signals_limited": false,
+            "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+        }
+    ],
+    "potential_contradictions": [],
+    "behavioral_indicators": {
+        "hesitation_observed": true,
+        "uncertainty_language_observed": true,
+        "potential_contradiction_observed": false,
+        "communication_strength_indicators": {
+            "clear_transcript_available": true,
+            "response_length_measured": true,
+            "speaking_pace_measured": true,
+            "sentiment_language_measured": true
+        }
+    },
+    "human_review_required": false,
+    "interpretation_note": "These are descriptive communication signals, not a measure of a candidate's confidence, honesty, personality, emotional state, competence or suitability. Do not rank or reject candidates using sentiment, pauses, accent or speaking pace."
+}

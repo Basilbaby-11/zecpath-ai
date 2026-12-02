@@ -1,0 +1,42 @@
+{
+  "test_name": "parallel_candidate_session_simulation",
+  "batches": [
+    {
+      "candidate_count": 5,
+      "completed": 5,
+      "failed": 0,
+      "all_session_ids_unique": true,
+      "candidate_data_isolated": true,
+      "configured_limits": {
+        "candidate_sessions": 5,
+        "stt_workers": 1,
+        "analysis_workers": 2
+      },
+      "observed_peak_concurrency": {
+        "stt": 1,
+        "analysis": 1
+      },
+      "elapsed_seconds": 0.0427,
+      "scope": "synthetic async orchestration only; no real audio, Faster-Whisper, API server, database or network calls"
+    },
+    {
+      "candidate_count": 10,
+      "completed": 10,
+      "failed": 0,
+      "all_session_ids_unique": true,
+      "candidate_data_isolated": true,
+      "configured_limits": {
+        "candidate_sessions": 5,
+        "stt_workers": 1,
+        "analysis_workers": 2
+      },
+      "observed_peak_concurrency": {
+        "stt": 1,
+        "analysis": 1
+      },
+      "elapsed_seconds": 0.0319,
+      "scope": "synthetic async orchestration only; no real audio, Faster-Whisper, API server, database or network calls"
+    }
+  ],
+  "interpretation": "Validates bounded session orchestration and per-candidate isolation under synthetic load. It does not establish real-time audio/STT throughput or production capacity."
+}

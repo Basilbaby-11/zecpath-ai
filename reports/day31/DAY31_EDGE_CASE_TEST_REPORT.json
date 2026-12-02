@@ -1,0 +1,345 @@
+{
+  "day": 31,
+  "title": "Edge Case & Failure Handling",
+  "mode": "deterministic synthetic software scenarios",
+  "scenario_count": 10,
+  "action_counts": {
+    "accept_for_screening_review": 1,
+    "retry": 6,
+    "human_review": 2,
+    "mark_for_follow_up": 1
+  },
+  "automatic_rejections": 0,
+  "scenarios": [
+    {
+      "scenario_id": "E01",
+      "scenario": "clear_audio",
+      "action": "accept_for_screening_review",
+      "scoreable": true,
+      "reason": "quality_checks_passed",
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E02",
+      "scenario": "poor_asr_confidence",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "low_stt_confidence",
+      "retry_count": 1,
+      "audio": {
+        "status": "review",
+        "reasons": [
+          "low_stt_confidence"
+        ],
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E03",
+      "scenario": "silence",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "no_answer_received",
+      "retry_count": 1,
+      "audio": {
+        "status": "unusable",
+        "reasons": [
+          "empty_transcript"
+        ],
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "missing",
+        "reason": "no_answer_received",
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E04",
+      "scenario": "partial_transcript",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "answer_too_short_for_reliable_assessment",
+      "retry_count": 1,
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "partial",
+        "reason": "answer_too_short_for_reliable_assessment",
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E05",
+      "scenario": "malayalam_english_mixed_scripts",
+      "action": "human_review",
+      "scoreable": false,
+      "reason": "mixed_scripts_detected",
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "human_review",
+        "reasons": [
+          "mixed_scripts_detected"
+        ],
+        "detected_scripts": [
+          "ENG",
+          "malayalam"
+        ],
+        "human_review_required": true
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E06",
+      "scenario": "background_noise_low_snr",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "low_signal_to_noise_ratio",
+      "retry_count": 1,
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "poor_quality",
+        "reasons": [
+          "low_signal_to_noise_ratio"
+        ],
+        "retry_recommended": true
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E07",
+      "scenario": "clipped_audio",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "clipped_audio",
+      "retry_count": 1,
+      "audio": {
+        "status": "unusable",
+        "reasons": [
+          "clipped_audio"
+        ],
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E08",
+      "scenario": "conflicting_language_metadata",
+      "action": "human_review",
+      "scoreable": false,
+      "reason": "language_metadata_conflict",
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "human_review",
+        "reasons": [
+          "language_metadata_conflict"
+        ],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": true
+      },
+      "missing": {
+        "status": "present",
+        "reason": "answer_received",
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E09",
+      "scenario": "short_answer",
+      "action": "retry",
+      "scoreable": false,
+      "reason": "answer_too_short_for_reliable_assessment",
+      "retry_count": 1,
+      "audio": {
+        "status": "acceptable",
+        "reasons": [],
+        "retry_recommended": false,
+        "scoreable": true
+      },
+      "language": {
+        "status": "no_conflict_detected",
+        "reasons": [],
+        "detected_scripts": [
+          "ENG"
+        ],
+        "human_review_required": false
+      },
+      "missing": {
+        "status": "partial",
+        "reason": "answer_too_short_for_reliable_assessment",
+        "retry_recommended": true,
+        "scoreable": false
+      },
+      "noise": {
+        "status": "not_measured",
+        "reasons": [],
+        "retry_recommended": false
+      },
+      "automatic_rejection": false
+    },
+    {
+      "scenario_id": "E10",
+      "scenario": "stt_service_failure",
+      "action": "mark_for_follow_up",
+      "scoreable": false,
+      "reason": "stt_service_failure",
+      "automatic_rejection": false,
+      "preserve_previous_answers": true
+    }
+  ],
+  "limitations": [
+    "No live microphone or telephony capture was exercised.",
+    "SNR and clipping decisions require measurements supplied by the audio capture adapter; transcript text alone cannot detect background noise.",
+    "Faster-Whisper confidence is not calibrated by the current adapter; a provided confidence value is advisory only.",
+    "Romanized Malayalam/Hindi cannot be reliably identified from Latin script alone; mixed scripts and conflicting language metadata are routed for review.",
+    "These deterministic checks do not establish production acoustic accuracy or language-identification performance."
+  ]
+}

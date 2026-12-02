@@ -1,0 +1,83 @@
+{
+  "candidate_id": "candidate_03_average",
+  "day30_status": "COMPLETED",
+  "day25_answer_count": 7,
+  "day26_overall_score": 82.19,
+  "day26_status": "REVIEW_REQUIRED",
+  "day29_state": "COMPLETED",
+  "question_routes": [
+    {
+      "question_id": "INTRO_001",
+      "score": null,
+      "score_status": "unscorable",
+      "route": "FOLLOW_UP",
+      "reason": "No eligible scored answer; request clarification or recruiter follow-up.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "EDU_001",
+      "score": 82.5,
+      "score_status": "scored",
+      "route": "RECRUITER_REVIEW",
+      "reason": "Score meets the 65 threshold; recruiter review is still required.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "EXP_001",
+      "score": 80.94,
+      "score_status": "scored",
+      "route": "FOLLOW_UP",
+      "reason": "Required information is missing or answer completeness is not confirmed.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_001",
+      "score": 82.5,
+      "score_status": "scored",
+      "route": "RECRUITER_REVIEW",
+      "reason": "Score meets the 65 threshold; recruiter review is still required.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_002",
+      "score": 82.5,
+      "score_status": "scored",
+      "route": "RECRUITER_REVIEW",
+      "reason": "Score meets the 65 threshold; recruiter review is still required.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_003",
+      "score": 82.5,
+      "score_status": "scored",
+      "route": "HUMAN_REVIEW",
+      "reason": "Intent is unknown or response may be off-topic; human context review required.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "question_id": "LOC_002",
+      "score": null,
+      "score_status": "unscorable",
+      "route": "FOLLOW_UP",
+      "reason": "No eligible scored answer; request clarification or recruiter follow-up.",
+      "review_threshold": 65.0,
+      "automatic_rejection": false,
+      "human_decision_required": true
+    }
+  ],
+  "automatic_rejection": false,
+  "human_decision_required": true,
+  "note": "Offline validation only. Routes are question-level triage suggestions, not candidate selection decisions."
+}

@@ -1,0 +1,320 @@
+{
+  "report_type": "AI Candidate Screening Report",
+  "report_version": "1.0",
+  "generated_at": "2026-11-22T13:34:31.175478+00:00",
+  "candidate": {
+    "candidate_id": "candidate_02_fresher",
+    "candidate_name": "Not provided",
+    "application_id": "NOT_PROVIDED",
+    "role_title": "AI Engineer"
+  },
+  "screening_overview": {
+    "overall_screening_score": 82.11,
+    "score_scale": "0-100",
+    "screening_status": "REVIEW_REQUIRED",
+    "human_review_required": true,
+    "questions_received": 9,
+    "questions_scored": 4
+  },
+  "key_answers": [
+    {
+      "question_id": "INTRO_001",
+      "question": "Could you briefly introduce yourself and tell me what interests you about this role?",
+      "answer": "Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team that builds real products",
+      "answer_summary": "Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team that builds real products",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "EDU_001",
+      "question": "What is your highest completed educational qualification, and what was your field of study?",
+      "answer": "My highest qualification is a bachelor of technology in information technology. I studied programming, mathematics, databases, and introductory machine learning",
+      "answer_summary": "My highest qualification is a bachelor of technology in information technology. I studied programming, mathematics, databases, and introductory machine learning",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Machine Learning"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "EXP_001",
+      "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+      "answer": "I do not have full-time work experience yet. I have completed college projects and online practical courses",
+      "answer_summary": "I do not have full-time work experience yet. I have completed college projects and online practical courses",
+      "detected_intents": [
+        "experience"
+      ],
+      "confirmed_skills": [],
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "experience"
+      ],
+      "off_topic": false,
+      "screening_score": 80.94,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 85.0,
+        "completeness": 60.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "Day 25 did not mark answer complete",
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_001",
+      "question": "Can you describe an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it?",
+      "answer": "One project was a student result prediction model. I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier. I split the data into training and testing sets and checked accuracy and the confusion matrix. The dataset was small, so I would not claim that the model is ready for real-world use",
+      "answer_summary": "One project was a student result prediction model. I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier. I split the data into training and testing sets and checked accuracy and the confusion matrix. The dataset was…",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_002",
+      "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+      "answer": "I have mainly used Python and SickItLearn. I understand basic supervised learning methods such as linear regression, decision trees, and random forests. I have also tried a simple neural network tutorial. I would select a method by first understanding whether the task is classification or regression, then building a simple baseline, and comparing alternatives. For a deployed model, I would track prediction results, errors, and changes in incoming data. I know data drift means that production inputs can become different from the training data. I would compare distributions and ask the team to review a model if its performance falls",
+      "answer_summary": "I have mainly used Python and SickItLearn. I understand basic supervised learning methods such as linear regression, decision trees, and random forests. I have also tried a simple neural network tutorial. I would select a method by first understanding whether the task is…",
+      "detected_intents": [
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Python"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "LOC_001",
+      "question": "Which city are you currently based in, and are you able to work from the job's stated location and work arrangement?",
+      "answer": "I am based in Thrisher and can work from the required office location",
+      "answer_summary": "I am based in Thrisher and can work from the required office location",
+      "detected_intents": [
+        "experience"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "LOC_002",
+      "question": "Are you legally authorised to work in the country where this role is based, or would you require employer-sponsored work authorisation?",
+      "answer": "I am authorized to work in India and do not need sponsorship",
+      "answer_summary": "I am authorized to work in India and do not need sponsorship",
+      "detected_intents": [
+        "unknown"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "SAL_001",
+      "question": "What is your expected salary or compensation range for this position?",
+      "answer": "As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range",
+      "answer_summary": "As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range",
+      "detected_intents": [
+        "experience",
+        "salary_expectation"
+      ],
+      "confirmed_skills": [],
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "salary_expectation"
+      ],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "NOTICE_001",
+      "question": "What is your current notice period, and what is the earliest date you could join if selected?",
+      "answer": "I can join immediately after receiving the offer",
+      "answer_summary": "I can join immediately after receiving the offer",
+      "detected_intents": [
+        "availability"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Skills identified in screening",
+      "evidence": "Machine Learning, Python",
+      "source": "Day 25 entity extraction"
+    },
+    {
+      "title": "Detailed response provided",
+      "evidence": "INTRO_001: Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team…",
+      "source": "Candidate transcript"
+    },
+    {
+      "title": "At least one response marked complete",
+      "evidence": "Day 25 answer validation marked one or more responses complete.",
+      "source": "Day 25 validation"
+    }
+  ],
+  "risks_and_review_items": [
+    {
+      "level": "review",
+      "title": "Screening score requires recruiter review",
+      "evidence": "Day 26 status: REVIEW_REQUIRED; score: 82.11.",
+      "source": "Day 26 screening result"
+    },
+    {
+      "level": "review",
+      "title": "Missing answer information",
+      "evidence": "Some answers have missing fields: EXP_001: experience; SAL_001: salary_expectation",
+      "source": "Day 25 answer validation"
+    }
+  ],
+  "missing_data": [
+    {
+      "field": "question_required_details",
+      "label": "Question-specific required details",
+      "status": "missing",
+      "details": [
+        {
+          "question_id": "EXP_001",
+          "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+          "missing_fields": [
+            "experience"
+          ]
+        },
+        {
+          "question_id": "SAL_001",
+          "question": "What is your expected salary or compensation range for this position?",
+          "missing_fields": [
+            "salary_expectation"
+          ]
+        }
+      ]
+    }
+  ],
+  "recruiter_highlights": {
+    "salary_expectation": [
+      {
+        "amount": 300000,
+        "currency": "INR",
+        "period": null
+      }
+    ],
+    "availability": [
+      {
+        "status": "immediate"
+      }
+    ],
+    "skill_confirmations": [
+      "Machine Learning",
+      "Python"
+    ],
+    "experience": [
+      {
+        "duration_months": 0,
+        "type": "fresher"
+      }
+    ]
+  },
+  "communication_summary": {
+    "average_speaking_rate_wpm": 136.32,
+    "total_filler_count": 0,
+    "total_pause_count": 0,
+    "sentiment_summary": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    "potential_contradiction_count": 0,
+    "interpretation": "Descriptive transcript indicators only. Do not use sentiment, pauses, filler words or speaking pace as standalone hiring criteria."
+  },
+  "source_versions": {
+    "day25": "Answer Understanding Engine",
+    "day26": "1.0",
+    "day27": "1.0"
+  },
+  "disclaimer": "This report summarizes automated signals and extracted information. It is not an automated hiring decision. Recruiters must verify evidence, consider context and make decisions through a fair human review."
+}

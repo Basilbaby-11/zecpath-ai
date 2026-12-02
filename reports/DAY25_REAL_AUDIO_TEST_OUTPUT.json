@@ -1,154 +1,428 @@
 [
     {
-        "audio_file": "candidate_answer.wav",
-        "question": "Tell me about your technical experience.",
+        "audio_file": "candidate_01_strong.wav",
+        "question": "Tell me about an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it.",
         "stt_result": {
-            "text": "In my final year project, I developed a hybrid synthetic data evaluation system. The main goal was to generate synthetic tabular data, and evaluate whether it preserved the important statistical properties of the original dataset. I worked with Python, CT-Can, and the synthetic data vault library. I compared the generated data using statistical similarity, and machine learning utility metrics. The main challenge was balancing privacy and data usefulness, because synthetic data should not simply reproduce the original records. I addressed this by testing different configurations, and documenting the evaluation results. This project helped me understand the complete machine learning workflow, from data preparation to model evaluation.",
+            "text": "Yes, I agree to continue with this automated screening call and have my responses processed for this job application. Hello, my name is Arjun Nair. I recently completed a bachelor's degree in computer science, with a focus on artificial intelligence. I am interested in this AI engineer role because I enjoy building practical machine learning systems and taking them from experiment's inter-usable applications. My highest completed qualification is a bachelor of technology in computer science. My coursework included machine learning, deep learning, statistics, and database systems. I am a fresher in terms of full-time employment. I completed two technical internships and built several academic and personal projects. My most relevant project was a customer support question answering system using retrieval augmented generation. I prepared and chunked documents, generated embeddings, stored them in a vector database, and retrieved relevant passages before sending context to a language model. I evaluated retrieval quality using a small labeled question set and checked answer relevance and faithfulness. For machine learning, I have used logistic regression, random forests, gradient boosting, convolutional neural networks, and transformer models. I choose a method based on the problem, data size, interpretability needs, and baseline performance. I compare models using a validation set and metrics that match the task, rather than accuracy alone. After deployment, I would monitor prediction quality, latency, errors, input distributions, and data drift. I would log model and data versions, compare live data with a training baseline, and investigate changes in key features. With performance drops, I would first verify the data pipeline and labels, then evaluate whether retraining or rollback is appropriate. I am currently based in Cochi, India. I can work from the stated location, and am open to relocating, if required. I am authorized to work in India, and do not require sponsorship for an India-based roll. My expected compensation is around 4-5 lakh rupees per annum, but I am flexible depending on the responsibilities and learning opportunities. I can join within 30 days of receiving an offer. Thank you.",
             "language": "en",
             "segments": [
                 {
-                    "text": "In my final year project, I developed a hybrid synthetic data evaluation system.",
+                    "text": "Yes, I agree to continue with this automated screening call and have my responses processed",
                     "start": 0.0,
-                    "end": 6.2
+                    "end": 5.48
                 },
                 {
-                    "text": "The main goal was to generate synthetic tabular data, and evaluate whether it preserved the",
-                    "start": 6.2,
-                    "end": 11.84
+                    "text": "for this job application.",
+                    "start": 5.48,
+                    "end": 7.48
                 },
                 {
-                    "text": "important statistical properties of the original dataset.",
-                    "start": 11.84,
-                    "end": 15.88
+                    "text": "Hello, my name is Arjun Nair.",
+                    "start": 7.48,
+                    "end": 10.16
                 },
                 {
-                    "text": "I worked with Python, CT-Can, and the synthetic data vault library.",
-                    "start": 15.88,
-                    "end": 21.52
+                    "text": "I recently completed a bachelor's degree in computer science, with a focus on artificial",
+                    "start": 10.16,
+                    "end": 15.36
                 },
                 {
-                    "text": "I compared the generated data using statistical similarity, and machine learning utility metrics.",
-                    "start": 21.52,
-                    "end": 28.56
+                    "text": "intelligence.",
+                    "start": 15.36,
+                    "end": 16.52
                 },
                 {
-                    "text": "The main challenge was balancing privacy and data usefulness, because synthetic data should",
-                    "start": 28.56,
-                    "end": 34.08
+                    "text": "I am interested in this AI engineer role because I enjoy building practical machine",
+                    "start": 16.52,
+                    "end": 21.24
                 },
                 {
-                    "text": "not simply reproduce the original records.",
-                    "start": 34.08,
-                    "end": 37.04
+                    "text": "learning systems and taking them from experiment's inter-usable applications.",
+                    "start": 21.24,
+                    "end": 26.76
                 },
                 {
-                    "text": "I addressed this by testing different configurations, and documenting the evaluation results.",
-                    "start": 37.04,
-                    "end": 43.72
+                    "text": "My highest completed qualification is a bachelor of technology in computer science.",
+                    "start": 26.76,
+                    "end": 32.12
                 },
                 {
-                    "text": "This project helped me understand the complete machine learning workflow, from data preparation",
-                    "start": 43.72,
-                    "end": 49.68
+                    "text": "My coursework included machine learning, deep learning, statistics, and database systems.",
+                    "start": 32.12,
+                    "end": 38.44
                 },
                 {
-                    "text": "to model evaluation.",
-                    "start": 49.68,
-                    "end": 51.2
+                    "text": "I am a fresher in terms of full-time employment.",
+                    "start": 38.44,
+                    "end": 41.52
+                },
+                {
+                    "text": "I completed two technical internships and built several academic and personal projects.",
+                    "start": 41.52,
+                    "end": 47.8
+                },
+                {
+                    "text": "My most relevant project was a customer support question answering system using",
+                    "start": 47.8,
+                    "end": 52.44
+                },
+                {
+                    "text": "retrieval augmented generation.",
+                    "start": 52.44,
+                    "end": 54.76
+                },
+                {
+                    "text": "I prepared and chunked documents, generated embeddings, stored them in a vector database,",
+                    "start": 54.76,
+                    "end": 61.04
+                },
+                {
+                    "text": "and retrieved relevant passages before sending context to a language model.",
+                    "start": 61.04,
+                    "end": 65.84
+                },
+                {
+                    "text": "I evaluated retrieval quality using a small labeled question set and checked answer relevance",
+                    "start": 65.84,
+                    "end": 71.72
+                },
+                {
+                    "text": "and faithfulness.",
+                    "start": 71.72,
+                    "end": 73.6
+                },
+                {
+                    "text": "For machine learning, I have used logistic regression, random forests, gradient boosting,",
+                    "start": 73.6,
+                    "end": 79.48
+                },
+                {
+                    "text": "convolutional neural networks, and transformer models.",
+                    "start": 79.48,
+                    "end": 83.2
+                },
+                {
+                    "text": "I choose a method based on the problem, data size, interpretability needs, and baseline",
+                    "start": 83.2,
+                    "end": 88.84
+                },
+                {
+                    "text": "performance.",
+                    "start": 88.84,
+                    "end": 89.96
+                },
+                {
+                    "text": "I compare models using a validation set and metrics that match the task, rather than accuracy",
+                    "start": 89.96,
+                    "end": 95.76
+                },
+                {
+                    "text": "alone.",
+                    "start": 95.76,
+                    "end": 96.92
+                },
+                {
+                    "text": "After deployment, I would monitor prediction quality, latency, errors, input distributions,",
+                    "start": 96.92,
+                    "end": 103.68
+                },
+                {
+                    "text": "and data drift.",
+                    "start": 103.68,
+                    "end": 104.84
+                },
+                {
+                    "text": "I would log model and data versions, compare live data with a training baseline, and",
+                    "start": 104.84,
+                    "end": 110.16
+                },
+                {
+                    "text": "investigate changes in key features.",
+                    "start": 110.16,
+                    "end": 112.88
+                },
+                {
+                    "text": "With performance drops, I would first verify the data pipeline and labels, then evaluate",
+                    "start": 112.88,
+                    "end": 118.48
+                },
+                {
+                    "text": "whether retraining or rollback is appropriate.",
+                    "start": 118.48,
+                    "end": 121.72
+                },
+                {
+                    "text": "I am currently based in Cochi, India.",
+                    "start": 121.72,
+                    "end": 124.52
+                },
+                {
+                    "text": "I can work from the stated location, and am open to relocating, if required.",
+                    "start": 124.52,
+                    "end": 129.6
+                },
+                {
+                    "text": "I am authorized to work in India, and do not require sponsorship for an India-based",
+                    "start": 129.6,
+                    "end": 134.52
+                },
+                {
+                    "text": "roll.",
+                    "start": 134.52,
+                    "end": 135.52
+                },
+                {
+                    "text": "My expected compensation is around 4-5 lakh rupees per annum, but I am flexible depending",
+                    "start": 135.52,
+                    "end": 141.48
+                },
+                {
+                    "text": "on the responsibilities and learning opportunities.",
+                    "start": 141.48,
+                    "end": 144.96
+                },
+                {
+                    "text": "I can join within 30 days of receiving an offer.",
+                    "start": 144.96,
+                    "end": 148.36
+                },
+                {
+                    "text": "Thank you.",
+                    "start": 148.36,
+                    "end": 149.0
                 }
             ],
             "confidence_score": null,
             "silence_detected": false
         },
         "understanding_result": {
-            "intent": "experience",
+            "intent": "availability",
             "intents": [
+                "availability",
                 "experience",
+                "salary_expectation",
                 "skills"
             ],
             "entities": {
                 "skills": [
-                    "Python",
                     "Machine Learning"
                 ],
-                "experience": null,
-                "availability": null,
+                "experience": {
+                    "duration_months": 0,
+                    "type": "fresher"
+                },
+                "availability": {
+                    "status": "relative",
+                    "value": 30,
+                    "unit": "day"
+                },
                 "salary_expectation": null
             },
             "is_off_topic": false,
-            "is_complete": false,
+            "is_complete": true,
             "is_vague": false,
-            "missing_fields": [
-                "experience"
-            ],
-            "follow_up_question": "How many months or years of experience do you have?",
+            "missing_fields": [],
+            "follow_up_question": null,
             "confidence": null,
             "metadata": {
                 "engine": "hybrid_semantic_v2",
-                "expected_intents": [
-                    "experience"
-                ],
+                "expected_intents": [],
                 "transcript_metadata": {
-                    "turn_id": "478435c0-4346-465d-b5ae-57430f2dc5c7",
+                    "turn_id": "6ddf3108-cd4c-423e-844b-f7c46075dc1b",
                     "sequence_no": 1,
                     "speaker": "candidate",
-                    "question_id": "candidate_answer",
+                    "question_id": "candidate_01_strong",
                     "language": "en",
-                    "timestamp": "2026-11-09T19:38:03.238331Z",
+                    "timestamp": "2026-11-22T15:03:31.583552Z",
                     "confidence_score": null,
                     "confidence_source": null,
                     "completion_status": "complete",
-                    "text": "In my final year project, I developed a hybrid synthetic data evaluation system. The main goal was to generate synthetic tabular data, and evaluate whether it preserved the important statistical properties of the original dataset. I worked with Python, CT-Can, and the synthetic data vault library. I compared the generated data using statistical similarity, and machine learning utility metrics. The main challenge was balancing privacy and data usefulness, because synthetic data should not simply reproduce the original records. I addressed this by testing different configurations, and documenting the evaluation results. This project helped me understand the complete machine learning workflow, from data preparation to model evaluation.",
+                    "text": "Yes, I agree to continue with this automated screening call and have my responses processed for this job application. Hello, my name is Arjun Nair. I recently completed a bachelor's degree in computer science, with a focus on artificial intelligence. I am interested in this AI engineer role because I enjoy building practical machine learning systems and taking them from experiment's inter-usable applications. My highest completed qualification is a bachelor of technology in computer science. My coursework included machine learning, deep learning, statistics, and database systems. I am a fresher in terms of full-time employment. I completed two technical internships and built several academic and personal projects. My most relevant project was a customer support question answering system using retrieval augmented generation. I prepared and chunked documents, generated embeddings, stored them in a vector database, and retrieved relevant passages before sending context to a language model. I evaluated retrieval quality using a small labeled question set and checked answer relevance and faithfulness. For machine learning, I have used logistic regression, random forests, gradient boosting, convolutional neural networks, and transformer models. I choose a method based on the problem, data size, interpretability needs, and baseline performance. I compare models using a validation set and metrics that match the task, rather than accuracy alone. After deployment, I would monitor prediction quality, latency, errors, input distributions, and data drift. I would log model and data versions, compare live data with a training baseline, and investigate changes in key features. With performance drops, I would first verify the data pipeline and labels, then evaluate whether retraining or rollback is appropriate. I am currently based in Cochi, India. I can work from the stated location, and am open to relocating, if required. I am authorized to work in India, and do not require sponsorship for an India-based roll. My expected compensation is around 4-5 lakh rupees per annum, but I am flexible depending on the responsibilities and learning opportunities. I can join within 30 days of receiving an offer. Thank you.",
                     "segments": [
                         {
-                            "text": "In my final year project, I developed a hybrid synthetic data evaluation system.",
+                            "text": "Yes, I agree to continue with this automated screening call and have my responses processed",
                             "start": 0.0,
-                            "end": 6.2
+                            "end": 5.48
                         },
                         {
-                            "text": "The main goal was to generate synthetic tabular data, and evaluate whether it preserved the",
-                            "start": 6.2,
-                            "end": 11.84
+                            "text": "for this job application.",
+                            "start": 5.48,
+                            "end": 7.48
                         },
                         {
-                            "text": "important statistical properties of the original dataset.",
-                            "start": 11.84,
-                            "end": 15.88
+                            "text": "Hello, my name is Arjun Nair.",
+                            "start": 7.48,
+                            "end": 10.16
                         },
                         {
-                            "text": "I worked with Python, CT-Can, and the synthetic data vault library.",
-                            "start": 15.88,
-                            "end": 21.52
+                            "text": "I recently completed a bachelor's degree in computer science, with a focus on artificial",
+                            "start": 10.16,
+                            "end": 15.36
                         },
                         {
-                            "text": "I compared the generated data using statistical similarity, and machine learning utility metrics.",
-                            "start": 21.52,
-                            "end": 28.56
+                            "text": "intelligence.",
+                            "start": 15.36,
+                            "end": 16.52
                         },
                         {
-                            "text": "The main challenge was balancing privacy and data usefulness, because synthetic data should",
-                            "start": 28.56,
-                            "end": 34.08
+                            "text": "I am interested in this AI engineer role because I enjoy building practical machine",
+                            "start": 16.52,
+                            "end": 21.24
                         },
                         {
-                            "text": "not simply reproduce the original records.",
-                            "start": 34.08,
-                            "end": 37.04
+                            "text": "learning systems and taking them from experiment's inter-usable applications.",
+                            "start": 21.24,
+                            "end": 26.76
                         },
                         {
-                            "text": "I addressed this by testing different configurations, and documenting the evaluation results.",
-                            "start": 37.04,
-                            "end": 43.72
+                            "text": "My highest completed qualification is a bachelor of technology in computer science.",
+                            "start": 26.76,
+                            "end": 32.12
                         },
                         {
-                            "text": "This project helped me understand the complete machine learning workflow, from data preparation",
-                            "start": 43.72,
-                            "end": 49.68
+                            "text": "My coursework included machine learning, deep learning, statistics, and database systems.",
+                            "start": 32.12,
+                            "end": 38.44
                         },
                         {
-                            "text": "to model evaluation.",
-                            "start": 49.68,
-                            "end": 51.2
+                            "text": "I am a fresher in terms of full-time employment.",
+                            "start": 38.44,
+                            "end": 41.52
+                        },
+                        {
+                            "text": "I completed two technical internships and built several academic and personal projects.",
+                            "start": 41.52,
+                            "end": 47.8
+                        },
+                        {
+                            "text": "My most relevant project was a customer support question answering system using",
+                            "start": 47.8,
+                            "end": 52.44
+                        },
+                        {
+                            "text": "retrieval augmented generation.",
+                            "start": 52.44,
+                            "end": 54.76
+                        },
+                        {
+                            "text": "I prepared and chunked documents, generated embeddings, stored them in a vector database,",
+                            "start": 54.76,
+                            "end": 61.04
+                        },
+                        {
+                            "text": "and retrieved relevant passages before sending context to a language model.",
+                            "start": 61.04,
+                            "end": 65.84
+                        },
+                        {
+                            "text": "I evaluated retrieval quality using a small labeled question set and checked answer relevance",
+                            "start": 65.84,
+                            "end": 71.72
+                        },
+                        {
+                            "text": "and faithfulness.",
+                            "start": 71.72,
+                            "end": 73.6
+                        },
+                        {
+                            "text": "For machine learning, I have used logistic regression, random forests, gradient boosting,",
+                            "start": 73.6,
+                            "end": 79.48
+                        },
+                        {
+                            "text": "convolutional neural networks, and transformer models.",
+                            "start": 79.48,
+                            "end": 83.2
+                        },
+                        {
+                            "text": "I choose a method based on the problem, data size, interpretability needs, and baseline",
+                            "start": 83.2,
+                            "end": 88.84
+                        },
+                        {
+                            "text": "performance.",
+                            "start": 88.84,
+                            "end": 89.96
+                        },
+                        {
+                            "text": "I compare models using a validation set and metrics that match the task, rather than accuracy",
+                            "start": 89.96,
+                            "end": 95.76
+                        },
+                        {
+                            "text": "alone.",
+                            "start": 95.76,
+                            "end": 96.92
+                        },
+                        {
+                            "text": "After deployment, I would monitor prediction quality, latency, errors, input distributions,",
+                            "start": 96.92,
+                            "end": 103.68
+                        },
+                        {
+                            "text": "and data drift.",
+                            "start": 103.68,
+                            "end": 104.84
+                        },
+                        {
+                            "text": "I would log model and data versions, compare live data with a training baseline, and",
+                            "start": 104.84,
+                            "end": 110.16
+                        },
+                        {
+                            "text": "investigate changes in key features.",
+                            "start": 110.16,
+                            "end": 112.88
+                        },
+                        {
+                            "text": "With performance drops, I would first verify the data pipeline and labels, then evaluate",
+                            "start": 112.88,
+                            "end": 118.48
+                        },
+                        {
+                            "text": "whether retraining or rollback is appropriate.",
+                            "start": 118.48,
+                            "end": 121.72
+                        },
+                        {
+                            "text": "I am currently based in Cochi, India.",
+                            "start": 121.72,
+                            "end": 124.52
+                        },
+                        {
+                            "text": "I can work from the stated location, and am open to relocating, if required.",
+                            "start": 124.52,
+                            "end": 129.6
+                        },
+                        {
+                            "text": "I am authorized to work in India, and do not require sponsorship for an India-based",
+                            "start": 129.6,
+                            "end": 134.52
+                        },
+                        {
+                            "text": "roll.",
+                            "start": 134.52,
+                            "end": 135.52
+                        },
+                        {
+                            "text": "My expected compensation is around 4-5 lakh rupees per annum, but I am flexible depending",
+                            "start": 135.52,
+                            "end": 141.48
+                        },
+                        {
+                            "text": "on the responsibilities and learning opportunities.",
+                            "start": 141.48,
+                            "end": 144.96
+                        },
+                        {
+                            "text": "I can join within 30 days of receiving an offer.",
+                            "start": 144.96,
+                            "end": 148.36
+                        },
+                        {
+                            "text": "Thank you.",
+                            "start": 148.36,
+                            "end": 149.0
                         }
                     ],
                     "stt_source": "day24_stt_provider",
@@ -158,10 +432,10 @@
                     "silence_detected": false
                 },
                 "semantic_scores": {
-                    "skills": 0.41813592874572136,
-                    "experience": 0.1868835634337642,
-                    "availability": 0.016166483576042712,
-                    "salary_expectation": 0.08502032280718047
+                    "skills": 0.38470475677687077,
+                    "experience": 0.4007937642427561,
+                    "availability": 0.18687051599353333,
+                    "salary_expectation": 0.08218967371443943
                 },
                 "semantic_enabled": true,
                 "turn_eligible_for_final_answer": true
@@ -170,16 +444,483 @@
         "status": "success"
     },
     {
-        "audio_file": "short_answer.wav",
-        "question": "What programming languages do you know?",
+        "audio_file": "candidate_02_fresher.wav",
+        "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
         "stt_result": {
-            "text": "I know Python.",
+            "text": "Yes, I consent to continue with the automated screening call and the processing of my answers for this application. Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team that builds real products. My highest qualification is a bachelor of technology in information technology. I studied programming, mathematics, databases, and introductory machine learning. I do not have full-time work experience yet. I have completed college projects and online practical courses. One project was a student result prediction model. I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier. I split the data into training and testing sets and checked accuracy and the confusion matrix. The dataset was small, so I would not claim that the model is ready for real-world use. I have mainly used Python and SickItLearn. I understand basic supervised learning methods such as linear regression, decision trees, and random forests. I have also tried a simple neural network tutorial. I would select a method by first understanding whether the task is classification or regression, then building a simple baseline, and comparing alternatives. For a deployed model, I would track prediction results, errors, and changes in incoming data. I know data drift means that production inputs can become different from the training data. I would compare distributions and ask the team to review a model if its performance falls. I am based in Thrisher and can work from the required office location. I am authorized to work in India and do not need sponsorship. As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range. I can join immediately after receiving the offer. Thank you for considering my application.",
             "language": "en",
             "segments": [
                 {
-                    "text": "I know Python.",
+                    "text": "Yes, I consent to continue with the automated screening call and the processing of my answers",
                     "start": 0.0,
-                    "end": 1.0
+                    "end": 6.0
+                },
+                {
+                    "text": "for this application.",
+                    "start": 6.0,
+                    "end": 8.0
+                },
+                {
+                    "text": "Hi, I am Mira.",
+                    "start": 8.0,
+                    "end": 10.0
+                },
+                {
+                    "text": "I have completed my bachelor's degree in information technology.",
+                    "start": 10.0,
+                    "end": 14.0
+                },
+                {
+                    "text": "I am applying because I want to start my career in artificial intelligence and work with a team",
+                    "start": 14.0,
+                    "end": 20.0
+                },
+                {
+                    "text": "that builds real products.",
+                    "start": 20.0,
+                    "end": 22.0
+                },
+                {
+                    "text": "My highest qualification is a bachelor of technology in information technology.",
+                    "start": 22.0,
+                    "end": 28.0
+                },
+                {
+                    "text": "I studied programming, mathematics, databases, and introductory machine learning.",
+                    "start": 28.0,
+                    "end": 34.0
+                },
+                {
+                    "text": "I do not have full-time work experience yet.",
+                    "start": 34.0,
+                    "end": 38.0
+                },
+                {
+                    "text": "I have completed college projects and online practical courses.",
+                    "start": 38.0,
+                    "end": 42.0
+                },
+                {
+                    "text": "One project was a student result prediction model.",
+                    "start": 42.0,
+                    "end": 46.0
+                },
+                {
+                    "text": "I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier.",
+                    "start": 46.0,
+                    "end": 55.0
+                },
+                {
+                    "text": "I split the data into training and testing sets and checked accuracy and the confusion matrix.",
+                    "start": 55.0,
+                    "end": 62.0
+                },
+                {
+                    "text": "The dataset was small, so I would not claim that the model is ready for real-world use.",
+                    "start": 62.0,
+                    "end": 68.0
+                },
+                {
+                    "text": "I have mainly used Python and SickItLearn.",
+                    "start": 68.0,
+                    "end": 72.0
+                },
+                {
+                    "text": "I understand basic supervised learning methods such as linear regression, decision trees, and random forests.",
+                    "start": 72.0,
+                    "end": 80.0
+                },
+                {
+                    "text": "I have also tried a simple neural network tutorial.",
+                    "start": 80.0,
+                    "end": 84.0
+                },
+                {
+                    "text": "I would select a method by first understanding whether the task is classification or regression,",
+                    "start": 84.0,
+                    "end": 90.0
+                },
+                {
+                    "text": "then building a simple baseline, and comparing alternatives.",
+                    "start": 90.0,
+                    "end": 94.0
+                },
+                {
+                    "text": "For a deployed model, I would track prediction results, errors, and changes in incoming data.",
+                    "start": 94.0,
+                    "end": 101.0
+                },
+                {
+                    "text": "I know data drift means that production inputs can become different from the training data.",
+                    "start": 101.0,
+                    "end": 107.0
+                },
+                {
+                    "text": "I would compare distributions and ask the team to review a model if its performance falls.",
+                    "start": 107.0,
+                    "end": 113.0
+                },
+                {
+                    "text": "I am based in Thrisher and can work from the required office location.",
+                    "start": 113.0,
+                    "end": 118.0
+                },
+                {
+                    "text": "I am authorized to work in India and do not need sponsorship.",
+                    "start": 118.0,
+                    "end": 122.0
+                },
+                {
+                    "text": "As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range.",
+                    "start": 122.0,
+                    "end": 130.0
+                },
+                {
+                    "text": "I can join immediately after receiving the offer. Thank you for considering my application.",
+                    "start": 130.0,
+                    "end": 136.0
+                }
+            ],
+            "confidence_score": null,
+            "silence_detected": false
+        },
+        "understanding_result": {
+            "intent": "availability",
+            "intents": [
+                "availability",
+                "experience",
+                "salary_expectation",
+                "skills"
+            ],
+            "entities": {
+                "skills": [
+                    "Python",
+                    "Machine Learning"
+                ],
+                "experience": {
+                    "duration_months": 0,
+                    "type": "fresher"
+                },
+                "availability": {
+                    "status": "immediate"
+                },
+                "salary_expectation": {
+                    "amount": 300000,
+                    "currency": "INR",
+                    "period": null
+                }
+            },
+            "is_off_topic": false,
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "follow_up_question": null,
+            "confidence": null,
+            "metadata": {
+                "engine": "hybrid_semantic_v2",
+                "expected_intents": [],
+                "transcript_metadata": {
+                    "turn_id": "e040aa49-44d2-40da-8255-7b62e85c686b",
+                    "sequence_no": 1,
+                    "speaker": "candidate",
+                    "question_id": "candidate_02_fresher",
+                    "language": "en",
+                    "timestamp": "2026-11-22T15:04:43.761793Z",
+                    "confidence_score": null,
+                    "confidence_source": null,
+                    "completion_status": "complete",
+                    "text": "Yes, I consent to continue with the automated screening call and the processing of my answers for this application. Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team that builds real products. My highest qualification is a bachelor of technology in information technology. I studied programming, mathematics, databases, and introductory machine learning. I do not have full-time work experience yet. I have completed college projects and online practical courses. One project was a student result prediction model. I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier. I split the data into training and testing sets and checked accuracy and the confusion matrix. The dataset was small, so I would not claim that the model is ready for real-world use. I have mainly used Python and SickItLearn. I understand basic supervised learning methods such as linear regression, decision trees, and random forests. I have also tried a simple neural network tutorial. I would select a method by first understanding whether the task is classification or regression, then building a simple baseline, and comparing alternatives. For a deployed model, I would track prediction results, errors, and changes in incoming data. I know data drift means that production inputs can become different from the training data. I would compare distributions and ask the team to review a model if its performance falls. I am based in Thrisher and can work from the required office location. I am authorized to work in India and do not need sponsorship. As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range. I can join immediately after receiving the offer. Thank you for considering my application.",
+                    "segments": [
+                        {
+                            "text": "Yes, I consent to continue with the automated screening call and the processing of my answers",
+                            "start": 0.0,
+                            "end": 6.0
+                        },
+                        {
+                            "text": "for this application.",
+                            "start": 6.0,
+                            "end": 8.0
+                        },
+                        {
+                            "text": "Hi, I am Mira.",
+                            "start": 8.0,
+                            "end": 10.0
+                        },
+                        {
+                            "text": "I have completed my bachelor's degree in information technology.",
+                            "start": 10.0,
+                            "end": 14.0
+                        },
+                        {
+                            "text": "I am applying because I want to start my career in artificial intelligence and work with a team",
+                            "start": 14.0,
+                            "end": 20.0
+                        },
+                        {
+                            "text": "that builds real products.",
+                            "start": 20.0,
+                            "end": 22.0
+                        },
+                        {
+                            "text": "My highest qualification is a bachelor of technology in information technology.",
+                            "start": 22.0,
+                            "end": 28.0
+                        },
+                        {
+                            "text": "I studied programming, mathematics, databases, and introductory machine learning.",
+                            "start": 28.0,
+                            "end": 34.0
+                        },
+                        {
+                            "text": "I do not have full-time work experience yet.",
+                            "start": 34.0,
+                            "end": 38.0
+                        },
+                        {
+                            "text": "I have completed college projects and online practical courses.",
+                            "start": 38.0,
+                            "end": 42.0
+                        },
+                        {
+                            "text": "One project was a student result prediction model.",
+                            "start": 42.0,
+                            "end": 46.0
+                        },
+                        {
+                            "text": "I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier.",
+                            "start": 46.0,
+                            "end": 55.0
+                        },
+                        {
+                            "text": "I split the data into training and testing sets and checked accuracy and the confusion matrix.",
+                            "start": 55.0,
+                            "end": 62.0
+                        },
+                        {
+                            "text": "The dataset was small, so I would not claim that the model is ready for real-world use.",
+                            "start": 62.0,
+                            "end": 68.0
+                        },
+                        {
+                            "text": "I have mainly used Python and SickItLearn.",
+                            "start": 68.0,
+                            "end": 72.0
+                        },
+                        {
+                            "text": "I understand basic supervised learning methods such as linear regression, decision trees, and random forests.",
+                            "start": 72.0,
+                            "end": 80.0
+                        },
+                        {
+                            "text": "I have also tried a simple neural network tutorial.",
+                            "start": 80.0,
+                            "end": 84.0
+                        },
+                        {
+                            "text": "I would select a method by first understanding whether the task is classification or regression,",
+                            "start": 84.0,
+                            "end": 90.0
+                        },
+                        {
+                            "text": "then building a simple baseline, and comparing alternatives.",
+                            "start": 90.0,
+                            "end": 94.0
+                        },
+                        {
+                            "text": "For a deployed model, I would track prediction results, errors, and changes in incoming data.",
+                            "start": 94.0,
+                            "end": 101.0
+                        },
+                        {
+                            "text": "I know data drift means that production inputs can become different from the training data.",
+                            "start": 101.0,
+                            "end": 107.0
+                        },
+                        {
+                            "text": "I would compare distributions and ask the team to review a model if its performance falls.",
+                            "start": 107.0,
+                            "end": 113.0
+                        },
+                        {
+                            "text": "I am based in Thrisher and can work from the required office location.",
+                            "start": 113.0,
+                            "end": 118.0
+                        },
+                        {
+                            "text": "I am authorized to work in India and do not need sponsorship.",
+                            "start": 118.0,
+                            "end": 122.0
+                        },
+                        {
+                            "text": "As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range.",
+                            "start": 122.0,
+                            "end": 130.0
+                        },
+                        {
+                            "text": "I can join immediately after receiving the offer. Thank you for considering my application.",
+                            "start": 130.0,
+                            "end": 136.0
+                        }
+                    ],
+                    "stt_source": "day24_stt_provider",
+                    "source": "day24_stt_result",
+                    "interrupted": false,
+                    "partial": false,
+                    "silence_detected": false
+                },
+                "semantic_scores": {
+                    "skills": 0.4309207449100827,
+                    "experience": 0.33211527356492454,
+                    "availability": 0.14615645670162228,
+                    "salary_expectation": 0.058480595187039054
+                },
+                "semantic_enabled": true,
+                "turn_eligible_for_final_answer": true
+            }
+        },
+        "status": "success"
+    },
+    {
+        "audio_file": "candidate_03_average.wav",
+        "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+        "stt_result": {
+            "text": "Yes, I agree to the automated screening call. My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work. My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects. I have no full-time professional experience. I worked on two college projects. One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now. I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models. After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary. I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days. Thank you.",
+            "language": "en",
+            "segments": [
+                {
+                    "text": "Yes, I agree to the automated screening call.",
+                    "start": 0.0,
+                    "end": 4.08
+                },
+                {
+                    "text": "My name is Rahul.",
+                    "start": 4.08,
+                    "end": 5.6
+                },
+                {
+                    "text": "I finished my bachelor's degree in electronics and communication.",
+                    "start": 5.6,
+                    "end": 10.32
+                },
+                {
+                    "text": "I am interested in this role because I have been learning Python and machine learning",
+                    "start": 10.32,
+                    "end": 15.44
+                },
+                {
+                    "text": "and I want to improve through practical work.",
+                    "start": 15.44,
+                    "end": 19.2
+                },
+                {
+                    "text": "My highest qualification is a bachelor's degree in electronics and communication engineering.",
+                    "start": 19.2,
+                    "end": 25.64
+                },
+                {
+                    "text": "I studied programming and some mathematics subjects.",
+                    "start": 25.64,
+                    "end": 30.2
+                },
+                {
+                    "text": "I have no full-time professional experience.",
+                    "start": 30.2,
+                    "end": 33.64
+                },
+                {
+                    "text": "I worked on two college projects.",
+                    "start": 33.64,
+                    "end": 36.44
+                },
+                {
+                    "text": "One was a basic house price prediction model.",
+                    "start": 36.44,
+                    "end": 39.96
+                },
+                {
+                    "text": "I used Python, Pandas and a random forest model.",
+                    "start": 39.96,
+                    "end": 44.36
+                },
+                {
+                    "text": "I removed some missing values and divided the data into training and testing parts.",
+                    "start": 44.36,
+                    "end": 50.76
+                },
+                {
+                    "text": "I checked the model score, but I do not remember the exact metric now.",
+                    "start": 50.76,
+                    "end": 56.36
+                },
+                {
+                    "text": "I have used linear regression, decision trees and random forest at a basic level.",
+                    "start": 56.36,
+                    "end": 62.6
+                },
+                {
+                    "text": "I usually select a model by trying a few options and comparing their results.",
+                    "start": 62.6,
+                    "end": 68.44
+                },
+                {
+                    "text": "I need more experience with deep learning and large language models.",
+                    "start": 68.44,
+                    "end": 73.72
+                },
+                {
+                    "text": "After deployment, I think we should check whether the model is giving correct results",
+                    "start": 73.72,
+                    "end": 79.32
+                },
+                {
+                    "text": "and whether the data is changing.",
+                    "start": 79.32,
+                    "end": 81.8
+                },
+                {
+                    "text": "We can monitor errors and compare recent data with old data.",
+                    "start": 81.8,
+                    "end": 86.36
+                },
+                {
+                    "text": "If the results become poor, I would inform the team and help investigate.",
+                    "start": 86.36,
+                    "end": 92.28
+                },
+                {
+                    "text": "I am currently in Kottayam.",
+                    "start": 92.28,
+                    "end": 94.44
+                },
+                {
+                    "text": "I can work from the office and can relocate if necessary.",
+                    "start": 94.44,
+                    "end": 98.76
+                },
+                {
+                    "text": "I am authorized to work in India.",
+                    "start": 98.76,
+                    "end": 101.8
+                },
+                {
+                    "text": "My expected salary is three and a half lakh rupees per year.",
+                    "start": 101.8,
+                    "end": 106.28
+                },
+                {
+                    "text": "It is negotiable.",
+                    "start": 106.28,
+                    "end": 108.28
+                },
+                {
+                    "text": "I am available to join in about 45 days.",
+                    "start": 108.28,
+                    "end": 112.04
+                },
+                {
+                    "text": "Thank you.",
+                    "start": 112.04,
+                    "end": 114.04
                 }
             ],
             "confidence_score": null,
@@ -188,11 +929,15 @@
         "understanding_result": {
             "intent": "skills",
             "intents": [
-                "skills"
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
             ],
             "entities": {
                 "skills": [
-                    "Python"
+                    "Python",
+                    "Machine Learning"
                 ],
                 "experience": null,
                 "availability": null,
@@ -206,25 +951,153 @@
             "confidence": null,
             "metadata": {
                 "engine": "hybrid_semantic_v2",
-                "expected_intents": [
-                    "skills"
-                ],
+                "expected_intents": [],
                 "transcript_metadata": {
-                    "turn_id": "e727c41b-b8aa-4c54-b087-60611b1cd3a7",
+                    "turn_id": "6184dd4e-0be3-4acc-9131-fd2e3c7ef236",
                     "sequence_no": 1,
                     "speaker": "candidate",
-                    "question_id": "short_answer",
+                    "question_id": "candidate_03_average",
                     "language": "en",
-                    "timestamp": "2026-11-09T19:39:03.660542Z",
+                    "timestamp": "2026-11-22T15:05:17.358399Z",
                     "confidence_score": null,
                     "confidence_source": null,
                     "completion_status": "complete",
-                    "text": "I know Python.",
+                    "text": "Yes, I agree to the automated screening call. My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work. My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects. I have no full-time professional experience. I worked on two college projects. One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now. I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models. After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary. I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days. Thank you.",
                     "segments": [
                         {
-                            "text": "I know Python.",
+                            "text": "Yes, I agree to the automated screening call.",
                             "start": 0.0,
-                            "end": 1.0
+                            "end": 4.08
+                        },
+                        {
+                            "text": "My name is Rahul.",
+                            "start": 4.08,
+                            "end": 5.6
+                        },
+                        {
+                            "text": "I finished my bachelor's degree in electronics and communication.",
+                            "start": 5.6,
+                            "end": 10.32
+                        },
+                        {
+                            "text": "I am interested in this role because I have been learning Python and machine learning",
+                            "start": 10.32,
+                            "end": 15.44
+                        },
+                        {
+                            "text": "and I want to improve through practical work.",
+                            "start": 15.44,
+                            "end": 19.2
+                        },
+                        {
+                            "text": "My highest qualification is a bachelor's degree in electronics and communication engineering.",
+                            "start": 19.2,
+                            "end": 25.64
+                        },
+                        {
+                            "text": "I studied programming and some mathematics subjects.",
+                            "start": 25.64,
+                            "end": 30.2
+                        },
+                        {
+                            "text": "I have no full-time professional experience.",
+                            "start": 30.2,
+                            "end": 33.64
+                        },
+                        {
+                            "text": "I worked on two college projects.",
+                            "start": 33.64,
+                            "end": 36.44
+                        },
+                        {
+                            "text": "One was a basic house price prediction model.",
+                            "start": 36.44,
+                            "end": 39.96
+                        },
+                        {
+                            "text": "I used Python, Pandas and a random forest model.",
+                            "start": 39.96,
+                            "end": 44.36
+                        },
+                        {
+                            "text": "I removed some missing values and divided the data into training and testing parts.",
+                            "start": 44.36,
+                            "end": 50.76
+                        },
+                        {
+                            "text": "I checked the model score, but I do not remember the exact metric now.",
+                            "start": 50.76,
+                            "end": 56.36
+                        },
+                        {
+                            "text": "I have used linear regression, decision trees and random forest at a basic level.",
+                            "start": 56.36,
+                            "end": 62.6
+                        },
+                        {
+                            "text": "I usually select a model by trying a few options and comparing their results.",
+                            "start": 62.6,
+                            "end": 68.44
+                        },
+                        {
+                            "text": "I need more experience with deep learning and large language models.",
+                            "start": 68.44,
+                            "end": 73.72
+                        },
+                        {
+                            "text": "After deployment, I think we should check whether the model is giving correct results",
+                            "start": 73.72,
+                            "end": 79.32
+                        },
+                        {
+                            "text": "and whether the data is changing.",
+                            "start": 79.32,
+                            "end": 81.8
+                        },
+                        {
+                            "text": "We can monitor errors and compare recent data with old data.",
+                            "start": 81.8,
+                            "end": 86.36
+                        },
+                        {
+                            "text": "If the results become poor, I would inform the team and help investigate.",
+                            "start": 86.36,
+                            "end": 92.28
+                        },
+                        {
+                            "text": "I am currently in Kottayam.",
+                            "start": 92.28,
+                            "end": 94.44
+                        },
+                        {
+                            "text": "I can work from the office and can relocate if necessary.",
+                            "start": 94.44,
+                            "end": 98.76
+                        },
+                        {
+                            "text": "I am authorized to work in India.",
+                            "start": 98.76,
+                            "end": 101.8
+                        },
+                        {
+                            "text": "My expected salary is three and a half lakh rupees per year.",
+                            "start": 101.8,
+                            "end": 106.28
+                        },
+                        {
+                            "text": "It is negotiable.",
+                            "start": 106.28,
+                            "end": 108.28
+                        },
+                        {
+                            "text": "I am available to join in about 45 days.",
+                            "start": 108.28,
+                            "end": 112.04
+                        },
+                        {
+                            "text": "Thank you.",
+                            "start": 112.04,
+                            "end": 114.04
                         }
                     ],
                     "stt_source": "day24_stt_provider",
@@ -234,10 +1107,10 @@
                     "silence_detected": false
                 },
                 "semantic_scores": {
-                    "skills": 0.603238648262804,
-                    "experience": 0.20110322895795008,
-                    "availability": 0.015566129849410975,
-                    "salary_expectation": 0.14934641782279162
+                    "skills": 0.3731417254170212,
+                    "experience": 0.2846757543149395,
+                    "availability": 0.15445279937386885,
+                    "salary_expectation": 0.1589343709751771
                 },
                 "semantic_enabled": true,
                 "turn_eligible_for_final_answer": true
@@ -246,31 +1119,479 @@
         "status": "success"
     },
     {
-        "audio_file": "unclear_answer.wav",
-        "question": "Describe a technical project you worked on.",
+        "audio_file": "candidate_04_weak.wav",
+        "question": "Can you describe an AI project you have worked on and explain your technical contribution?",
         "stt_result": {
-            "text": "Er, so, I worked on, erm, a machine learning project. Basically, we had to clean the data first, and then, you know, train the model. I think the main challenge was, er, missing values, and some inconsistent records. So, yeah, I tried a few approaches, and then we compared the results before choosing the final one.",
+            "text": "Yes, I agree. I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field. My highest qualification is Bachelor of Computer Applications. I am a fresher. I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly. I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works. For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet. I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult. I am authorized to work in India. My salary expectation is around 3 lakh rupees per year, but I can discuss it. I would need around two weeks to join. Thank you.",
             "language": "en",
             "segments": [
                 {
-                    "text": "Er, so, I worked on, erm, a machine learning project.",
+                    "text": "Yes, I agree.",
                     "start": 0.0,
-                    "end": 4.74
+                    "end": 2.48
                 },
                 {
-                    "text": "Basically, we had to clean the data first, and then, you know, train the model.",
-                    "start": 4.74,
-                    "end": 11.1
+                    "text": "I am Sandeep.",
+                    "start": 2.48,
+                    "end": 4.16
                 },
                 {
-                    "text": "I think the main challenge was, er, missing values, and some inconsistent records.",
-                    "start": 11.1,
-                    "end": 17.5
+                    "text": "I completed my graduation in computer applications.",
+                    "start": 4.16,
+                    "end": 8.76
                 },
                 {
-                    "text": "So, yeah, I tried a few approaches, and then we compared the results before choosing the final one.",
-                    "start": 17.5,
-                    "end": 25.0
+                    "text": "I want this AI engineer job, because artificial intelligence is growing, and I want to work",
+                    "start": 8.76,
+                    "end": 15.92
+                },
+                {
+                    "text": "in this field.",
+                    "start": 15.92,
+                    "end": 18.2
+                },
+                {
+                    "text": "My highest qualification is Bachelor of Computer Applications.",
+                    "start": 18.2,
+                    "end": 23.96
+                },
+                {
+                    "text": "I am a fresher.",
+                    "start": 23.96,
+                    "end": 25.56
+                },
+                {
+                    "text": "I have done one small college project.",
+                    "start": 25.56,
+                    "end": 29.32
+                },
+                {
+                    "text": "It was a prediction project using Python.",
+                    "start": 29.32,
+                    "end": 33.12
+                },
+                {
+                    "text": "I downloaded a dataset, and followed a tutorial to train a model.",
+                    "start": 33.12,
+                    "end": 38.76
+                },
+                {
+                    "text": "I did not work much on model evaluation, and I cannot explain all the steps clearly.",
+                    "start": 38.76,
+                    "end": 46.84
+                },
+                {
+                    "text": "I know a little Python, and I have heard about machine learning algorithms like linear regression,",
+                    "start": 46.84,
+                    "end": 53.96
+                },
+                {
+                    "text": "and decision trees.",
+                    "start": 53.96,
+                    "end": 55.92
+                },
+                {
+                    "text": "I have not used deep learning in a complete project.",
+                    "start": 55.92,
+                    "end": 60.28
+                },
+                {
+                    "text": "I would probably choose an algorithm by trying it, and seeing which one works.",
+                    "start": 60.28,
+                    "end": 67.36
+                },
+                {
+                    "text": "For monitoring a model, I would check whether it is working, and whether there are errors.",
+                    "start": 67.36,
+                    "end": 74.0
+                },
+                {
+                    "text": "If it is not working, I would ask a senior developer for help.",
+                    "start": 74.0,
+                    "end": 79.4
+                },
+                {
+                    "text": "I have not worked with data drift, or production monitoring yet.",
+                    "start": 79.4,
+                    "end": 85.16
+                },
+                {
+                    "text": "I live in Alapasha.",
+                    "start": 85.16,
+                    "end": 87.16
+                },
+                {
+                    "text": "I can travel to an office, if it is nearby, but relocation may be difficult.",
+                    "start": 87.16,
+                    "end": 93.96
+                },
+                {
+                    "text": "I am authorized to work in India.",
+                    "start": 93.96,
+                    "end": 97.52
+                },
+                {
+                    "text": "My salary expectation is around 3 lakh rupees per year, but I can discuss it.",
+                    "start": 97.52,
+                    "end": 105.0
+                },
+                {
+                    "text": "I would need around two weeks to join.",
+                    "start": 105.0,
+                    "end": 108.52
+                },
+                {
+                    "text": "Thank you.",
+                    "start": 108.52,
+                    "end": 109.32
+                }
+            ],
+            "confidence_score": null,
+            "silence_detected": false
+        },
+        "understanding_result": {
+            "intent": "availability",
+            "intents": [
+                "availability",
+                "experience",
+                "salary_expectation",
+                "skills"
+            ],
+            "entities": {
+                "skills": [
+                    "Python",
+                    "Machine Learning"
+                ],
+                "experience": {
+                    "duration_months": 0,
+                    "type": "fresher"
+                },
+                "availability": null,
+                "salary_expectation": null
+            },
+            "is_off_topic": false,
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "follow_up_question": null,
+            "confidence": null,
+            "metadata": {
+                "engine": "hybrid_semantic_v2",
+                "expected_intents": [
+                    "experience"
+                ],
+                "transcript_metadata": {
+                    "turn_id": "8ef52e3c-f905-4f58-8b4e-b87960ad73bc",
+                    "sequence_no": 1,
+                    "speaker": "candidate",
+                    "question_id": "candidate_04_weak",
+                    "language": "en",
+                    "timestamp": "2026-11-22T15:05:45.397760Z",
+                    "confidence_score": null,
+                    "confidence_source": null,
+                    "completion_status": "complete",
+                    "text": "Yes, I agree. I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field. My highest qualification is Bachelor of Computer Applications. I am a fresher. I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly. I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works. For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet. I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult. I am authorized to work in India. My salary expectation is around 3 lakh rupees per year, but I can discuss it. I would need around two weeks to join. Thank you.",
+                    "segments": [
+                        {
+                            "text": "Yes, I agree.",
+                            "start": 0.0,
+                            "end": 2.48
+                        },
+                        {
+                            "text": "I am Sandeep.",
+                            "start": 2.48,
+                            "end": 4.16
+                        },
+                        {
+                            "text": "I completed my graduation in computer applications.",
+                            "start": 4.16,
+                            "end": 8.76
+                        },
+                        {
+                            "text": "I want this AI engineer job, because artificial intelligence is growing, and I want to work",
+                            "start": 8.76,
+                            "end": 15.92
+                        },
+                        {
+                            "text": "in this field.",
+                            "start": 15.92,
+                            "end": 18.2
+                        },
+                        {
+                            "text": "My highest qualification is Bachelor of Computer Applications.",
+                            "start": 18.2,
+                            "end": 23.96
+                        },
+                        {
+                            "text": "I am a fresher.",
+                            "start": 23.96,
+                            "end": 25.56
+                        },
+                        {
+                            "text": "I have done one small college project.",
+                            "start": 25.56,
+                            "end": 29.32
+                        },
+                        {
+                            "text": "It was a prediction project using Python.",
+                            "start": 29.32,
+                            "end": 33.12
+                        },
+                        {
+                            "text": "I downloaded a dataset, and followed a tutorial to train a model.",
+                            "start": 33.12,
+                            "end": 38.76
+                        },
+                        {
+                            "text": "I did not work much on model evaluation, and I cannot explain all the steps clearly.",
+                            "start": 38.76,
+                            "end": 46.84
+                        },
+                        {
+                            "text": "I know a little Python, and I have heard about machine learning algorithms like linear regression,",
+                            "start": 46.84,
+                            "end": 53.96
+                        },
+                        {
+                            "text": "and decision trees.",
+                            "start": 53.96,
+                            "end": 55.92
+                        },
+                        {
+                            "text": "I have not used deep learning in a complete project.",
+                            "start": 55.92,
+                            "end": 60.28
+                        },
+                        {
+                            "text": "I would probably choose an algorithm by trying it, and seeing which one works.",
+                            "start": 60.28,
+                            "end": 67.36
+                        },
+                        {
+                            "text": "For monitoring a model, I would check whether it is working, and whether there are errors.",
+                            "start": 67.36,
+                            "end": 74.0
+                        },
+                        {
+                            "text": "If it is not working, I would ask a senior developer for help.",
+                            "start": 74.0,
+                            "end": 79.4
+                        },
+                        {
+                            "text": "I have not worked with data drift, or production monitoring yet.",
+                            "start": 79.4,
+                            "end": 85.16
+                        },
+                        {
+                            "text": "I live in Alapasha.",
+                            "start": 85.16,
+                            "end": 87.16
+                        },
+                        {
+                            "text": "I can travel to an office, if it is nearby, but relocation may be difficult.",
+                            "start": 87.16,
+                            "end": 93.96
+                        },
+                        {
+                            "text": "I am authorized to work in India.",
+                            "start": 93.96,
+                            "end": 97.52
+                        },
+                        {
+                            "text": "My salary expectation is around 3 lakh rupees per year, but I can discuss it.",
+                            "start": 97.52,
+                            "end": 105.0
+                        },
+                        {
+                            "text": "I would need around two weeks to join.",
+                            "start": 105.0,
+                            "end": 108.52
+                        },
+                        {
+                            "text": "Thank you.",
+                            "start": 108.52,
+                            "end": 109.32
+                        }
+                    ],
+                    "stt_source": "day24_stt_provider",
+                    "source": "day24_stt_result",
+                    "interrupted": false,
+                    "partial": false,
+                    "silence_detected": false
+                },
+                "semantic_scores": {
+                    "skills": 0.4188086155114291,
+                    "experience": 0.33506434744186575,
+                    "availability": 0.16421025624070967,
+                    "salary_expectation": 0.30118678131597365
+                },
+                "semantic_enabled": true,
+                "turn_eligible_for_final_answer": true
+            }
+        },
+        "status": "success"
+    },
+    {
+        "audio_file": "candidate_05_experienced_hesitant.wav",
+        "question": "Describe your professional AI experience, the models you have worked with, and how you evaluate and monitor them.",
+        "stt_result": {
+            "text": "Yes, I agree to continue, and have my responses processed for this job application. Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am interested in this role, because I would like to work on a wider range of AI products, and improve my deployment, and evaluation skills. My highest completed qualification is a bachelor of technology in computer science. I also completed coursework in applied machine learning, and natural language processing. In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch. One project involved classifying support tickets. I cleaned text fields, removed duplicates, created DFIDF features, and compared logistic regression with a linear support vector classifier. We used a help-out test set, and measured precision, recall, and F1 score. I helped build the preprocessing pipeline, and documented the experiments. I have used classification models, random forests, gradient boosting, and basic neural networks. I choose methods by starting with a baseline, checking the type, and quality of the data, and comparing models with suitable validation. For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy. For production monitoring, I would track input distributions, prediction distributions, latency, failures, and labeled performance when feedback becomes available. I would use dashboards, and alerts for significant changes. If a drifter alert appears, I would inspect the affected features and data pipeline before deciding whether to retrain. I would also keep a rollback option. I am currently based in Bengaluru. I can work in the required hybrid or office arrangement. I am authorized to work in India, and do not require sponsorship. My expected compensation is 6-7 lakh rupees per annum. I am open to discussion based on the role and benefits. My notice period is 30 days, and I expect to be available shortly after that. Thank you for your time.",
+            "language": "en",
+            "segments": [
+                {
+                    "text": "Yes, I agree to continue, and have my responses processed for this job application.",
+                    "start": 0.0,
+                    "end": 6.5
+                },
+                {
+                    "text": "Hello, I am Nisha Menon.",
+                    "start": 7.2,
+                    "end": 9.6
+                },
+                {
+                    "text": "I have a bachelor's degree in computer science, and about two years of experience,",
+                    "start": 9.9,
+                    "end": 15.9
+                },
+                {
+                    "text": "including an internship, and a full-time junior machine learning position.",
+                    "start": 15.9,
+                    "end": 21.4
+                },
+                {
+                    "text": "I am interested in this role, because I would like to work on a wider range of AI products,",
+                    "start": 21.7,
+                    "end": 28.1
+                },
+                {
+                    "text": "and improve my deployment, and evaluation skills.",
+                    "start": 28.1,
+                    "end": 32.1
+                },
+                {
+                    "text": "My highest completed qualification is a bachelor of technology in computer science.",
+                    "start": 32.8,
+                    "end": 39.1
+                },
+                {
+                    "text": "I also completed coursework in applied machine learning, and natural language processing.",
+                    "start": 39.4,
+                    "end": 46.1
+                },
+                {
+                    "text": "In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch.",
+                    "start": 46.8,
+                    "end": 54.6
+                },
+                {
+                    "text": "One project involved classifying support tickets.",
+                    "start": 55.1,
+                    "end": 59.1
+                },
+                {
+                    "text": "I cleaned text fields, removed duplicates, created DFIDF features,",
+                    "start": 59.6,
+                    "end": 66.1
+                },
+                {
+                    "text": "and compared logistic regression with a linear support vector classifier.",
+                    "start": 66.1,
+                    "end": 71.6
+                },
+                {
+                    "text": "We used a help-out test set, and measured precision, recall, and F1 score.",
+                    "start": 72.1,
+                    "end": 78.6
+                },
+                {
+                    "text": "I helped build the preprocessing pipeline, and documented the experiments.",
+                    "start": 78.6,
+                    "end": 84.6
+                },
+                {
+                    "text": "I have used classification models, random forests, gradient boosting, and basic neural networks.",
+                    "start": 85.1,
+                    "end": 93.6
+                },
+                {
+                    "text": "I choose methods by starting with a baseline, checking the type, and quality of the data,",
+                    "start": 94.1,
+                    "end": 100.6
+                },
+                {
+                    "text": "and comparing models with suitable validation.",
+                    "start": 100.6,
+                    "end": 104.1
+                },
+                {
+                    "text": "For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy.",
+                    "start": 104.6,
+                    "end": 114.1
+                },
+                {
+                    "text": "For production monitoring, I would track input distributions, prediction distributions, latency, failures,",
+                    "start": 115.1,
+                    "end": 124.1
+                },
+                {
+                    "text": "and labeled performance when feedback becomes available.",
+                    "start": 124.1,
+                    "end": 128.1
+                },
+                {
+                    "text": "I would use dashboards, and alerts for significant changes.",
+                    "start": 128.6,
+                    "end": 133.1
+                },
+                {
+                    "text": "If a drifter alert appears, I would inspect the affected features and data pipeline",
+                    "start": 133.1,
+                    "end": 139.6
+                },
+                {
+                    "text": "before deciding whether to retrain.",
+                    "start": 139.6,
+                    "end": 142.1
+                },
+                {
+                    "text": "I would also keep a rollback option.",
+                    "start": 142.6,
+                    "end": 145.6
+                },
+                {
+                    "text": "I am currently based in Bengaluru.",
+                    "start": 146.1,
+                    "end": 148.6
+                },
+                {
+                    "text": "I can work in the required hybrid or office arrangement.",
+                    "start": 149.1,
+                    "end": 153.1
+                },
+                {
+                    "text": "I am authorized to work in India, and do not require sponsorship.",
+                    "start": 153.6,
+                    "end": 158.6
+                },
+                {
+                    "text": "My expected compensation is 6-7 lakh rupees per annum.",
+                    "start": 159.6,
+                    "end": 164.6
+                },
+                {
+                    "text": "I am open to discussion based on the role and benefits.",
+                    "start": 165.1,
+                    "end": 169.1
+                },
+                {
+                    "text": "My notice period is 30 days, and I expect to be available shortly after that.",
+                    "start": 170.1,
+                    "end": 176.6
+                },
+                {
+                    "text": "Thank you for your time.",
+                    "start": 177.1,
+                    "end": 179.1
                 }
             ],
             "confidence_score": null,
@@ -280,23 +1601,36 @@
             "intent": "skills",
             "intents": [
                 "skills",
-                "experience"
+                "experience",
+                "availability",
+                "salary_expectation"
             ],
             "entities": {
                 "skills": [
+                    "Python",
+                    "PyTorch",
                     "Machine Learning"
                 ],
-                "experience": null,
-                "availability": null,
-                "salary_expectation": null
+                "experience": {
+                    "duration_months": 24,
+                    "type": "internship"
+                },
+                "availability": {
+                    "status": "relative",
+                    "value": 30,
+                    "unit": "day"
+                },
+                "salary_expectation": {
+                    "amount": 6,
+                    "currency": "INR",
+                    "period": null
+                }
             },
             "is_off_topic": false,
-            "is_complete": false,
+            "is_complete": true,
             "is_vague": false,
-            "missing_fields": [
-                "experience"
-            ],
-            "follow_up_question": "How many months or years of experience do you have?",
+            "missing_fields": [],
+            "follow_up_question": null,
             "confidence": null,
             "metadata": {
                 "engine": "hybrid_semantic_v2",
@@ -304,36 +1638,171 @@
                     "experience"
                 ],
                 "transcript_metadata": {
-                    "turn_id": "19014b9f-613a-4975-89cf-86bb9b46cceb",
+                    "turn_id": "c3910931-cac8-4602-863b-241b51a35d21",
                     "sequence_no": 1,
                     "speaker": "candidate",
-                    "question_id": "unclear_answer",
+                    "question_id": "candidate_05_experienced_hesitant",
                     "language": "en",
-                    "timestamp": "2026-11-09T19:39:11.304447Z",
+                    "timestamp": "2026-11-22T15:06:32.193036Z",
                     "confidence_score": null,
                     "confidence_source": null,
                     "completion_status": "complete",
-                    "text": "Er, so, I worked on, erm, a machine learning project. Basically, we had to clean the data first, and then, you know, train the model. I think the main challenge was, er, missing values, and some inconsistent records. So, yeah, I tried a few approaches, and then we compared the results before choosing the final one.",
+                    "text": "Yes, I agree to continue, and have my responses processed for this job application. Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am interested in this role, because I would like to work on a wider range of AI products, and improve my deployment, and evaluation skills. My highest completed qualification is a bachelor of technology in computer science. I also completed coursework in applied machine learning, and natural language processing. In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch. One project involved classifying support tickets. I cleaned text fields, removed duplicates, created DFIDF features, and compared logistic regression with a linear support vector classifier. We used a help-out test set, and measured precision, recall, and F1 score. I helped build the preprocessing pipeline, and documented the experiments. I have used classification models, random forests, gradient boosting, and basic neural networks. I choose methods by starting with a baseline, checking the type, and quality of the data, and comparing models with suitable validation. For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy. For production monitoring, I would track input distributions, prediction distributions, latency, failures, and labeled performance when feedback becomes available. I would use dashboards, and alerts for significant changes. If a drifter alert appears, I would inspect the affected features and data pipeline before deciding whether to retrain. I would also keep a rollback option. I am currently based in Bengaluru. I can work in the required hybrid or office arrangement. I am authorized to work in India, and do not require sponsorship. My expected compensation is 6-7 lakh rupees per annum. I am open to discussion based on the role and benefits. My notice period is 30 days, and I expect to be available shortly after that. Thank you for your time.",
                     "segments": [
                         {
-                            "text": "Er, so, I worked on, erm, a machine learning project.",
+                            "text": "Yes, I agree to continue, and have my responses processed for this job application.",
                             "start": 0.0,
-                            "end": 4.74
+                            "end": 6.5
                         },
                         {
-                            "text": "Basically, we had to clean the data first, and then, you know, train the model.",
-                            "start": 4.74,
-                            "end": 11.1
+                            "text": "Hello, I am Nisha Menon.",
+                            "start": 7.2,
+                            "end": 9.6
                         },
                         {
-                            "text": "I think the main challenge was, er, missing values, and some inconsistent records.",
-                            "start": 11.1,
-                            "end": 17.5
+                            "text": "I have a bachelor's degree in computer science, and about two years of experience,",
+                            "start": 9.9,
+                            "end": 15.9
                         },
                         {
-                            "text": "So, yeah, I tried a few approaches, and then we compared the results before choosing the final one.",
-                            "start": 17.5,
-                            "end": 25.0
+                            "text": "including an internship, and a full-time junior machine learning position.",
+                            "start": 15.9,
+                            "end": 21.4
+                        },
+                        {
+                            "text": "I am interested in this role, because I would like to work on a wider range of AI products,",
+                            "start": 21.7,
+                            "end": 28.1
+                        },
+                        {
+                            "text": "and improve my deployment, and evaluation skills.",
+                            "start": 28.1,
+                            "end": 32.1
+                        },
+                        {
+                            "text": "My highest completed qualification is a bachelor of technology in computer science.",
+                            "start": 32.8,
+                            "end": 39.1
+                        },
+                        {
+                            "text": "I also completed coursework in applied machine learning, and natural language processing.",
+                            "start": 39.4,
+                            "end": 46.1
+                        },
+                        {
+                            "text": "In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch.",
+                            "start": 46.8,
+                            "end": 54.6
+                        },
+                        {
+                            "text": "One project involved classifying support tickets.",
+                            "start": 55.1,
+                            "end": 59.1
+                        },
+                        {
+                            "text": "I cleaned text fields, removed duplicates, created DFIDF features,",
+                            "start": 59.6,
+                            "end": 66.1
+                        },
+                        {
+                            "text": "and compared logistic regression with a linear support vector classifier.",
+                            "start": 66.1,
+                            "end": 71.6
+                        },
+                        {
+                            "text": "We used a help-out test set, and measured precision, recall, and F1 score.",
+                            "start": 72.1,
+                            "end": 78.6
+                        },
+                        {
+                            "text": "I helped build the preprocessing pipeline, and documented the experiments.",
+                            "start": 78.6,
+                            "end": 84.6
+                        },
+                        {
+                            "text": "I have used classification models, random forests, gradient boosting, and basic neural networks.",
+                            "start": 85.1,
+                            "end": 93.6
+                        },
+                        {
+                            "text": "I choose methods by starting with a baseline, checking the type, and quality of the data,",
+                            "start": 94.1,
+                            "end": 100.6
+                        },
+                        {
+                            "text": "and comparing models with suitable validation.",
+                            "start": 100.6,
+                            "end": 104.1
+                        },
+                        {
+                            "text": "For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy.",
+                            "start": 104.6,
+                            "end": 114.1
+                        },
+                        {
+                            "text": "For production monitoring, I would track input distributions, prediction distributions, latency, failures,",
+                            "start": 115.1,
+                            "end": 124.1
+                        },
+                        {
+                            "text": "and labeled performance when feedback becomes available.",
+                            "start": 124.1,
+                            "end": 128.1
+                        },
+                        {
+                            "text": "I would use dashboards, and alerts for significant changes.",
+                            "start": 128.6,
+                            "end": 133.1
+                        },
+                        {
+                            "text": "If a drifter alert appears, I would inspect the affected features and data pipeline",
+                            "start": 133.1,
+                            "end": 139.6
+                        },
+                        {
+                            "text": "before deciding whether to retrain.",
+                            "start": 139.6,
+                            "end": 142.1
+                        },
+                        {
+                            "text": "I would also keep a rollback option.",
+                            "start": 142.6,
+                            "end": 145.6
+                        },
+                        {
+                            "text": "I am currently based in Bengaluru.",
+                            "start": 146.1,
+                            "end": 148.6
+                        },
+                        {
+                            "text": "I can work in the required hybrid or office arrangement.",
+                            "start": 149.1,
+                            "end": 153.1
+                        },
+                        {
+                            "text": "I am authorized to work in India, and do not require sponsorship.",
+                            "start": 153.6,
+                            "end": 158.6
+                        },
+                        {
+                            "text": "My expected compensation is 6-7 lakh rupees per annum.",
+                            "start": 159.6,
+                            "end": 164.6
+                        },
+                        {
+                            "text": "I am open to discussion based on the role and benefits.",
+                            "start": 165.1,
+                            "end": 169.1
+                        },
+                        {
+                            "text": "My notice period is 30 days, and I expect to be available shortly after that.",
+                            "start": 170.1,
+                            "end": 176.6
+                        },
+                        {
+                            "text": "Thank you for your time.",
+                            "start": 177.1,
+                            "end": 179.1
                         }
                     ],
                     "stt_source": "day24_stt_provider",
@@ -343,10 +1812,10 @@
                     "silence_detected": false
                 },
                 "semantic_scores": {
-                    "skills": 0.23091930865760563,
-                    "experience": 0.12943946267663348,
-                    "availability": 0.0534638517268208,
-                    "salary_expectation": 0.07471564768768102
+                    "skills": 0.37558287474733776,
+                    "experience": 0.35913117685556145,
+                    "availability": 0.21662541130306484,
+                    "salary_expectation": 0.11039377094737024
                 },
                 "semantic_enabled": true,
                 "turn_eligible_for_final_answer": true

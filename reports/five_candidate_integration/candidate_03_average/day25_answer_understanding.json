@@ -1,0 +1,358 @@
+[
+  {
+    "question_id": "INTRO_001",
+    "question": "Could you briefly introduce yourself and tell me what interests you about this role?",
+    "category": "INTRODUCTION",
+    "answer": "My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work",
+    "status": "success",
+    "stt_result": {
+      "text": "My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "skills",
+      "intents": [
+        "skills"
+      ],
+      "entities": {
+        "skills": [
+          "Python",
+          "Machine Learning"
+        ],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "INTRO_001",
+          "text": "My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work",
+          "speaker": "candidate",
+          "sequence_no": 1,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.5101869393640508,
+          "experience": 0.45742039161250486,
+          "availability": 0.3394084789752988,
+          "salary_expectation": 0.31554580915817776
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "EDU_001",
+    "question": "What is your highest completed educational qualification, and what was your field of study?",
+    "category": "EDUCATION",
+    "answer": "My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects",
+    "status": "success",
+    "stt_result": {
+      "text": "My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience",
+        "skills"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "EDU_001",
+          "text": "My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects",
+          "speaker": "candidate",
+          "sequence_no": 2,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.3786137342303861,
+          "experience": 0.4754924322942704,
+          "availability": 0.19235363454958654,
+          "salary_expectation": 0.3392134181898402
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "EXP_001",
+    "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+    "category": "EXPERIENCE",
+    "answer": "I have no full-time professional experience. I worked on two college projects",
+    "status": "success",
+    "stt_result": {
+      "text": "I have no full-time professional experience. I worked on two college projects",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "experience"
+      ],
+      "follow_up_question": "How many months or years of experience do you have?",
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [
+          "experience"
+        ],
+        "transcript_metadata": {
+          "question_id": "EXP_001",
+          "text": "I have no full-time professional experience. I worked on two college projects",
+          "speaker": "candidate",
+          "sequence_no": 3,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.4915740487420855,
+          "experience": 0.7455129810987211,
+          "availability": 0.24290401159008085,
+          "salary_expectation": 0.2627320436385401
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_001",
+    "question": "Can you describe an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it?",
+    "category": "SKILLS",
+    "answer": "One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now",
+    "status": "success",
+    "stt_result": {
+      "text": "One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "skills",
+      "intents": [
+        "skills"
+      ],
+      "entities": {
+        "skills": [
+          "Python"
+        ],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_001",
+          "text": "One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now",
+          "speaker": "candidate",
+          "sequence_no": 4,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.2453323293072739,
+          "experience": 0.16348645533857376,
+          "availability": -0.02860253258233747,
+          "salary_expectation": 0.21027032944067603
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_002",
+    "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+    "category": "SKILLS",
+    "answer": "I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models",
+    "status": "success",
+    "stt_result": {
+      "text": "I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "experience",
+      "intents": [
+        "experience",
+        "skills"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_002",
+          "text": "I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models",
+          "speaker": "candidate",
+          "sequence_no": 5,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.45389098119450333,
+          "experience": 0.20605044816537393,
+          "availability": 0.12441857259775431,
+          "salary_expectation": 0.1564233735335988
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "AI_ENGINEER_SKILL_003",
+    "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+    "category": "SKILLS",
+    "answer": "After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary",
+    "status": "success",
+    "stt_result": {
+      "text": "After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "unknown",
+      "intents": [
+        "unknown"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "AI_ENGINEER_SKILL_003",
+          "text": "After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary",
+          "speaker": "candidate",
+          "sequence_no": 6,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.2785643908278673,
+          "experience": 0.23261894684259665,
+          "availability": 0.13106820990830448,
+          "salary_expectation": 0.17181120034226613
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  },
+  {
+    "question_id": "LOC_002",
+    "question": "Are you legally authorised to work in the country where this role is based, or would you require employer-sponsored work authorisation?",
+    "category": "LOCATION",
+    "answer": "I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days",
+    "status": "success",
+    "stt_result": {
+      "text": "I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days",
+      "segments": [],
+      "confidence_score": null
+    },
+    "understanding_result": {
+      "intent": "availability",
+      "intents": [
+        "availability",
+        "experience",
+        "salary_expectation"
+      ],
+      "entities": {
+        "skills": [],
+        "experience": null,
+        "availability": null,
+        "salary_expectation": null
+      },
+      "is_off_topic": false,
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "follow_up_question": null,
+      "confidence": null,
+      "metadata": {
+        "engine": "hybrid_semantic_v2",
+        "expected_intents": [],
+        "transcript_metadata": {
+          "question_id": "LOC_002",
+          "text": "I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days",
+          "speaker": "candidate",
+          "sequence_no": 7,
+          "language": "en"
+        },
+        "semantic_scores": {
+          "skills": 0.23980674903183166,
+          "experience": 0.26869158744642035,
+          "availability": 0.4423031862237857,
+          "salary_expectation": 0.5566688841852873
+        },
+        "semantic_enabled": true,
+        "turn_eligible_for_final_answer": true
+      }
+    }
+  }
+]

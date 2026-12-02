@@ -1,0 +1,306 @@
+{
+    "report_type": "AI Candidate Screening Report",
+    "report_version": "1.0",
+    "generated_at": "2026-11-27T08:41:35.522990+00:00",
+    "candidate": {
+        "candidate_id": "DAY32_DEMO_CANDIDATE_001",
+        "candidate_name": "Not provided",
+        "application_id": "DAY32_DEMO_APPLICATION_001",
+        "role_title": "AI Engineer"
+    },
+    "screening_overview": {
+        "overall_screening_score": 86.38,
+        "score_scale": "0-100",
+        "screening_status": "REVIEW_REQUIRED",
+        "human_review_required": true,
+        "questions_received": 5,
+        "questions_scored": 5
+    },
+    "key_answers": [
+        {
+            "question_id": "candidate_01_strong",
+            "question": "Tell me about an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it.",
+            "answer": "Yes, I agree to continue with this automated screening call and have my responses processed for this job application. Hello, my name is Arjun Nair. I recently completed a bachelor's degree in computer science, with a focus on artificial intelligence. I am interested in this AI engineer role because I enjoy building practical machine learning systems and taking them from experiment's inter-usable applications. My highest completed qualification is a bachelor of technology in computer science. My coursework included machine learning, deep learning, statistics, and database systems. I am a fresher in terms of full-time employment. I completed two technical internships and built several academic and personal projects. My most relevant project was a customer support question answering system using retrieval augmented generation. I prepared and chunked documents, generated embeddings, stored them in a vector database, and retrieved relevant passages before sending context to a language model. I evaluated retrieval quality using a small labeled question set and checked answer relevance and faithfulness. For machine learning, I have used logistic regression, random forests, gradient boosting, convolutional neural networks, and transformer models. I choose a method based on the problem, data size, interpretability needs, and baseline performance. I compare models using a validation set and metrics that match the task, rather than accuracy alone. After deployment, I would monitor prediction quality, latency, errors, input distributions, and data drift. I would log model and data versions, compare live data with a training baseline, and investigate changes in key features. With performance drops, I would first verify the data pipeline and labels, then evaluate whether retraining or rollback is appropriate. I am currently based in Cochi, India. I can work from the stated location, and am open to relocating, if required. I am authorized to work in India, and do not require sponsorship for an India-based roll. My expected compensation is around 4-5 lakh rupees per annum, but I am flexible depending on the responsibilities and learning opportunities. I can join within 30 days of receiving an offer. Thank you.",
+            "answer_summary": "Yes, I agree to continue with this automated screening call and have my responses processed for this job application. Hello, my name is Arjun Nair. I recently completed a bachelor's degree in computer science, with a focus on artificial intelligence. I am interested in this AI…",
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "confirmed_skills": [
+                "Machine Learning"
+            ],
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "off_topic": false,
+            "screening_score": 82.5,
+            "score_status": "scored",
+            "score_parameter_breakdown": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "score_review_reasons": [
+                "cross-answer consistency not assessed"
+            ]
+        },
+        {
+            "question_id": "candidate_02_fresher",
+            "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+            "answer": "Yes, I consent to continue with the automated screening call and the processing of my answers for this application. Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work with a team that builds real products. My highest qualification is a bachelor of technology in information technology. I studied programming, mathematics, databases, and introductory machine learning. I do not have full-time work experience yet. I have completed college projects and online practical courses. One project was a student result prediction model. I cleaned a CSV dataset, handled missing values, selected a few features, and trained a decision tree classifier. I split the data into training and testing sets and checked accuracy and the confusion matrix. The dataset was small, so I would not claim that the model is ready for real-world use. I have mainly used Python and SickItLearn. I understand basic supervised learning methods such as linear regression, decision trees, and random forests. I have also tried a simple neural network tutorial. I would select a method by first understanding whether the task is classification or regression, then building a simple baseline, and comparing alternatives. For a deployed model, I would track prediction results, errors, and changes in incoming data. I know data drift means that production inputs can become different from the training data. I would compare distributions and ask the team to review a model if its performance falls. I am based in Thrisher and can work from the required office location. I am authorized to work in India and do not need sponsorship. As a fresher, I expect around 3 lakh rupees per annum, although I am open to discussing the company range. I can join immediately after receiving the offer. Thank you for considering my application.",
+            "answer_summary": "Yes, I consent to continue with the automated screening call and the processing of my answers for this application. Hi, I am Mira. I have completed my bachelor's degree in information technology. I am applying because I want to start my career in artificial intelligence and work…",
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "confirmed_skills": [
+                "Python",
+                "Machine Learning"
+            ],
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "off_topic": false,
+            "screening_score": 82.5,
+            "score_status": "scored",
+            "score_parameter_breakdown": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "score_review_reasons": [
+                "cross-answer consistency not assessed"
+            ]
+        },
+        {
+            "question_id": "candidate_03_average",
+            "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+            "answer": "Yes, I agree to the automated screening call. My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work. My highest qualification is a bachelor's degree in electronics and communication engineering. I studied programming and some mathematics subjects. I have no full-time professional experience. I worked on two college projects. One was a basic house price prediction model. I used Python, Pandas and a random forest model. I removed some missing values and divided the data into training and testing parts. I checked the model score, but I do not remember the exact metric now. I have used linear regression, decision trees and random forest at a basic level. I usually select a model by trying a few options and comparing their results. I need more experience with deep learning and large language models. After deployment, I think we should check whether the model is giving correct results and whether the data is changing. We can monitor errors and compare recent data with old data. If the results become poor, I would inform the team and help investigate. I am currently in Kottayam. I can work from the office and can relocate if necessary. I am authorized to work in India. My expected salary is three and a half lakh rupees per year. It is negotiable. I am available to join in about 45 days. Thank you.",
+            "answer_summary": "Yes, I agree to the automated screening call. My name is Rahul. I finished my bachelor's degree in electronics and communication. I am interested in this role because I have been learning Python and machine learning and I want to improve through practical work. My highest…",
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "confirmed_skills": [
+                "Python",
+                "Machine Learning"
+            ],
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "off_topic": false,
+            "screening_score": 82.5,
+            "score_status": "scored",
+            "score_parameter_breakdown": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "score_review_reasons": [
+                "cross-answer consistency not assessed"
+            ]
+        },
+        {
+            "question_id": "candidate_04_weak",
+            "question": "Can you describe an AI project you have worked on and explain your technical contribution?",
+            "answer": "Yes, I agree. I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field. My highest qualification is Bachelor of Computer Applications. I am a fresher. I have done one small college project. It was a prediction project using Python. I downloaded a dataset, and followed a tutorial to train a model. I did not work much on model evaluation, and I cannot explain all the steps clearly. I know a little Python, and I have heard about machine learning algorithms like linear regression, and decision trees. I have not used deep learning in a complete project. I would probably choose an algorithm by trying it, and seeing which one works. For monitoring a model, I would check whether it is working, and whether there are errors. If it is not working, I would ask a senior developer for help. I have not worked with data drift, or production monitoring yet. I live in Alapasha. I can travel to an office, if it is nearby, but relocation may be difficult. I am authorized to work in India. My salary expectation is around 3 lakh rupees per year, but I can discuss it. I would need around two weeks to join. Thank you.",
+            "answer_summary": "Yes, I agree. I am Sandeep. I completed my graduation in computer applications. I want this AI engineer job, because artificial intelligence is growing, and I want to work in this field. My highest qualification is Bachelor of Computer Applications. I am a fresher. I have done…",
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "confirmed_skills": [
+                "Python",
+                "Machine Learning"
+            ],
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "off_topic": false,
+            "screening_score": 92.19,
+            "score_status": "scored",
+            "score_parameter_breakdown": {
+                "clarity": 95.0,
+                "relevance": 85.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "score_review_reasons": [
+                "cross-answer consistency not assessed"
+            ]
+        },
+        {
+            "question_id": "candidate_05_experienced_hesitant",
+            "question": "Describe your professional AI experience, the models you have worked with, and how you evaluate and monitor them.",
+            "answer": "Yes, I agree to continue, and have my responses processed for this job application. Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am interested in this role, because I would like to work on a wider range of AI products, and improve my deployment, and evaluation skills. My highest completed qualification is a bachelor of technology in computer science. I also completed coursework in applied machine learning, and natural language processing. In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch. One project involved classifying support tickets. I cleaned text fields, removed duplicates, created DFIDF features, and compared logistic regression with a linear support vector classifier. We used a help-out test set, and measured precision, recall, and F1 score. I helped build the preprocessing pipeline, and documented the experiments. I have used classification models, random forests, gradient boosting, and basic neural networks. I choose methods by starting with a baseline, checking the type, and quality of the data, and comparing models with suitable validation. For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy. For production monitoring, I would track input distributions, prediction distributions, latency, failures, and labeled performance when feedback becomes available. I would use dashboards, and alerts for significant changes. If a drifter alert appears, I would inspect the affected features and data pipeline before deciding whether to retrain. I would also keep a rollback option. I am currently based in Bengaluru. I can work in the required hybrid or office arrangement. I am authorized to work in India, and do not require sponsorship. My expected compensation is 6-7 lakh rupees per annum. I am open to discussion based on the role and benefits. My notice period is 30 days, and I expect to be available shortly after that. Thank you for your time.",
+            "answer_summary": "Yes, I agree to continue, and have my responses processed for this job application. Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am…",
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "confirmed_skills": [
+                "Python",
+                "PyTorch",
+                "Machine Learning"
+            ],
+            "is_complete": true,
+            "is_vague": false,
+            "missing_fields": [],
+            "off_topic": false,
+            "screening_score": 92.19,
+            "score_status": "scored",
+            "score_parameter_breakdown": {
+                "clarity": 95.0,
+                "relevance": 85.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "score_review_reasons": [
+                "cross-answer consistency not assessed"
+            ]
+        }
+    ],
+    "strengths": [
+        {
+            "title": "Skills identified in screening",
+            "evidence": "Machine Learning, Python, PyTorch",
+            "source": "Day 25 entity extraction"
+        },
+        {
+            "title": "Detailed response provided",
+            "evidence": "candidate_01_strong: Yes, I agree to continue with this automated screening call and have my responses processed for this job application. Hello, my name is Arjun Nair. I recently completed a…",
+            "source": "Candidate transcript"
+        },
+        {
+            "title": "At least one response marked complete",
+            "evidence": "Day 25 answer validation marked one or more responses complete.",
+            "source": "Day 25 validation"
+        }
+    ],
+    "risks_and_review_items": [
+        {
+            "level": "review",
+            "title": "Screening score requires recruiter review",
+            "evidence": "Day 26 status: REVIEW_REQUIRED; score: 86.38.",
+            "source": "Day 26 screening result"
+        }
+    ],
+    "missing_data": [],
+    "recruiter_highlights": {
+        "salary_expectation": [
+            {
+                "amount": 300000,
+                "currency": "INR",
+                "period": null
+            },
+            {
+                "amount": 6,
+                "currency": "INR",
+                "period": null
+            }
+        ],
+        "availability": [
+            {
+                "status": "relative",
+                "value": 30,
+                "unit": "day"
+            },
+            {
+                "status": "immediate"
+            }
+        ],
+        "skill_confirmations": [
+            "Machine Learning",
+            "Python",
+            "PyTorch"
+        ],
+        "experience": [
+            {
+                "duration_months": 0,
+                "type": "fresher"
+            },
+            {
+                "duration_months": 24,
+                "type": "internship"
+            }
+        ]
+    },
+    "communication_summary": {
+        "average_speaking_rate_wpm": null,
+        "total_filler_count": null,
+        "total_pause_count": null,
+        "sentiment_summary": {},
+        "potential_contradiction_count": 0,
+        "interpretation": "Descriptive transcript indicators only. Do not use sentiment, pauses, filler words or speaking pace as standalone hiring criteria."
+    },
+    "source_versions": {
+        "day25": "Answer Understanding Engine",
+        "day26": "1.0",
+        "day27": "unknown"
+    },
+    "disclaimer": "This report summarizes automated signals and extracted information. It is not an automated hiring decision. Recruiters must verify evidence, consider context and make decisions through a fair human review.",
+    "day32_workflow": {
+        "steps": [
+            "Load Day 25 transcript fixture",
+            "Apply Day 31 edge-case safety gates",
+            "Run Day 25 answer understanding on scoreable turns",
+            "Run Day 26 explainable screening scoring",
+            "Generate recruiter-facing screening report"
+        ],
+        "edge_case_decisions": [
+            {
+                "question_id": "candidate_01_strong",
+                "question": "Tell me about an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it.",
+                "action": "accept_for_screening_review",
+                "scoreable": true,
+                "reason": "quality_checks_passed"
+            },
+            {
+                "question_id": "candidate_02_fresher",
+                "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+                "action": "accept_for_screening_review",
+                "scoreable": true,
+                "reason": "quality_checks_passed"
+            },
+            {
+                "question_id": "candidate_03_average",
+                "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+                "action": "accept_for_screening_review",
+                "scoreable": true,
+                "reason": "quality_checks_passed"
+            },
+            {
+                "question_id": "candidate_04_weak",
+                "question": "Can you describe an AI project you have worked on and explain your technical contribution?",
+                "action": "accept_for_screening_review",
+                "scoreable": true,
+                "reason": "quality_checks_passed"
+            },
+            {
+                "question_id": "candidate_05_experienced_hesitant",
+                "question": "Describe your professional AI experience, the models you have worked with, and how you evaluate and monitor them.",
+                "action": "accept_for_screening_review",
+                "scoreable": true,
+                "reason": "quality_checks_passed"
+            }
+        ],
+        "edge_case_accepted_count": 5,
+        "edge_case_review_or_retry_count": 0,
+        "execution_mode": "deterministic offline demonstration using supplied transcript fixture",
+        "live_call_placed": false,
+        "automatic_hiring_decision": false
+    }
+}

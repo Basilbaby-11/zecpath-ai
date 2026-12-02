@@ -1,0 +1,250 @@
+{
+  "simulation_type": "offline deterministic test; no real calls placed",
+  "calls": [
+    {
+      "candidate_id": "SIM_CANDIDATE_001",
+      "final_state": "COMPLETED",
+      "accepted_answer_count": 3,
+      "retry_events": 2,
+      "event_count": 19,
+      "question_evaluations": [
+        {
+          "question_id": "q1",
+          "intents": [
+            "skills"
+          ],
+          "complete": true,
+          "missing_fields": [],
+          "score": 93.44,
+          "status": "scored"
+        },
+        {
+          "question_id": "q2",
+          "intents": [
+            "experience"
+          ],
+          "complete": false,
+          "missing_fields": [
+            "experience"
+          ],
+          "score": 80.94,
+          "status": "scored"
+        },
+        {
+          "question_id": "q3",
+          "intents": [
+            "availability"
+          ],
+          "complete": true,
+          "missing_fields": [],
+          "score": 93.44,
+          "status": "scored"
+        }
+      ],
+      "actions": [
+        {
+          "action": "speak_greeting",
+          "message": "Hello! I'm the Zecpath AI screening assistant. Is now a good time for a short screening conversation?",
+          "state": "GREETING",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "ready_for_question",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "speak_question",
+          "message": "What programming skills do you have?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "answer_accepted",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 1,
+          "retry_count": 0,
+          "accepted": true
+        },
+        {
+          "action": "speak_question",
+          "message": "Tell me about your experience.",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 1,
+          "retry_count": 0
+        },
+        {
+          "action": "clarify_and_retry",
+          "message": "I couldn't hear a response. Would you mind repeating your answer?",
+          "state": "RETRYING",
+          "question_index": 1,
+          "retry_count": 1,
+          "accepted": false
+        },
+        {
+          "action": "speak_question",
+          "message": "Tell me about your experience.",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 1,
+          "retry_count": 1
+        },
+        {
+          "action": "answer_accepted",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 2,
+          "retry_count": 0,
+          "accepted": true
+        },
+        {
+          "action": "speak_question",
+          "message": "When can you join?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 2,
+          "retry_count": 0
+        },
+        {
+          "action": "clarify_and_retry",
+          "message": "I can rephrase that. Please answer in your own words; a brief example is also fine.",
+          "state": "RETRYING",
+          "question_index": 2,
+          "retry_count": 1,
+          "accepted": false
+        },
+        {
+          "action": "speak_question",
+          "message": "When can you join?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 2,
+          "retry_count": 1
+        },
+        {
+          "action": "answer_accepted",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 3,
+          "retry_count": 0,
+          "accepted": true
+        },
+        {
+          "action": "complete_call",
+          "message": "Thank you for your time. Your responses have been saved for recruiter review.",
+          "state": "COMPLETED",
+          "question_index": 3,
+          "retry_count": 0
+        }
+      ]
+    },
+    {
+      "candidate_id": "SIM_CANDIDATE_002",
+      "final_state": "COMPLETED",
+      "accepted_answer_count": 2,
+      "retry_events": 1,
+      "event_count": 13,
+      "question_evaluations": [
+        {
+          "question_id": "q1",
+          "intents": [
+            "skills"
+          ],
+          "complete": true,
+          "missing_fields": [],
+          "score": 93.44,
+          "status": "scored"
+        },
+        {
+          "question_id": "q2",
+          "intents": [
+            "skills",
+            "experience"
+          ],
+          "complete": false,
+          "missing_fields": [
+            "experience"
+          ],
+          "score": 80.94,
+          "status": "scored"
+        }
+      ],
+      "actions": [
+        {
+          "action": "speak_greeting",
+          "message": "Hello! I'm the Zecpath AI screening assistant. Is now a good time for a short screening conversation?",
+          "state": "GREETING",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "ready_for_question",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "speak_question",
+          "message": "Which programming language do you use?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 0,
+          "retry_count": 0
+        },
+        {
+          "action": "answer_accepted",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 1,
+          "retry_count": 0,
+          "accepted": true
+        },
+        {
+          "action": "speak_question",
+          "message": "What project have you built?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 1,
+          "retry_count": 0
+        },
+        {
+          "action": "clarify_and_retry",
+          "message": "I may have heard the same response again. Could you add one new detail or give a specific example?",
+          "state": "RETRYING",
+          "question_index": 1,
+          "retry_count": 1,
+          "accepted": false
+        },
+        {
+          "action": "speak_question",
+          "message": "What project have you built?",
+          "state": "WAITING_FOR_RESPONSE",
+          "question_index": 1,
+          "retry_count": 1
+        },
+        {
+          "action": "answer_accepted",
+          "message": null,
+          "state": "ASKING",
+          "question_index": 2,
+          "retry_count": 0,
+          "accepted": true
+        },
+        {
+          "action": "complete_call",
+          "message": "Thank you for your time. Your responses have been saved for recruiter review.",
+          "state": "COMPLETED",
+          "question_index": 2,
+          "retry_count": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "calls_simulated": 2,
+    "calls_completed": 2,
+    "accepted_answers": 5,
+    "recovery_events": 3
+  }
+}

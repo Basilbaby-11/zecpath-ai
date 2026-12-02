@@ -1,0 +1,57 @@
+[
+  {
+    "candidate_id": "candidate_01_strong",
+    "status": "INTEGRATED",
+    "day25_answers_detected": 10,
+    "day26_screening_score": 84.69,
+    "day26_status": "REVIEW_REQUIRED",
+    "day26_scored_questions": 5,
+    "day27_analysis_available": true,
+    "day29_final_state": "COMPLETED",
+    "review_required": true
+  },
+  {
+    "candidate_id": "candidate_02_fresher",
+    "status": "INTEGRATED",
+    "day25_answers_detected": 9,
+    "day26_screening_score": 82.11,
+    "day26_status": "REVIEW_REQUIRED",
+    "day26_scored_questions": 4,
+    "day27_analysis_available": true,
+    "day29_final_state": "COMPLETED",
+    "review_required": true
+  },
+  {
+    "candidate_id": "candidate_03_average",
+    "status": "INTEGRATED",
+    "day25_answers_detected": 7,
+    "day26_screening_score": 82.19,
+    "day26_status": "REVIEW_REQUIRED",
+    "day26_scored_questions": 5,
+    "day27_analysis_available": true,
+    "day29_final_state": "COMPLETED",
+    "review_required": true
+  },
+  {
+    "candidate_id": "candidate_04_weak",
+    "status": "INTEGRATED",
+    "day25_answers_detected": 10,
+    "day26_screening_score": 84.44,
+    "day26_status": "REVIEW_REQUIRED",
+    "day26_scored_questions": 5,
+    "day27_analysis_available": true,
+    "day29_final_state": "COMPLETED",
+    "review_required": true
+  },
+  {
+    "candidate_id": "candidate_05_experienced_hesitant",
+    "status": "INTEGRATED",
+    "day25_answers_detected": 10,
+    "day26_screening_score": 74.5,
+    "day26_status": "REVIEW_REQUIRED",
+    "day26_scored_questions": 5,
+    "day27_analysis_available": true,
+    "day29_final_state": "COMPLETED",
+    "review_required": true
+  }
+]

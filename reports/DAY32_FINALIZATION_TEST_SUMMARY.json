@@ -1,0 +1,33 @@
+{
+  "day": 32,
+  "title": "Screening System Finalization",
+  "test_command": "python -m pytest tests -q",
+  "tests_passed": 103,
+  "tests_failed": 0,
+  "demo": {
+    "mode": "offline deterministic integration demo using DAY25_REAL_AUDIO_TEST_OUTPUT.json",
+    "input_records": 3,
+    "edge_case_actions": {
+      "accept_for_screening_review": 3
+    },
+    "scored_questions": 3,
+    "screening_score": 80.11,
+    "screening_status": "REVIEW_REQUIRED",
+    "human_review_required": true,
+    "live_call_placed": false,
+    "automatic_hiring_decision": false
+  },
+  "api_status": "Proposed API contract and OpenAPI documentation only; no deployed HTTP server in this package.",
+  "production_status": "Not production deployed. Production security, infrastructure, database, telephony, monitoring and live acoustic/load validation require integration and sign-off.",
+  "artifacts": [
+    "docs/DAY32_SYSTEM_DOCUMENTATION.md",
+    "docs/DAY32_API_DESIGN_EXPLANATION.md",
+    "docs/day32_screening_api_openapi.yaml",
+    "docs/DAY32_CODE_HANDOVER.md",
+    "README_DAY32.md",
+    "run_day32_finalization_demo.py",
+    "reports/DAY32_LIVE_DEMO_OUTPUT.json",
+    "reports/DAY32_SCREENING_AI_EVALUATION_REPORT.md",
+    "reports/DAY32_SCREENING_AI_EVALUATION_REPORT.pdf"
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "report_type": "AI Candidate Screening Report",
+  "report_version": "1.0",
+  "generated_at": "2026-11-22T13:34:32.457385+00:00",
+  "candidate": {
+    "candidate_id": "candidate_05_experienced_hesitant",
+    "candidate_name": "Not provided",
+    "application_id": "NOT_PROVIDED",
+    "role_title": "AI Engineer"
+  },
+  "screening_overview": {
+    "overall_screening_score": 74.5,
+    "score_scale": "0-100",
+    "screening_status": "REVIEW_REQUIRED",
+    "human_review_required": true,
+    "questions_received": 10,
+    "questions_scored": 5
+  },
+  "key_answers": [
+    {
+      "question_id": "INTRO_001",
+      "question": "Could you briefly introduce yourself and tell me what interests you about this role?",
+      "answer": "Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am interested in this role, because I would like to work on a wider range of AI products, and improve my deployment, and evaluation skills",
+      "answer_summary": "Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning position. I am interested in this role, because I would like to work on a wider range of AI products, and…",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Machine Learning"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "EDU_001",
+      "question": "What is your highest completed educational qualification, and what was your field of study?",
+      "answer": "My highest completed qualification is a bachelor of technology in computer science. I also completed coursework in applied machine learning, and natural language processing",
+      "answer_summary": "My highest completed qualification is a bachelor of technology in computer science. I also completed coursework in applied machine learning, and natural language processing",
+      "detected_intents": [
+        "experience",
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Machine Learning"
+      ],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "EXP_001",
+      "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+      "answer": "In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch",
+      "answer_summary": "In my current role, I work mainly with Python, Pandas, SickitLearn, and some PyTorch",
+      "detected_intents": [
+        "skills"
+      ],
+      "confirmed_skills": [
+        "Python",
+        "PyTorch"
+      ],
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "experience"
+      ],
+      "off_topic": true,
+      "screening_score": 42.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 95.0,
+        "relevance": 0.0,
+        "completeness": 60.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "Day 25 did not mark answer complete",
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_001",
+      "question": "Can you describe an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it?",
+      "answer": "One project involved classifying support tickets. I cleaned text fields, removed duplicates, created DFIDF features, and compared logistic regression with a linear support vector classifier. We used a help-out test set, and measured precision, recall, and F1 score. I helped build the preprocessing pipeline, and documented the experiments",
+      "answer_summary": "One project involved classifying support tickets. I cleaned text fields, removed duplicates, created DFIDF features, and compared logistic regression with a linear support vector classifier. We used a help-out test set, and measured precision, recall, and F1 score. I helped…",
+      "detected_intents": [
+        "experience"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_002",
+      "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+      "answer": "I have used classification models, random forests, gradient boosting, and basic neural networks. I choose methods by starting with a baseline, checking the type, and quality of the data, and comparing models with suitable validation. For an imbalanced classification task, I would look at precision, recall, and F1 rather than relying only on accuracy",
+      "answer_summary": "I have used classification models, random forests, gradient boosting, and basic neural networks. I choose methods by starting with a baseline, checking the type, and quality of the data, and comparing models with suitable validation. For an imbalanced classification task, I…",
+      "detected_intents": [
+        "unknown"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "AI_ENGINEER_SKILL_003",
+      "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+      "answer": "For production monitoring, I would track input distributions, prediction distributions, latency, failures, and labeled performance when feedback becomes available. I would use dashboards, and alerts for significant changes. If a drifter alert appears, I would inspect the affected features and data pipeline before deciding whether to retrain. I would also keep a rollback option",
+      "answer_summary": "For production monitoring, I would track input distributions, prediction distributions, latency, failures, and labeled performance when feedback becomes available. I would use dashboards, and alerts for significant changes. If a drifter alert appears, I would inspect the…",
+      "detected_intents": [
+        "availability"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": 82.5,
+      "score_status": "scored",
+      "score_parameter_breakdown": {
+        "clarity": 100.0,
+        "relevance": 60.0,
+        "completeness": 100.0,
+        "consistency": null
+      },
+      "score_review_reasons": [
+        "cross-answer consistency not assessed"
+      ]
+    },
+    {
+      "question_id": "LOC_001",
+      "question": "Which city are you currently based in, and are you able to work from the job's stated location and work arrangement?",
+      "answer": "I am currently based in Bengaluru. I can work in the required hybrid or office arrangement",
+      "answer_summary": "I am currently based in Bengaluru. I can work in the required hybrid or office arrangement",
+      "detected_intents": [
+        "experience"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "LOC_002",
+      "question": "Are you legally authorised to work in the country where this role is based, or would you require employer-sponsored work authorisation?",
+      "answer": "I am authorized to work in India, and do not require sponsorship",
+      "answer_summary": "I am authorized to work in India, and do not require sponsorship",
+      "detected_intents": [
+        "unknown"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "SAL_001",
+      "question": "What is your expected salary or compensation range for this position?",
+      "answer": "My expected compensation is 6-7 lakh rupees per annum. I am open to discussion based on the role and benefits",
+      "answer_summary": "My expected compensation is 6-7 lakh rupees per annum. I am open to discussion based on the role and benefits",
+      "detected_intents": [
+        "salary_expectation"
+      ],
+      "confirmed_skills": [],
+      "is_complete": false,
+      "is_vague": false,
+      "missing_fields": [
+        "salary_expectation"
+      ],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    },
+    {
+      "question_id": "NOTICE_001",
+      "question": "What is your current notice period, and what is the earliest date you could join if selected?",
+      "answer": "My notice period is 30 days, and I expect to be available shortly after that",
+      "answer_summary": "My notice period is 30 days, and I expect to be available shortly after that",
+      "detected_intents": [
+        "availability",
+        "salary_expectation"
+      ],
+      "confirmed_skills": [],
+      "is_complete": true,
+      "is_vague": false,
+      "missing_fields": [],
+      "off_topic": false,
+      "screening_score": null,
+      "score_status": "not_available",
+      "score_parameter_breakdown": {},
+      "score_review_reasons": []
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Skills identified in screening",
+      "evidence": "Machine Learning, Python, PyTorch",
+      "source": "Day 25 entity extraction"
+    },
+    {
+      "title": "Detailed response provided",
+      "evidence": "INTRO_001: Hello, I am Nisha Menon. I have a bachelor's degree in computer science, and about two years of experience, including an internship, and a full-time junior machine learning…",
+      "source": "Candidate transcript"
+    },
+    {
+      "title": "At least one response marked complete",
+      "evidence": "Day 25 answer validation marked one or more responses complete.",
+      "source": "Day 25 validation"
+    }
+  ],
+  "risks_and_review_items": [
+    {
+      "level": "review",
+      "title": "Screening score requires recruiter review",
+      "evidence": "Day 26 status: REVIEW_REQUIRED; score: 74.5.",
+      "source": "Day 26 screening result"
+    },
+    {
+      "level": "review",
+      "title": "Missing answer information",
+      "evidence": "Some answers have missing fields: EXP_001: experience; SAL_001: salary_expectation",
+      "source": "Day 25 answer validation"
+    },
+    {
+      "level": "context",
+      "title": "Hesitation indicators observed",
+      "evidence": "1 filler-word occurrence(s) detected. This is a descriptive signal, not evidence of ability or suitability.",
+      "source": "Day 27 transcript analysis"
+    }
+  ],
+  "missing_data": [
+    {
+      "field": "question_required_details",
+      "label": "Question-specific required details",
+      "status": "missing",
+      "details": [
+        {
+          "question_id": "EXP_001",
+          "question": "How much relevant professional, internship or project experience do you have? Please distinguish employment, internships and academic or personal projects.",
+          "missing_fields": [
+            "experience"
+          ]
+        },
+        {
+          "question_id": "SAL_001",
+          "question": "What is your expected salary or compensation range for this position?",
+          "missing_fields": [
+            "salary_expectation"
+          ]
+        }
+      ]
+    }
+  ],
+  "recruiter_highlights": {
+    "salary_expectation": [
+      {
+        "amount": 6,
+        "currency": "INR",
+        "period": null
+      }
+    ],
+    "availability": [
+      {
+        "status": "relative",
+        "value": 30,
+        "unit": "day"
+      }
+    ],
+    "skill_confirmations": [
+      "Machine Learning",
+      "Python",
+      "PyTorch"
+    ],
+    "experience": [
+      {
+        "duration_months": 24,
+        "type": "internship"
+      }
+    ]
+  },
+  "communication_summary": {
+    "average_speaking_rate_wpm": 110.89,
+    "total_filler_count": 1,
+    "total_pause_count": 0,
+    "sentiment_summary": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0
+    },
+    "potential_contradiction_count": 0,
+    "interpretation": "Descriptive transcript indicators only. Do not use sentiment, pauses, filler words or speaking pace as standalone hiring criteria."
+  },
+  "source_versions": {
+    "day25": "Answer Understanding Engine",
+    "day26": "1.0",
+    "day27": "1.0"
+  },
+  "disclaimer": "This report summarizes automated signals and extracted information. It is not an automated hiring decision. Recruiters must verify evidence, consider context and make decisions through a fair human review."
+}

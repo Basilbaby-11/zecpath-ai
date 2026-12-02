@@ -1,0 +1,201 @@
+{
+    "candidate_id": "CANDIDATE_TEST_001",
+    "application_id": "APPLICATION_TEST_001",
+    "screening_score": 86.38,
+    "score_scale": "0-100",
+    "status": "REVIEW_REQUIRED",
+    "human_review_required": true,
+    "question_count": 5,
+    "scored_question_count": 5,
+    "unanswered_questions": [],
+    "question_scores": [
+        {
+            "question_id": "candidate_01_strong",
+            "question": "Tell me about an AI or machine-learning model you have built, including the problem, data, approach and how you evaluated it.",
+            "status": "scored",
+            "score": 82.5,
+            "parameter_scores": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "parameter_evidence": {
+                "clarity": "Assessed from answer length, sentence boundaries and 0 configured filler-word occurrence(s); not an accent or fluency judgment.",
+                "relevance": "No expected intent or keyword rubric was available; provisional relevance score.",
+                "completeness": "Day 25 marked the answer complete with no missing fields.",
+                "consistency": "Not assessed: consistency requires comparison with other answers or verified records."
+            },
+            "effective_weights": {
+                "clarity": 0.25,
+                "relevance": 0.4375,
+                "completeness": 0.3125
+            },
+            "answer_character_count": 2233,
+            "detected_intents": [
+                "availability",
+                "experience",
+                "salary_expectation",
+                "skills"
+            ],
+            "missing_fields": [],
+            "review_required": true,
+            "review_reasons": [
+                "cross-answer consistency not assessed"
+            ],
+            "explanation": "Weighted score uses only assessable dimensions; consistency is withheld until cross-answer evidence is available."
+        },
+        {
+            "question_id": "candidate_02_fresher",
+            "question": "Which machine-learning or deep-learning methods have you used, and how did you decide which method was appropriate?",
+            "status": "scored",
+            "score": 82.5,
+            "parameter_scores": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "parameter_evidence": {
+                "clarity": "Assessed from answer length, sentence boundaries and 0 configured filler-word occurrence(s); not an accent or fluency judgment.",
+                "relevance": "No expected intent or keyword rubric was available; provisional relevance score.",
+                "completeness": "Day 25 marked the answer complete with no missing fields.",
+                "consistency": "Not assessed: consistency requires comparison with other answers or verified records."
+            },
+            "effective_weights": {
+                "clarity": 0.25,
+                "relevance": 0.4375,
+                "completeness": 0.3125
+            },
+            "answer_character_count": 1909,
+            "detected_intents": [
+                "availability",
+                "experience",
+                "salary_expectation",
+                "skills"
+            ],
+            "missing_fields": [],
+            "review_required": true,
+            "review_reasons": [
+                "cross-answer consistency not assessed"
+            ],
+            "explanation": "Weighted score uses only assessable dimensions; consistency is withheld until cross-answer evidence is available."
+        },
+        {
+            "question_id": "candidate_03_average",
+            "question": "How would you monitor an AI model after deployment and identify data drift or a drop in performance?",
+            "status": "scored",
+            "score": 82.5,
+            "parameter_scores": {
+                "clarity": 100.0,
+                "relevance": 60.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "parameter_evidence": {
+                "clarity": "Assessed from answer length, sentence boundaries and 0 configured filler-word occurrence(s); not an accent or fluency judgment.",
+                "relevance": "No expected intent or keyword rubric was available; provisional relevance score.",
+                "completeness": "Day 25 marked the answer complete with no missing fields.",
+                "consistency": "Not assessed: consistency requires comparison with other answers or verified records."
+            },
+            "effective_weights": {
+                "clarity": 0.25,
+                "relevance": 0.4375,
+                "completeness": 0.3125
+            },
+            "answer_character_count": 1472,
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "missing_fields": [],
+            "review_required": true,
+            "review_reasons": [
+                "cross-answer consistency not assessed"
+            ],
+            "explanation": "Weighted score uses only assessable dimensions; consistency is withheld until cross-answer evidence is available."
+        },
+        {
+            "question_id": "candidate_04_weak",
+            "question": "Can you describe an AI project you have worked on and explain your technical contribution?",
+            "status": "scored",
+            "score": 92.19,
+            "parameter_scores": {
+                "clarity": 95.0,
+                "relevance": 85.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "parameter_evidence": {
+                "clarity": "Assessed from answer length, sentence boundaries and 1 configured filler-word occurrence(s); not an accent or fluency judgment.",
+                "relevance": "Detected Day 25 intent matches the question's expected intent.",
+                "completeness": "Day 25 marked the answer complete with no missing fields.",
+                "consistency": "Not assessed: consistency requires comparison with other answers or verified records."
+            },
+            "effective_weights": {
+                "clarity": 0.25,
+                "relevance": 0.4375,
+                "completeness": 0.3125
+            },
+            "answer_character_count": 1226,
+            "detected_intents": [
+                "availability",
+                "experience",
+                "salary_expectation",
+                "skills"
+            ],
+            "missing_fields": [],
+            "review_required": true,
+            "review_reasons": [
+                "cross-answer consistency not assessed"
+            ],
+            "explanation": "Weighted score uses only assessable dimensions; consistency is withheld until cross-answer evidence is available."
+        },
+        {
+            "question_id": "candidate_05_experienced_hesitant",
+            "question": "Describe your professional AI experience, the models you have worked with, and how you evaluate and monitor them.",
+            "status": "scored",
+            "score": 92.19,
+            "parameter_scores": {
+                "clarity": 95.0,
+                "relevance": 85.0,
+                "completeness": 100.0,
+                "consistency": null
+            },
+            "parameter_evidence": {
+                "clarity": "Assessed from answer length, sentence boundaries and 1 configured filler-word occurrence(s); not an accent or fluency judgment.",
+                "relevance": "Detected Day 25 intent matches the question's expected intent.",
+                "completeness": "Day 25 marked the answer complete with no missing fields.",
+                "consistency": "Not assessed: consistency requires comparison with other answers or verified records."
+            },
+            "effective_weights": {
+                "clarity": 0.25,
+                "relevance": 0.4375,
+                "completeness": 0.3125
+            },
+            "answer_character_count": 2115,
+            "detected_intents": [
+                "skills",
+                "experience",
+                "availability",
+                "salary_expectation"
+            ],
+            "missing_fields": [],
+            "review_required": true,
+            "review_reasons": [
+                "cross-answer consistency not assessed"
+            ],
+            "explanation": "Weighted score uses only assessable dimensions; consistency is withheld until cross-answer evidence is available."
+        }
+    ],
+    "scoring_version": "1.0",
+    "aggregation": "Arithmetic mean of scorable question scores; unanswered/unscorable questions are excluded, not assigned zero.",
+    "limitations": [
+        "This is a deterministic baseline, not a validated psychometric or hiring instrument.",
+        "Consistency is not measurable from one isolated answer and is excluded until cross-answer comparison is implemented.",
+        "Clarity heuristics do not assess accent, disability, personality or communication style.",
+        "Scores must not be used as the sole basis for rejection or selection."
+    ]
+}

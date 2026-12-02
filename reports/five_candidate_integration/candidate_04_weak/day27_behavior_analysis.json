@@ -1,0 +1,67 @@
+{
+  "candidate_id": "candidate_04_weak",
+  "screening_session_id": "candidate_04_weak_session",
+  "analysis_version": "1.0",
+  "communication_metrics": {
+    "total_words": 220,
+    "total_speech_duration_seconds": 109.32,
+    "average_speaking_rate_wpm": 120.75,
+    "total_filler_count": 1,
+    "total_pause_count": 0
+  },
+  "sentiment_summary": {
+    "positive": 0,
+    "neutral": 1,
+    "negative": 0
+  },
+  "question_analysis": [
+    {
+      "question_id": "candidate_04_weak.wav",
+      "status": "analyzed",
+      "word_count": 220,
+      "duration_seconds": 109.32,
+      "speaking_rate_wpm": 120.75,
+      "pace_band": "typical",
+      "hesitation": {
+        "filler_count": 1,
+        "fillers": {
+          "like": 1
+        },
+        "pause_count": 0,
+        "long_pause_count": 0,
+        "pauses": []
+      },
+      "uncertainty": {
+        "count": 0,
+        "phrases": {}
+      },
+      "sentiment": {
+        "label": "neutral",
+        "positive_term_count": 1,
+        "negative_term_count": 1,
+        "positive_terms": {
+          "completed": 1
+        },
+        "negative_terms": {
+          "difficult": 1
+        }
+      },
+      "signals_limited": false,
+      "explanation": "Observable transcript and segment-timing indicators only. Pauses and sentiment words are context-dependent and are not proof of confidence, emotion or competence."
+    }
+  ],
+  "potential_contradictions": [],
+  "behavioral_indicators": {
+    "hesitation_observed": true,
+    "uncertainty_language_observed": false,
+    "potential_contradiction_observed": false,
+    "communication_strength_indicators": {
+      "clear_transcript_available": true,
+      "response_length_measured": true,
+      "speaking_pace_measured": true,
+      "sentiment_language_measured": true
+    }
+  },
+  "human_review_required": false,
+  "interpretation_note": "These are descriptive communication signals, not a measure of a candidate's confidence, honesty, personality, emotional state, competence or suitability. Do not rank or reject candidates using sentiment, pauses, accent or speaking pace."
+}

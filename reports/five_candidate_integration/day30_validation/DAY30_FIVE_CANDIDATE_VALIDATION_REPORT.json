@@ -1,0 +1,178 @@
+{
+  "report_title": "Day 30 – Five Candidate Screening Validation & Optimization",
+  "scope": "Five supplied synthetic candidate audio transcripts integrated through Days 24-29, plus the existing 20-scenario curated synthetic benchmark.",
+  "benchmark": {
+    "dataset": "Day 30 curated screening benchmark",
+    "labeling_note": "Expected intents and routes are manually assigned illustrative labels for software testing. This small synthetic benchmark is not representative hiring validation. Route labels mark answers needing a missing detail (for example internship duration, exact joining date or salary range) as FOLLOW_UP rather than treating incomplete extraction as a rejection.",
+    "scenario_count": 20,
+    "target_intent_inclusion_accuracy": 1.0,
+    "primary_intent_accuracy": 0.9,
+    "macro_f1": 0.8992,
+    "per_intent_metrics": {
+      "availability": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "experience": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      "salary_expectation": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571
+      },
+      "skills": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.8889
+      },
+      "unknown": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "confusion_matrix": {
+      "availability": {
+        "availability": 4,
+        "experience": 0,
+        "salary_expectation": 0,
+        "skills": 0,
+        "unknown": 0
+      },
+      "experience": {
+        "availability": 0,
+        "experience": 3,
+        "salary_expectation": 0,
+        "skills": 1,
+        "unknown": 0
+      },
+      "salary_expectation": {
+        "availability": 0,
+        "experience": 1,
+        "salary_expectation": 3,
+        "skills": 0,
+        "unknown": 0
+      },
+      "skills": {
+        "availability": 0,
+        "experience": 0,
+        "salary_expectation": 0,
+        "skills": 4,
+        "unknown": 0
+      },
+      "unknown": {
+        "availability": 0,
+        "experience": 0,
+        "salary_expectation": 0,
+        "skills": 0,
+        "unknown": 4
+      }
+    }
+  },
+  "optimization": {
+    "review_threshold": 65.0,
+    "automatic_rejections": 0,
+    "policy": "Low/unknown/incomplete evidence routes to human review or follow-up; all final hiring decisions remain with a recruiter."
+  },
+  "simulated_call_tests": {
+    "calls_simulated": 2,
+    "calls_completed": 2,
+    "accepted_answers": 5,
+    "recovery_events": 3
+  },
+  "five_candidate_results": [
+    {
+      "candidate_id": "candidate_01_strong",
+      "status": "COMPLETED",
+      "day25_answer_count": 10,
+      "day26_overall_score": 84.69,
+      "day26_status": "REVIEW_REQUIRED",
+      "day29_state": "COMPLETED",
+      "question_route_counts": {
+        "RECRUITER_REVIEW": 4,
+        "FOLLOW_UP": 5,
+        "HUMAN_REVIEW": 1
+      },
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "candidate_id": "candidate_02_fresher",
+      "status": "COMPLETED",
+      "day25_answer_count": 9,
+      "day26_overall_score": 82.11,
+      "day26_status": "REVIEW_REQUIRED",
+      "day29_state": "COMPLETED",
+      "question_route_counts": {
+        "RECRUITER_REVIEW": 3,
+        "FOLLOW_UP": 6,
+        "HUMAN_REVIEW": 0
+      },
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "candidate_id": "candidate_03_average",
+      "status": "COMPLETED",
+      "day25_answer_count": 7,
+      "day26_overall_score": 82.19,
+      "day26_status": "REVIEW_REQUIRED",
+      "day29_state": "COMPLETED",
+      "question_route_counts": {
+        "RECRUITER_REVIEW": 3,
+        "FOLLOW_UP": 3,
+        "HUMAN_REVIEW": 1
+      },
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "candidate_id": "candidate_04_weak",
+      "status": "COMPLETED",
+      "day25_answer_count": 10,
+      "day26_overall_score": 84.44,
+      "day26_status": "REVIEW_REQUIRED",
+      "day29_state": "COMPLETED",
+      "question_route_counts": {
+        "RECRUITER_REVIEW": 5,
+        "FOLLOW_UP": 5,
+        "HUMAN_REVIEW": 0
+      },
+      "automatic_rejection": false,
+      "human_decision_required": true
+    },
+    {
+      "candidate_id": "candidate_05_experienced_hesitant",
+      "status": "COMPLETED",
+      "day25_answer_count": 10,
+      "day26_overall_score": 74.5,
+      "day26_status": "REVIEW_REQUIRED",
+      "day29_state": "COMPLETED",
+      "question_route_counts": {
+        "RECRUITER_REVIEW": 3,
+        "FOLLOW_UP": 5,
+        "HUMAN_REVIEW": 2
+      },
+      "automatic_rejection": false,
+      "human_decision_required": true
+    }
+  ],
+  "limitations": [
+    "The five recordings are synthetic examples, not real applicant evidence.",
+    "The 20 benchmark scenarios use curated illustrative labels, not independent expert annotations.",
+    "Five candidate samples are too small to establish production accuracy, fairness, or generalization.",
+    "Question segmentation and matching require human verification; scoring outputs are provisional.",
+    "Conversation state is replayed offline; no real-time or concurrent voice calls are tested.",
+    "Communication signals such as pace, pauses, filler words or sentiment must not be used as hiring criteria."
+  ],
+  "next_steps": [
+    "Manually verify question-to-answer mapping for all five candidates.",
+    "Calibrate AI Engineer scoring rubrics against job-related criteria and multiple human reviewers.",
+    "Run larger consented, representative tests across languages and audio conditions.",
+    "Perform a separate concurrency/load test before claiming simultaneous candidate support."
+  ]
+}

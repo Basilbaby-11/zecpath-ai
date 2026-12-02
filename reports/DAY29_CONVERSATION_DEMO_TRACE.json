@@ -1,0 +1,186 @@
+{
+  "session": {
+    "candidate_id": "DEMO_CANDIDATE",
+    "session_id": "DAY29_DEMO",
+    "state": "COMPLETED",
+    "question_index": 2,
+    "retry_count": 0,
+    "max_retries": 2,
+    "last_answer_fingerprint": null,
+    "accepted_answers": [
+      {
+        "question_id": "q1",
+        "answer": "I used Python in my final-year project."
+      },
+      {
+        "question_id": "q2",
+        "answer": "I built a synthetic data evaluation system."
+      }
+    ],
+    "event_history": [
+      {
+        "from": "IDLE",
+        "event": "START_CALL",
+        "to": "GREETING",
+        "details": {}
+      },
+      {
+        "from": "GREETING",
+        "event": "GREETING_COMPLETED",
+        "to": "ASKING",
+        "details": {}
+      },
+      {
+        "from": "ASKING",
+        "event": "QUESTION_ASKED",
+        "to": "WAITING_FOR_RESPONSE",
+        "details": {
+          "question_index": 0
+        }
+      },
+      {
+        "from": "WAITING_FOR_RESPONSE",
+        "event": "SILENCE_DETECTED",
+        "to": "CLARIFYING",
+        "details": {
+          "reason": "silence",
+          "question_id": "q1"
+        }
+      },
+      {
+        "from": "CLARIFYING",
+        "event": "RETRY_REQUESTED",
+        "to": "RETRYING",
+        "details": {
+          "reason": "silence",
+          "retry_count": 1
+        }
+      },
+      {
+        "from": "RETRYING",
+        "event": "QUESTION_ASKED",
+        "to": "WAITING_FOR_RESPONSE",
+        "details": {
+          "retry": true,
+          "question_index": 0
+        }
+      },
+      {
+        "from": "WAITING_FOR_RESPONSE",
+        "event": "RESPONSE_RECEIVED",
+        "to": "PROCESSING_RESPONSE",
+        "details": {
+          "question_id": "q1"
+        }
+      },
+      {
+        "from": "PROCESSING_RESPONSE",
+        "event": "ANSWER_ACCEPTED",
+        "to": "ASKING",
+        "details": {
+          "question_id": "q1"
+        }
+      },
+      {
+        "from": "ASKING",
+        "event": "QUESTION_ASKED",
+        "to": "WAITING_FOR_RESPONSE",
+        "details": {
+          "question_index": 1
+        }
+      },
+      {
+        "from": "WAITING_FOR_RESPONSE",
+        "event": "RESPONSE_RECEIVED",
+        "to": "PROCESSING_RESPONSE",
+        "details": {
+          "question_id": "q2"
+        }
+      },
+      {
+        "from": "PROCESSING_RESPONSE",
+        "event": "ANSWER_ACCEPTED",
+        "to": "ASKING",
+        "details": {
+          "question_id": "q2"
+        }
+      },
+      {
+        "from": "ASKING",
+        "event": "SCREENING_COMPLETED",
+        "to": "COMPLETED",
+        "details": {}
+      }
+    ],
+    "last_message": "Thank you for your time. Your responses have been saved for recruiter review.",
+    "failure_reason": null
+  },
+  "actions": [
+    {
+      "action": "speak_greeting",
+      "message": "Hello! I'm the Zecpath AI screening assistant. Is now a good time for a short screening conversation?",
+      "state": "GREETING",
+      "question_index": 0,
+      "retry_count": 0
+    },
+    {
+      "action": "ready_for_question",
+      "message": null,
+      "state": "ASKING",
+      "question_index": 0,
+      "retry_count": 0
+    },
+    {
+      "action": "speak_question",
+      "message": "Tell me about your Python experience.",
+      "state": "WAITING_FOR_RESPONSE",
+      "question_index": 0,
+      "retry_count": 0
+    },
+    {
+      "action": "clarify_and_retry",
+      "message": "I couldn't hear a response. Would you mind repeating your answer?",
+      "state": "RETRYING",
+      "question_index": 0,
+      "retry_count": 1,
+      "accepted": false
+    },
+    {
+      "action": "speak_question",
+      "message": "Tell me about your Python experience.",
+      "state": "WAITING_FOR_RESPONSE",
+      "question_index": 0,
+      "retry_count": 1
+    },
+    {
+      "action": "answer_accepted",
+      "message": null,
+      "state": "ASKING",
+      "question_index": 1,
+      "retry_count": 0,
+      "accepted": true
+    },
+    {
+      "action": "speak_question",
+      "message": "What project did you build?",
+      "state": "WAITING_FOR_RESPONSE",
+      "question_index": 1,
+      "retry_count": 0
+    },
+    {
+      "action": "answer_accepted",
+      "message": null,
+      "state": "ASKING",
+      "question_index": 2,
+      "retry_count": 0,
+      "accepted": true
+    },
+    {
+      "action": "complete_call",
+      "message": "Thank you for your time. Your responses have been saved for recruiter review.",
+      "state": "COMPLETED",
+      "question_index": 2,
+      "retry_count": 0
+    }
+  ]
+}
