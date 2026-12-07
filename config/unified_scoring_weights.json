@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "default_weights": {
+    "ats_score": 0.3,
+    "screening_score": 0.3,
+    "hr_interview_score": 0.4
+  },
+  "role_weights": {
+    "junior ai engineer": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "ai engineer": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "python developer": {
+      "ats_score": 0.4,
+      "screening_score": 0.25,
+      "hr_interview_score": 0.35
+    }
+  },
+  "minimum_score_coverage": 0.6,
+  "human_review_required": true
+}
