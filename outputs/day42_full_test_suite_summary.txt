@@ -1,0 +1,68 @@
+::[1mDay39Tests::test_generates_candidate_summary[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_inconsistency_highlighted[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_markdown_render[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_missing_candidate_id_rejected[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_missing_score_not_zero[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_missing_scores_renormalised[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_out_of_range_score_rejected[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day39.py::[1mDay39Tests::test_weighted_score[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/sample_interview_analysis.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_accuracy_metrics[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_all_eight_sessions_run[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_all_four_candidate_types_covered[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_candidate_type_metrics[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_delta_calculation[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_inconsistency_threshold[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_report_has_recommendations[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_day40.py::[1mDay40Tests::test_scores_in_range[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/simulated_interview_sessions.json'
+[31mFAILED[0m tests/test_resume_extractor.py::[1mtest_extract_sample_pdf[0m - FileNotFoundError: /mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/sample_resume.pdf
+[31mFAILED[0m tests/test_resume_extractor.py::[1mtest_extract_sample_docx[0m - FileNotFoundError: /mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/sample_resume.docx
+[31mFAILED[0m tests/test_resume_extractor.py::[1mtest_two_column_pdf_reading_order[0m - FileNotFoundError: [Errno 2] No such file or directory: 'data/sample_resumes/two_column_resume.pdf'
+[31mFAILED[0m tests/test_resume_extractor.py::[1mtest_image_resume_ocr[image_only_resume.pdf][0m - AssertionError: Missing test input: /mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/image_only_resume.pdf
+assert False
+ +  where False = exists()
+ +    where exists = PosixPath('/mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/image_only_resume.pdf').exists
+[31mFAILED[0m tests/test_resume_extractor.py::[1mtest_image_resume_ocr[image_based_resume.docx][0m - AssertionError: Missing test input: /mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/image_based_resume.docx
+assert False
+ +  where False = exists()
+ +    where exists = PosixPath('/mnt/data/day42_inspect/zecpath-ai-main/data/sample_resumes/image_based_resume.docx').exists
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_recognizes_canonical_skill_entities[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_normalizes_aliases[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_expands_mern_stack[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_expands_mean_stack[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_deduplicates_canonical_and_alias_mentions[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_confidence_is_bounded_and_deterministic[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_dictionary_has_unique_names[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_handles_spelling_and_format_variations[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_expands_stack_spelling_variations[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_synonyms_normalize_to_one_canonical_entity[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_extracts_technical_and_soft_skills[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_normalizes_multiple_aliases[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_deduplicates_repeated_skill_mentions[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mFAILED[0m tests/test_skill_ner.py::[1mtest_confidence_is_bounded[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/skill_dictionary.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_all_reports_require_human_review[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_each_candidate_has_day37_score[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_each_candidate_has_day38_aptitude[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_each_candidate_has_day39_summary[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_each_candidate_processes_five_questions[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_expected_profile_types[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_five_candidate_simulation.py::[1mFiveCandidateTests::test_five_distinct_candidates[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/five_candidate_interviews.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day34_followups_returned[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day35_communication_scores_present[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day36_behavioral_signals_present[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day37_hr_score_present[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day38_aptitude_scores_present[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_day39_recruiter_summary_present[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_human_review_flag[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_missing_candidate_rejected[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31mERROR[0m tests/test_integrated_pipeline.py::[1mIntegratedPipelineTests::test_processes_day33_question_bank[0m - FileNotFoundError: [Errno 2] No such file or directory: '/mnt/data/day42_inspect/zecpath-ai-main/data/hr_interview_question_bank.json'
+[31m[31m[1m64 failed[0m, [32m210 passed[0m, [31m[1m16 errors[0m[31m in 6.65s[0m[0m
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

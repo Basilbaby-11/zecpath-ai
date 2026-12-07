@@ -1,0 +1,32 @@
+{
+  "comparison": "Day 42 before vs after",
+  "baseline_source": "Original user-uploaded zecpath-ai-main (13).zip, before Day 42 patches",
+  "optimized_source": "Day 42 patched working copy",
+  "method": {
+    "sample_count": 1500,
+    "repeats": 7,
+    "statistic": "median wall-clock seconds",
+    "same_runtime": true,
+    "note": "Both versions were run in separate processes on the same execution environment with identical generated input samples. Results are local micro-benchmarks, not production SLAs."
+  },
+  "transcript_cleanup": {
+    "before_median_seconds": 0.045659,
+    "after_median_seconds": 0.02232,
+    "change_percent": -51.12,
+    "throughput_before_per_sec": 32852.54,
+    "throughput_after_per_sec": 67204.57
+  },
+  "follow_up_evaluation": {
+    "before_median_seconds": 0.018063,
+    "after_median_seconds": 0.019973,
+    "change_percent": 10.57,
+    "throughput_before_per_sec": 83041.77,
+    "throughput_after_per_sec": 75102.33
+  },
+  "stability_validation": {
+    "focused_tests_passed": 32,
+    "focused_tests_failed": 0,
+    "compileall_exit_code": 0
+  },
+  "quality_metrics_limitation": "No independently human-labelled false-positive/false-negative validation dataset was supplied. Therefore false-positive rate, false-negative rate, precision and recall are not reported."
+}

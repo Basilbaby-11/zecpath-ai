@@ -1,0 +1,9 @@
+{
+  "benchmark_type": "local_micro_benchmark",
+  "sample_count": 1500,
+  "transcript_cleanup_seconds": 0.022821,
+  "transcript_cleanup_records_per_second": 65728.33,
+  "follow_up_evaluation_seconds": 0.024431,
+  "follow_up_evaluations_per_second": 61396.45,
+  "note": "Timing depends on hardware and Python version; this is a repeatable local baseline, not a production SLA or a before/after speedup claim."
+}
