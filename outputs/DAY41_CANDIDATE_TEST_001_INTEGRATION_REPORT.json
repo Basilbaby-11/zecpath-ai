@@ -1,0 +1,25 @@
+{
+  "day": 41,
+  "integration": "Day 26 screening record imported into Unified Scoring Engine",
+  "candidate_id": "CANDIDATE_TEST_001",
+  "application_id": "APPLICATION_TEST_001",
+  "screening_score": 86.38,
+  "ats_score": null,
+  "hr_interview_score": null,
+  "hiring_fit_percentage": 86.38,
+  "score_coverage_percent": 30.0,
+  "scoring_status": "INSUFFICIENT_EVIDENCE",
+  "missing_rounds": [
+    "ats_score",
+    "hr_interview_score"
+  ],
+  "source_audit": {
+    "hr_records": 5,
+    "screening_records": 6,
+    "ats_unique_candidate_ids": 10,
+    "ats_raw_records": 100,
+    "exact_three_round_matches": 0
+  },
+  "test_result": "9/9 Day 41 tests passed",
+  "interpretation": "The screening score is imported correctly, but ATS and HR scores are absent for this candidate ID. The engine therefore withholds a unified hiring-fit percentage and marks the record insufficient evidence. No cross-candidate score matching was performed."
+}

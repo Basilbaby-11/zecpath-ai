@@ -1,0 +1,197 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "DAY41-SIM-001",
+    "candidate_name": "Aarav Menon",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 90.05,
+    "unified_score": 90.05,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": 91.0,
+      "screening_score": 89.0,
+      "hr_interview_score": 90.0
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "weighted_contributions": {
+      "ats_score": 31.85,
+      "screening_score": 26.7,
+      "hr_interview_score": 31.5
+    },
+    "score_coverage": 1.0,
+    "score_coverage_percent": 100.0,
+    "missing_rounds": [],
+    "scoring_status": "READY_FOR_RECRUITER_REVIEW",
+    "human_review_required": true,
+    "review_flags": [],
+    "generated_at": "2026-12-02T19:20:13.670366+00:00",
+    "test_rank": 1
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "DAY41-SIM-004",
+    "candidate_name": "Meera Joseph",
+    "role": "Python Developer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 84.65,
+    "unified_score": 84.65,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": 88.0,
+      "screening_score": 76.0,
+      "hr_interview_score": 87.0
+    },
+    "configured_weights": {
+      "ats_score": 0.4,
+      "screening_score": 0.25,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "ats_score": 0.4,
+      "screening_score": 0.25,
+      "hr_interview_score": 0.35
+    },
+    "weighted_contributions": {
+      "ats_score": 35.2,
+      "screening_score": 19.0,
+      "hr_interview_score": 30.45
+    },
+    "score_coverage": 1.0,
+    "score_coverage_percent": 100.0,
+    "missing_rounds": [],
+    "scoring_status": "READY_FOR_RECRUITER_REVIEW",
+    "human_review_required": true,
+    "review_flags": [],
+    "generated_at": "2026-12-02T19:20:13.691736+00:00",
+    "test_rank": 2
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "DAY41-SIM-002",
+    "candidate_name": "Diya Nair",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 84.1,
+    "unified_score": 84.1,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": 84.0,
+      "screening_score": 82.0,
+      "hr_interview_score": 86.0
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "weighted_contributions": {
+      "ats_score": 29.4,
+      "screening_score": 24.6,
+      "hr_interview_score": 30.1
+    },
+    "score_coverage": 1.0,
+    "score_coverage_percent": 100.0,
+    "missing_rounds": [],
+    "scoring_status": "READY_FOR_RECRUITER_REVIEW",
+    "human_review_required": true,
+    "review_flags": [],
+    "generated_at": "2026-12-02T19:20:13.691736+00:00",
+    "test_rank": 3
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "DAY41-SIM-003",
+    "candidate_name": "Rohan Thomas",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 74.85,
+    "unified_score": 74.85,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": 73.0,
+      "screening_score": 85.0,
+      "hr_interview_score": 68.0
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "weighted_contributions": {
+      "ats_score": 25.55,
+      "screening_score": 25.5,
+      "hr_interview_score": 23.8
+    },
+    "score_coverage": 1.0,
+    "score_coverage_percent": 100.0,
+    "missing_rounds": [],
+    "scoring_status": "READY_FOR_RECRUITER_REVIEW",
+    "human_review_required": true,
+    "review_flags": [],
+    "generated_at": "2026-12-02T19:20:13.691736+00:00",
+    "test_rank": 4
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "DAY41-SIM-005",
+    "candidate_name": "Ishan Kumar",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 66.4,
+    "unified_score": 66.4,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": 62.0,
+      "screening_score": 65.0,
+      "hr_interview_score": 72.0
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "weighted_contributions": {
+      "ats_score": 21.7,
+      "screening_score": 19.5,
+      "hr_interview_score": 25.2
+    },
+    "score_coverage": 1.0,
+    "score_coverage_percent": 100.0,
+    "missing_rounds": [],
+    "scoring_status": "READY_FOR_RECRUITER_REVIEW",
+    "human_review_required": true,
+    "review_flags": [],
+    "generated_at": "2026-12-02T19:20:13.691736+00:00",
+    "test_rank": 5
+  }
+]

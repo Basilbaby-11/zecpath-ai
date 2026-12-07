@@ -1,0 +1,6 @@
+test_rank,candidate_id,candidate_name,role,hiring_fit_percentage,score_coverage_percent,scoring_status
+1,DAY41-SIM-001,Aarav Menon,Junior AI Engineer,90.05,100.0,READY_FOR_RECRUITER_REVIEW
+2,DAY41-SIM-004,Meera Joseph,Python Developer,84.65,100.0,READY_FOR_RECRUITER_REVIEW
+3,DAY41-SIM-002,Diya Nair,Junior AI Engineer,84.1,100.0,READY_FOR_RECRUITER_REVIEW
+4,DAY41-SIM-003,Rohan Thomas,Junior AI Engineer,74.85,100.0,READY_FOR_RECRUITER_REVIEW
+5,DAY41-SIM-005,Ishan Kumar,Junior AI Engineer,66.4,100.0,READY_FOR_RECRUITER_REVIEW

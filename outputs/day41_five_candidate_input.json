@@ -1,0 +1,47 @@
+[
+  {
+    "candidate_id": "DAY41-SIM-001",
+    "candidate_name": "Aarav Menon",
+    "role": "Junior AI Engineer",
+    "profile": "Strong ML fundamentals, relevant projects, clear communication",
+    "ats_score": 91.0,
+    "screening_score": 89.0,
+    "hr_interview_score": 90.0
+  },
+  {
+    "candidate_id": "DAY41-SIM-002",
+    "candidate_name": "Diya Nair",
+    "role": "Junior AI Engineer",
+    "profile": "Good technical skills, moderate project depth, good interview",
+    "ats_score": 84.0,
+    "screening_score": 82.0,
+    "hr_interview_score": 86.0
+  },
+  {
+    "candidate_id": "DAY41-SIM-003",
+    "candidate_name": "Rohan Thomas",
+    "role": "Junior AI Engineer",
+    "profile": "Average resume match, good screening answers, mixed HR interview",
+    "ats_score": 73.0,
+    "screening_score": 85.0,
+    "hr_interview_score": 68.0
+  },
+  {
+    "candidate_id": "DAY41-SIM-004",
+    "candidate_name": "Meera Joseph",
+    "role": "Python Developer",
+    "profile": "Strong Python resume, moderate screening, strong interview",
+    "ats_score": 88.0,
+    "screening_score": 76.0,
+    "hr_interview_score": 87.0
+  },
+  {
+    "candidate_id": "DAY41-SIM-005",
+    "candidate_name": "Ishan Kumar",
+    "role": "Junior AI Engineer",
+    "profile": "Lower role match, weak screening evidence, moderate interview",
+    "ats_score": 62.0,
+    "screening_score": 65.0,
+    "hr_interview_score": 72.0
+  }
+]

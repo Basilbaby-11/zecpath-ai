@@ -1,0 +1,508 @@
+[
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "CANDIDATE_TEST_001",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 86.38,
+    "unified_score": 86.38,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 86.38,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 86.38
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "outputs\\screening_candidate_scores.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "SIM-501",
+    "candidate_name": "Ava Morgan",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 86.39,
+    "unified_score": 86.39,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": null,
+      "hr_interview_score": 86.39
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "hr_interview_score": 1.0
+    },
+    "weighted_contributions": {
+      "hr_interview_score": 86.39
+    },
+    "score_coverage": 0.35,
+    "score_coverage_percent": 35.0,
+    "missing_rounds": [
+      "ats_score",
+      "screening_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, screening_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": null,
+      "hr_interview": "outputs\\five_candidate_full_results.json"
+    },
+    "upstream_screening_status": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "SIM-502",
+    "candidate_name": "Noah Patel",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 69.18,
+    "unified_score": 69.18,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": null,
+      "hr_interview_score": 69.18
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "hr_interview_score": 1.0
+    },
+    "weighted_contributions": {
+      "hr_interview_score": 69.18
+    },
+    "score_coverage": 0.35,
+    "score_coverage_percent": 35.0,
+    "missing_rounds": [
+      "ats_score",
+      "screening_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, screening_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": null,
+      "hr_interview": "outputs\\five_candidate_full_results.json"
+    },
+    "upstream_screening_status": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "SIM-503",
+    "candidate_name": "Mia Chen",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 78.51,
+    "unified_score": 78.51,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": null,
+      "hr_interview_score": 78.51
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "hr_interview_score": 1.0
+    },
+    "weighted_contributions": {
+      "hr_interview_score": 78.51
+    },
+    "score_coverage": 0.35,
+    "score_coverage_percent": 35.0,
+    "missing_rounds": [
+      "ats_score",
+      "screening_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, screening_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": null,
+      "hr_interview": "outputs\\five_candidate_full_results.json"
+    },
+    "upstream_screening_status": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "SIM-504",
+    "candidate_name": "Liam Brooks",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 85.06,
+    "unified_score": 85.06,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": null,
+      "hr_interview_score": 85.06
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "hr_interview_score": 1.0
+    },
+    "weighted_contributions": {
+      "hr_interview_score": 85.06
+    },
+    "score_coverage": 0.35,
+    "score_coverage_percent": 35.0,
+    "missing_rounds": [
+      "ats_score",
+      "screening_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, screening_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": null,
+      "hr_interview": "outputs\\five_candidate_full_results.json"
+    },
+    "upstream_screening_status": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "SIM-505",
+    "candidate_name": "Ethan Williams",
+    "role": "Junior AI Engineer",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 75.25,
+    "unified_score": 75.25,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": null,
+      "hr_interview_score": 75.25
+    },
+    "configured_weights": {
+      "ats_score": 0.35,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.35
+    },
+    "effective_weights": {
+      "hr_interview_score": 1.0
+    },
+    "weighted_contributions": {
+      "hr_interview_score": 75.25
+    },
+    "score_coverage": 0.35,
+    "score_coverage_percent": 35.0,
+    "missing_rounds": [
+      "ats_score",
+      "screening_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, screening_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": null,
+      "hr_interview": "outputs\\five_candidate_full_results.json"
+    },
+    "upstream_screening_status": null
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "candidate_01_strong",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 84.69,
+    "unified_score": 84.69,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 84.69,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 84.69
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "reports\\five_candidate_integration\\candidate_01_strong\\day26_screening_score.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "candidate_02_fresher",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 82.11,
+    "unified_score": 82.11,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 82.11,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 82.11
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "reports\\five_candidate_integration\\candidate_02_fresher\\day26_screening_score.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "candidate_03_average",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 82.19,
+    "unified_score": 82.19,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 82.19,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 82.19
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "reports\\five_candidate_integration\\candidate_03_average\\day26_screening_score.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "candidate_04_weak",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 84.44,
+    "unified_score": 84.44,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 84.44,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 84.44
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "reports\\five_candidate_integration\\candidate_04_weak\\day26_screening_score.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  },
+  {
+    "schema_version": "1.0.0",
+    "candidate_id": "candidate_05_experienced_hesitant",
+    "candidate_name": null,
+    "role": "unspecified",
+    "score_type": "hiring_fit_index",
+    "hiring_fit_percentage": 74.5,
+    "unified_score": 74.5,
+    "score_scale": "0-100",
+    "interpretation": "Decision-support index; not a probability of being hired.",
+    "round_scores": {
+      "ats_score": null,
+      "screening_score": 74.5,
+      "hr_interview_score": null
+    },
+    "configured_weights": {
+      "ats_score": 0.3,
+      "screening_score": 0.3,
+      "hr_interview_score": 0.4
+    },
+    "effective_weights": {
+      "screening_score": 1.0
+    },
+    "weighted_contributions": {
+      "screening_score": 74.5
+    },
+    "score_coverage": 0.3,
+    "score_coverage_percent": 30.0,
+    "missing_rounds": [
+      "ats_score",
+      "hr_interview_score"
+    ],
+    "scoring_status": "INSUFFICIENT_EVIDENCE",
+    "human_review_required": true,
+    "review_flags": [
+      "Available assessment weight is below the configured minimum coverage.",
+      "Missing assessment rounds: ats_score, hr_interview_score"
+    ],
+    "generated_at": "2026-12-02T19:22:44.903451+00:00",
+    "source_records": {
+      "ats": null,
+      "screening": "reports\\five_candidate_integration\\candidate_05_experienced_hesitant\\day26_screening_score.json",
+      "hr_interview": null
+    },
+    "upstream_screening_status": "REVIEW_REQUIRED"
+  }
+]

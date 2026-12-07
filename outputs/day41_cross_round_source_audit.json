@@ -1,0 +1,111 @@
+{
+  "integration_method": "exact_candidate_id_only",
+  "records": {
+    "hr_candidate_ids": [
+      "SIM-501",
+      "SIM-502",
+      "SIM-503",
+      "SIM-504",
+      "SIM-505"
+    ],
+    "screening_candidate_ids": [
+      "CANDIDATE_TEST_001",
+      "candidate_01_strong",
+      "candidate_02_fresher",
+      "candidate_03_average",
+      "candidate_04_weak",
+      "candidate_05_experienced_hesitant"
+    ],
+    "ats_candidate_ids": [
+      "CAND-02F8F1B4E9CF",
+      "CAND-162403994E43",
+      "CAND-213A1AE968E5",
+      "CAND-267F2FAD0DFF",
+      "CAND-2AAD5CE624A1",
+      "CAND-33F217BCE19E",
+      "CAND-634917C8C255",
+      "CAND-83AE352BE82E",
+      "CAND-C2177CC5F541",
+      "CAND-EB1B9BA500A7"
+    ],
+    "ats_joined_candidate_ids": [],
+    "unified_candidate_ids": [
+      "CANDIDATE_TEST_001",
+      "SIM-501",
+      "SIM-502",
+      "SIM-503",
+      "SIM-504",
+      "SIM-505",
+      "candidate_01_strong",
+      "candidate_02_fresher",
+      "candidate_03_average",
+      "candidate_04_weak",
+      "candidate_05_experienced_hesitant"
+    ]
+  },
+  "matching": {
+    "hr_and_screening": [],
+    "hr_and_ats": [],
+    "screening_and_ats": [],
+    "all_three_rounds": []
+  },
+  "missing_data": {
+    "hr_candidates_missing_screening": [
+      "SIM-501",
+      "SIM-502",
+      "SIM-503",
+      "SIM-504",
+      "SIM-505"
+    ],
+    "hr_candidates_missing_ats": [
+      "SIM-501",
+      "SIM-502",
+      "SIM-503",
+      "SIM-504",
+      "SIM-505"
+    ],
+    "screening_candidates_missing_hr": [
+      "CANDIDATE_TEST_001",
+      "candidate_01_strong",
+      "candidate_02_fresher",
+      "candidate_03_average",
+      "candidate_04_weak",
+      "candidate_05_experienced_hesitant"
+    ],
+    "screening_candidates_missing_ats": [
+      "CANDIDATE_TEST_001",
+      "candidate_01_strong",
+      "candidate_02_fresher",
+      "candidate_03_average",
+      "candidate_04_weak",
+      "candidate_05_experienced_hesitant"
+    ],
+    "ats_candidates_missing_hr": [
+      "CAND-02F8F1B4E9CF",
+      "CAND-162403994E43",
+      "CAND-213A1AE968E5",
+      "CAND-267F2FAD0DFF",
+      "CAND-2AAD5CE624A1",
+      "CAND-33F217BCE19E",
+      "CAND-634917C8C255",
+      "CAND-83AE352BE82E",
+      "CAND-C2177CC5F541",
+      "CAND-EB1B9BA500A7"
+    ],
+    "ats_candidates_missing_screening": [
+      "CAND-02F8F1B4E9CF",
+      "CAND-162403994E43",
+      "CAND-213A1AE968E5",
+      "CAND-267F2FAD0DFF",
+      "CAND-2AAD5CE624A1",
+      "CAND-33F217BCE19E",
+      "CAND-634917C8C255",
+      "CAND-83AE352BE82E",
+      "CAND-C2177CC5F541",
+      "CAND-EB1B9BA500A7"
+    ]
+  },
+  "all_three_rounds_available": false,
+  "ats_source_record_count": 100,
+  "note": "Only exact candidate_id and exact normalized role matches are joined. ATS exports with multiple job-specific scores remain separate unless one role matches the candidate's HR role. Candidate sets with different IDs are kept separate. No scores are synthesized."
+}
