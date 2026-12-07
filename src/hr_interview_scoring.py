@@ -9,6 +9,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 from typing import Any, Dict, List, Optional, Sequence
 import json
+import math
 
 DEFAULT_WEIGHTS={
     "answer_relevance":0.35,
@@ -19,7 +20,13 @@ DEFAULT_WEIGHTS={
 VALID_COMPONENTS=set(DEFAULT_WEIGHTS)
 
 def _clamp(v):
-    return round(max(0.0,min(100.0,float(v))),2)
+    try:
+        number = float(v)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("score components must be numeric") from exc
+    if not math.isfinite(number):
+        raise ValueError("score components must be finite numbers")
+    return round(max(0.0,min(100.0,number)),2)
 
 def _weighted(values,weights):
     available=[k for k,v in values.items() if v is not None and k in weights]
@@ -63,10 +70,14 @@ class HRInterviewScoringEngine:
         raw=dict(weights or DEFAULT_WEIGHTS)
         if set(raw)!=VALID_COMPONENTS:
             raise ValueError(f"Weights must contain exactly: {sorted(VALID_COMPONENTS)}")
-        if any(float(v)<0 for v in raw.values()) or sum(raw.values())<=0:
-            raise ValueError("Weights must be non-negative and have a positive total.")
-        total=sum(raw.values())
-        self.weights={k:float(v)/total for k,v in raw.items()}
+        try:
+            numeric = {k: float(v) for k, v in raw.items()}
+        except (TypeError, ValueError) as exc:
+            raise ValueError("Weights must be numeric.") from exc
+        if any(not math.isfinite(v) or v < 0 for v in numeric.values()) or sum(numeric.values())<=0:
+            raise ValueError("Weights must be finite, non-negative and have a positive total.")
+        total=sum(numeric.values())
+        self.weights={k:numeric[k]/total for k in numeric}
         self.min_answered_questions=max(1,int(min_answered_questions))
 
     def score_question(self,question:Dict[str,Any])->QuestionScore:

@@ -25,23 +25,28 @@ def generate_candidate_score(
     from ats_engine.semantic_matching_engine import SemanticMatchingEngine
     from scoring.ats_scoring_engine import load_weight_config, score_candidate
 
-    skills = resume_profile.get("skills") or []
+    # Use a de-identified scoring view; preserve original resume data outside this function.
+    from fairness.personal_attribute_masker import mask_personal_attributes
+    scoring_profile = mask_personal_attributes(resume_profile)
+    scoring_resume_text = mask_personal_attributes({"resume_text": resume_text}).get("resume_text", "")
+
+    skills = scoring_profile.get("skills") or []
     if skills and isinstance(skills[0], dict):
         candidate_skill_names = [str(x.get("name", "")) for x in skills if x.get("name")]
     else:
         candidate_skill_names = [str(x) for x in skills if str(x).strip()]
-    if not candidate_skill_names and resume_text:
+    if not candidate_skill_names and scoring_resume_text:
         from parsers.skill_ner import extract_skill_entities
-        candidate_skill_names = [x.get("name", "") for x in extract_skill_entities(resume_text) if x.get("name")]
+        candidate_skill_names = [x.get("name", "") for x in extract_skill_entities(scoring_resume_text) if x.get("name")]
 
     jd_skills = [str(x.get("name", "")) for x in job.get("skills", [])
                  if isinstance(x, dict) and x.get("name")]
     skill_score = calculate_match_score(jd_skills, candidate_skill_names) if jd_skills else None
 
-    experiences = resume_profile.get("experience") or resume_profile.get("experiences") or []
-    if not experiences and resume_text:
+    experiences = scoring_profile.get("experience") or scoring_profile.get("experiences") or []
+    if not experiences and scoring_resume_text:
         from parsers.experience_parser import parse_experience
-        parsed_exp = parse_experience(resume_text, candidate_id=candidate_id)
+        parsed_exp = parse_experience(scoring_resume_text, candidate_id=candidate_id)
         experiences = parsed_exp.get("experiences", parsed_exp.get("experience", []))
     exp_target = {
         "title": job.get("title"), "required_skills": jd_skills,
@@ -54,11 +59,11 @@ def generate_candidate_score(
     exp_result = score_experience_relevance(experiences, exp_target)
     experience_score = exp_result.get("overall_relevance_score") if experiences else None
 
-    education = resume_profile.get("education") or []
-    certifications = resume_profile.get("certifications") or []
-    if (not education and not certifications) and resume_text:
+    education = scoring_profile.get("education") or []
+    certifications = scoring_profile.get("certifications") or []
+    if (not education and not certifications) and scoring_resume_text:
         from parsers.education_certification_parser import parse_education_and_certifications
-        parsed_edu = parse_education_and_certifications(resume_text)
+        parsed_edu = parse_education_and_certifications(scoring_resume_text)
         education, certifications = parsed_edu.get("education", []), parsed_edu.get("certifications", [])
     edu_requirements = job.get("education_requirements") or []
     cert_requirements = job.get("certification_requirements") or []
@@ -93,7 +98,7 @@ def generate_candidate_score(
             semantic_resume = {
                 "candidate_id": candidate_id, "skills": candidate_skill_names,
                 "experience": experiences, "project_descriptions": [],
-                "professional_summary": resume_text[:2500],
+                "professional_summary": scoring_resume_text[:2500],
             }
             semantic_jd = {
                 "job_id": job_id, "title": job.get("title"),
@@ -134,5 +139,6 @@ def generate_candidate_score(
             "experience": exp_result, "education": edu_result, "semantic": semantic_result,
         },
         "scoring_source": "generated_from_uploaded_resume_and_saved_job_description",
+        "scoring_privacy_note": "Direct identifiers and configured demographic fields are removed from the scoring view; source resume is not mutated. Proxy bias remains possible.",
         "human_review_required": True,
     }

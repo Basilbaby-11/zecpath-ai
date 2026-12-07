@@ -6,6 +6,7 @@ not an automated hiring decision.
 """
 from __future__ import annotations
 import json
+import math
 import re
 from pathlib import Path
 from typing import Any, Dict, Iterable, List, Optional
@@ -20,7 +21,13 @@ DEFAULT_CONFIG = {
 }
 
 def _clamp(value: float) -> float:
-    return round(max(0.0, min(100.0, float(value))), 2)
+    try:
+        number = float(value)
+    except (TypeError, ValueError) as exc:
+        raise ValueError("score must be numeric") from exc
+    if not math.isfinite(number):
+        raise ValueError("score must be finite")
+    return round(max(0.0, min(100.0, number)), 2)
 
 def _normalise_weights(weights: Dict[str, float], available: Iterable[str]) -> Dict[str, float]:
     keys = list(available)

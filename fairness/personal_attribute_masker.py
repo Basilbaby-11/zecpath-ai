@@ -8,6 +8,11 @@ PHONE_RE = re.compile(r"(?<!\w)\+?\d[\d ()-]{7,}\d(?!\w)")
 # Avoid treating common YYYY-MM / YYYY-MM - YYYY-MM employment ranges as phone numbers.
 DATE_RANGE_RE = re.compile(r"\b(?:19|20)\d{2}[-/](?:0?[1-9]|1[0-2])\b")
 DOB_RE = re.compile(r"\b(?:date of birth|dob|born on)\s*[:\-]?\s*[^\n,;]+", re.I)
+DEMOGRAPHIC_LABEL_RE = re.compile(
+    r"\b(?:gender|sex|age|race|ethnicity|religion|nationality|citizenship|"
+    r"marital status|disability|sexual orientation|pronouns)\s*[:\-]\s*[^\n,;]+",
+    re.I,
+)
 
 
 def _redact(value: Any) -> Any:
@@ -24,7 +29,8 @@ def _redact(value: Any) -> Any:
                 return candidate
             return "[PHONE_REDACTED]"
         value = PHONE_RE.sub(redact_phone, value)
-        return DOB_RE.sub("[DOB_REDACTED]", value)
+        value = DOB_RE.sub("[DOB_REDACTED]", value)
+        return DEMOGRAPHIC_LABEL_RE.sub("[DEMOGRAPHIC_FIELD_REDACTED]", value)
     if isinstance(value, list):
         return [_redact(item) for item in value]
     if isinstance(value, dict):
@@ -40,11 +46,17 @@ def mask_personal_attributes(resume: Mapping[str, Any]) -> dict[str, Any]:
     Keep the original-to-candidate-ID mapping separately with access controls.
     """
     result = copy.deepcopy(dict(resume))
-    for key in ("personal_info", "candidate_identity", "contact", "photo", "date_of_birth", "dob", "gender", "marital_status", "full_name", "name", "email", "phone", "address"):
+    for key in ("personal_info", "candidate_identity", "contact", "photo", "date_of_birth", "dob", "birth_date",
+                  "gender", "sex", "marital_status", "full_name", "name", "email", "phone",
+                  "address", "race", "ethnicity", "religion", "nationality", "citizenship",
+                  "disability", "sexual_orientation", "pronouns", "age"):
         result.pop(key, None)
     candidate = result.get("candidate")
     if isinstance(candidate, dict):
-        for key in ("full_name", "name", "email", "phone", "location", "date_of_birth", "dob", "gender", "marital_status", "photo", "address"):
+        for key in ("full_name", "name", "email", "phone", "location", "date_of_birth", "dob", "birth_date",
+                      "gender", "sex", "marital_status", "photo", "address", "race", "ethnicity",
+                      "religion", "nationality", "citizenship", "disability", "sexual_orientation",
+                      "pronouns", "age"):
             candidate.pop(key, None)
     # Redact direct identifiers that may have leaked into free-text fields.
     return _redact(result)

@@ -80,14 +80,28 @@ class ConversationState:
     last_decision: Optional[Dict[str,Any]]=None
     def to_dict(self): return asdict(self)
     @classmethod
-    def from_dict(cls,data): return cls(**data)
+    def from_dict(cls,data):
+        if not isinstance(data, dict):
+            raise TypeError("conversation state must be a dictionary")
+        state = cls(**data)
+        if state.follow_up_count < 0 or state.max_follow_ups < 0:
+            raise ValueError("follow-up counters cannot be negative")
+        if state.follow_up_count > state.max_follow_ups:
+            raise ValueError("follow_up_count cannot exceed max_follow_ups")
+        if state.version < 0:
+            raise ValueError("state version cannot be negative")
+        return state
 
 class AnswerAnalyzer:
     def analyze(self, answer: str) -> AnswerAnalysis:
-        clean=(answer or "").strip(); ts=tokens(clean); st=set(ts); n=len(ts)
+        if answer is None:
+            answer = ""
+        if not isinstance(answer, str):
+            raise TypeError("answer must be a string or None")
+        clean=answer.strip(); ts=tokens(clean); st=set(ts); n=len(ts)
         vague=(not clean) or any(p in clean.lower() for p in VAGUE)
         has_example=bool(re.search(
-            r"\\b(for example|for instance|in my project|during my project|one example is|one project i)\\b",
+            r"\b(for example|for instance|in my project|during my project|one example is|one project i)\b",
             clean.lower()))
         has_action=bool(st & ACTIONS); has_outcome=bool(st & OUTCOMES) or bool(
             re.search(r"\\b(by \\d+%|within \\d+|from .+ to .+)\\b",clean.lower()))
@@ -113,8 +127,17 @@ class FollowUpEngine:
         return ConversationState(session_id,question_id,primary_question,
                                  max_follow_ups=self.max_follow_ups)
     def evaluate(self,state:ConversationState,answer:str)->FollowUpDecision:
-        a=self.analyzer.analyze(answer); state.response_history.append(answer or "")
+        if not isinstance(state, ConversationState):
+            raise TypeError("state must be a ConversationState")
+        a=self.analyzer.analyze(answer)
+        normalized_answer = " ".join((answer or "").casefold().split())
+        previous_answers = [" ".join(x.casefold().split()) for x in state.response_history]
+        state.response_history.append(answer or "")
         state.version+=1
+        if normalized_answer and normalized_answer in previous_answers:
+            d=self._make(False,Trigger.NONE,NextAction.MARK_INSUFFICIENT_EVIDENCE,
+                         "DUPLICATE_ANSWER_DETECTED",None,a,state)
+            state.status="INSUFFICIENT_EVIDENCE"; state.last_decision=d.to_dict(); return d
         if state.follow_up_count>=state.max_follow_ups:
             d=self._make(False,Trigger.NONE,NextAction.MARK_INSUFFICIENT_EVIDENCE,
                          "MAX_FOLLOW_UPS_REACHED",None,a,state)
@@ -124,7 +147,9 @@ class FollowUpEngine:
             d=self._make(False,trigger,NextAction.EVALUATE,reason,None,a,state)
             state.status="READY_FOR_EVALUATION"; state.last_decision=d.to_dict(); return d
         prompt=self._prompt(trigger)
-        if self._repetitive(prompt,state.asked_prompts):
+        if trigger.value in state.asked_trigger_types:
+            reason = "TRIGGER_ALREADY_USED"
+        if self._repetitive(prompt,state.asked_prompts) or trigger.value in state.asked_trigger_types:
             alternatives=[t for t in (Trigger.CLARIFICATION,Trigger.DEEPENING,
                 Trigger.EXAMPLE_BASED,Trigger.SCENARIO_BASED)
                 if t!=trigger and t.value not in state.asked_trigger_types]

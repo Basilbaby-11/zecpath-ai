@@ -104,8 +104,8 @@ class IntegratedInterviewPipeline:
         for idx,b in enumerate(behavior_results):
             for flag in b.get("contradiction_flags",[]):
                 all_flags.append({"question_id":question_results[idx]["question_id"],**flag})
-        strengths=session.get("strengths",[])
-        development=session.get("development_areas",[])
+        strengths=list(session.get("strengths",[]))
+        development=list(session.get("development_areas",[]))
         risk_flags=list(session.get("risk_flags",[]))
         if all_flags:
             risk_flags.append(f"{len(all_flags)} possible transcript contradiction flag(s) require human clarification")
